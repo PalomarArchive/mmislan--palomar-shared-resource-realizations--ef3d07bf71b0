@@ -1,0 +1,280 @@
+{
+  "evidence_kind": "historical-scientific-source-receipt",
+  "root": "proofs.EndotacticPermanence.CompactPermanence",
+  "proof_sha256": "dafa5876f19a329d66f84d24447556f67f6fd4a1f9f7508357f2ae795e521c93",
+  "lean_toolchain": "leanprover/lean4:v4.30.0",
+  "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+  "recorded_verified": true,
+  "recorded_exit_code": 0,
+  "recorded_dependency_count": 65,
+  "standard_axioms_only": true,
+  "source_closure": [
+    {
+      "module": "proofs.EndotacticPermanence.CompactPermanence",
+      "source_sha256": "dafa5876f19a329d66f84d24447556f67f6fd4a1f9f7508357f2ae795e521c93"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.FixedMinimum",
+      "source_sha256": "9ba9d0e8e32d66d98a59d3fa805964496f3d92cd0d8c441e3076a544a7da31db"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.CoordinateEmbedding",
+      "source_sha256": "a0453848633b64af54e8962022fe334ec5d953d08809249c0f37917f05f82264"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.TypeFamily",
+      "source_sha256": "c0ff6b401bc242af28d407c28f924736dac380accfbb6a4021431e99881f4abd"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineCertificates",
+      "source_sha256": "f52096ac4e87623f8cb687462b8b912e9c397e6d8fe270a89a430d47346e9932"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.LayerSequence",
+      "source_sha256": "64988634d1536ac651e4cadfa98deb7e4fdba3bd13c7a1e0bce3f2b829f51d4e"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.FixedMinimumEstimates",
+      "source_sha256": "cb3f2e11d8856c049b927c67c645841417a129d2ab4112143095a1876f51632d"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLayers",
+      "source_sha256": "0f89dad80e1b1f8c8772acab688f649ab623a752231de65dd17793b3daab90b3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.TypeFamilyCertificate",
+      "source_sha256": "e2d56606a48db49f332270a4db5d2b43e16355ec1d89d675ae3f1d1b1695461c"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalConstructor",
+      "source_sha256": "d3a3e34f7feab278742f9cc4bf0d080e585a23b5f061483e797ca294b4a3cb65"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ActivityLimits",
+      "source_sha256": "d7a80fdf93b92b8568387e351ea1ad2cb0916d697dd8e9500e3f0ed4630aade3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalBand",
+      "source_sha256": "4c054813a9f56ab99b68233e845848ab3a02a78f69295f2e078cc8e793e017a7"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.UniformOffsetDecay",
+      "source_sha256": "27ef64b9de95164765c076f568fd3e4cb77154e83d53b91f93e1fe30e3d6f40f"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.LocalCertificateRadius",
+      "source_sha256": "b629a3a669428a4432ef8d105e2afc2c9486acc6f3cccf2d6f10551f04ae25da"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineGluing",
+      "source_sha256": "882ce5416d9257db4d03e34644290f1ff1994f9e6c9ef962e9b6b45b2e2cef6e"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PowerAsymptotics",
+      "source_sha256": "39792d314a1c5b56f5cd8342b0d8af409a0720c0aa3e727a03610cdc8644ce55"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.IntervalGluing",
+      "source_sha256": "ed5794839a848ac393a786fcd0b52f6db87c1dc59e4cca011280c4b05b6fd1d0"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineGlobalGluing",
+      "source_sha256": "13683a75ff26ab5d3163afbb8ad462f337cd72f734bba86963bcbb24e53a52ff"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.GlueLocalCertificates",
+      "source_sha256": "2ea6cf122da464f0d4e1c6e608a20e2eec773b5005c30cb86520d81ea52307cd"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineExistence",
+      "source_sha256": "ea286fd0513dcea987ff67622cb0a48483a9540ccb569d00a9899d5164a8f167"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalization",
+      "source_sha256": "0ab84e5e370547398477d17994c75dfc2c4023afd749dc29fb935f126aa6ce43"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineUniformCertificate",
+      "source_sha256": "ac907473c083c32597f8091e0344cb097199fd534a5cc3dcdbcacdb4790d582a"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.AffineGeometry",
+      "source_sha256": "dd2a0ecf4822e5b79c32122a93e0328a9395bc60742ba0e481094880e483f3b1"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.SignTolerance",
+      "source_sha256": "cb2178bc25b84d2f20137ab4cc97eead949dbe555a01115e97ae6c6aa66241b1"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.Model",
+      "source_sha256": "40220af0c9a77488792a482282cd2467c3d693e87415c0b089e019925c592f06"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.MonomialOrder",
+      "source_sha256": "03963f68dd8289a69ea6fdb4845d9c7fe9fe8c9924950b28495791281a4bd8ec"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PlateauCertificate",
+      "source_sha256": "6d0a31b02ed6dcc33854792250f59822f6ff7a7e31395b45bac3b00be1358955"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PlateauGeometry",
+      "source_sha256": "bacb6c972915beab2d0165e43169a498b4f56d50b82167b3248828abb6277624"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PolyhedronGeometry",
+      "source_sha256": "be2234fcea6774f88bfd21033685649bec4d7a5a82b638b65910ace091d5e127"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.SmallParameter",
+      "source_sha256": "4fb61b453eb5ab05db822088e1f28e2c399b8679eb67ec5e14a95fa1ec811f66"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ReciprocalBox",
+      "source_sha256": "ffe30e0689558b6f60336544a818096900d6a53cad3abc58405eb2bff6b7da89"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GeometricFamily",
+      "source_sha256": "03f4236dc18c9f5805437e55d8bc8bbea4ecbd3c87f36b21aa91d25314306c94"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FiniteMinAC",
+      "source_sha256": "84201a46e1983400770f3adf50170906f671e1d3fc83b869712e36f5a30d8a22"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ActiveMinimumDrift",
+      "source_sha256": "dffe72a53635ba4c75904b0b0333f153940c9e2bdd82d919fc1fcf4bb1cd77c2"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CappedMinimumAC",
+      "source_sha256": "57bc841fdfd9a7c4361a921132302431fd25ee2f013eca681a62392c214d59a2"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.AffineObservable",
+      "source_sha256": "6686ad076485d2c75abbc93e693c941d95d22c155c10eaeb3a52095fb7691966"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ObservableDynamics",
+      "source_sha256": "0ab2baa94cdc85e235285f99cead4f3c4648924a06ec951458b4d4f36ec8a4f5"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticWitness",
+      "source_sha256": "fd9d9c074a6db26f742308a94305b863472393cb4ba2177c6738042e0f8c531b"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.RateBoxDrift",
+      "source_sha256": "6df726fcdb52168834ac56dac2f16d6cb24f97ef5ea36caf1e7ba0be3cfb6fe4"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MeasurablePicard",
+      "source_sha256": "d33bdf334df3c4ff3037fdd1a592481e2858868037d2b5a1faccf8662a26a6b5"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionModel",
+      "source_sha256": "e5f8e15cfc8ab6d3d97c3f3f25c1dffb428122c9783a6925938b853b409122c3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MeasurablePicardIteration",
+      "source_sha256": "d513b8d16176b401445d71b7d1f7f469746841b2a1d5349bdc2aaca889696a17"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CaratheodoryCurve",
+      "source_sha256": "09b045d9deb443f2f5a9eea46bd38a7c731a15e54b60938fad5507dae3bfb8a7"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionRegularity",
+      "source_sha256": "78cd632af8421fbc68115d9f788db889025ffc4043cd289eb21c05e84c082a74"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BoundedField",
+      "source_sha256": "3f978ce56a11ed67f02e5f2813b4f6d6ebf24b77134041ad1f4c3c83ea369494"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ClampExtension",
+      "source_sha256": "d61634c058dc0b96bd9eac2baa5615e0f518714349e52bebf94aaeb530cfe636"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ClampedMassAction",
+      "source_sha256": "398947f02eebc10df48315150c3e3183e0a6701eb648574c062e252b4c2f743c"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ClassPreservation",
+      "source_sha256": "92665a87774918763591f38feb4cd924efe39b5dde7cae331001bf540f53b6bc"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GlobalBoundedCurve",
+      "source_sha256": "1acd98e60e2eb3b5e076ab1d7d342cdb25137400f6496f9a375320833316ae28"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.NetworkDrift",
+      "source_sha256": "a5198a61d3e1a3dd5829538f47aad24dbed67f9abeadc0bb2fcc7ce19d9d0ae4"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FamilyPlateau",
+      "source_sha256": "67bebef242cb899dbe52681d4d7d38baf4d4f3fb6a195f8bd2f7d06a12f80f78"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticBarrier",
+      "source_sha256": "1eac48259f169a34eeadf4af4257c44704f4a7e4c28cad8001e859cf5d2214c5"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticTrapping",
+      "source_sha256": "0ef8837c8a9d15597c13c410b0c4d4fdd4ab4cd9c77a85518d85de2aa3d78767"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ForwardUniqueness",
+      "source_sha256": "3cb3fe9928a6f885741d509ae4a38393248e58aa789a90c13937dac1462aa3ed"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.PlateauBox",
+      "source_sha256": "b9884f1a0bf8dde60312ef9e8093a2076a09d1cc8a33cc32959d32859829c847"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GlobalMassAction",
+      "source_sha256": "edcdb17811aab4af887a4fb4d20f8cc7a30e3baac9fe2347cb0ae51d736ee846"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BarrierFamily",
+      "source_sha256": "35920bb9b88ad42a90877c43307886bfaade9035d25fd8b90fd8f8866476fbfd"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BarrierInvariance",
+      "source_sha256": "d184efc14d2525de381eab92c19d7d2a387ef0c328bc53ceabaf680f0c86a814"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FiniteEntryAC",
+      "source_sha256": "95162749e6c4dc15eddd918c4a253f2aee514e49172e3e2b707f0d722dce5d60"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.TailFiniteEntryAC",
+      "source_sha256": "c8885d927815b31681581a2a73a3df1195057e7dc581a4f7be793483f96859ab"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionDynamics",
+      "source_sha256": "e0c2a415e6d703093111c3e623198b9ad1eaab44509816b270e113fb5aa6844b"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ScaleIteration",
+      "source_sha256": "68fe8d3882f56625455d2bd7c5f850dad963f44a19e558d2b174278a05fa33fb"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.UniformScaleAbsorption",
+      "source_sha256": "fbbcab62e7dad009c479513f4fc81d77094d64e29e5f6943799a5572f8f07a4a"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.DyadicCoverage",
+      "source_sha256": "ff104e5020a73175eceb46c8ad5fb96d78c6e6d450e6a5908975593c15b8c771"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CompactCoverage",
+      "source_sha256": "65572d599101dabbf07aceeef479b48536b5b191145ae32a18991d24690da6ea"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CaratheodoryInterface",
+      "source_sha256": "51dbc68758c35f9b1539bcc68df7158abb76b9dbbfd12ef3995e290eead3f230"
+    }
+  ],
+  "current_model_bridge_verified": false,
+  "current_target_port_verified": false,
+  "note": "Saved verification authenticates the scientific supplier source; it does not verify new model bridges or target-toolchain ports."
+}

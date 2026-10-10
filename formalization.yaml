@@ -1,0 +1,161 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Realizations and dynamics of shared-resource mass-action systems",
+    "description": "Ordinary mass-action realizations are characterized for a finite family of two-species modules coupled through a shared resource and buffer. Every positive parameter vector admits a strongly connected realization of the same polynomial field. A complex-balanced realization at a prescribed positive state exists exactly when the state is stationary and two explicit local flux inequalities hold, even when arbitrary finite auxiliary complexes on the same species are allowed. An explicit endpoint sign test determines the untransported heterogeneous parameter locus, and the state criterion extends to directed transfers of both private species. A homogeneous specialization has the sharp sharing threshold v <= n/8, including equality. Global positive solutions and permanence uniform over compact sets of initial conditions are established. For d >= 1, the positive equilibrium is unique and is locally exponentially stable in the homogeneous family. Complex-balanced realizations yield global convergence, including with transport, and local exponential stability is established for the transported complex-balanced family. An exact example at d = 1/10 has three positive equilibria, two locally exponentially stable and one unstable.",
+    "authors": [
+      "Michael Mislan"
+    ],
+    "responsible_maintainers": [
+      "Michael Mislan"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.DS",
+      "q-bio.MN"
+    ],
+    "msc2020": [
+      "34D20",
+      "37N25",
+      "92C42"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Realizations and dynamics of shared-resource mass-action systems",
+      "type": "paper",
+      "relationship": "formalizes",
+      "location": "paper/main.pdf",
+      "note": "Companion manuscript."
+    },
+    {
+      "title": "An efficient characterization of complex-balanced, detailed-balanced, and weakly reversible systems",
+      "type": "paper",
+      "relationship": "background",
+      "location": "https://arxiv.org/abs/1812.06214v4"
+    },
+    {
+      "title": "A flux-based approach for analyzing the disguised toric locus of reaction networks",
+      "type": "paper",
+      "relationship": "background",
+      "location": "https://arxiv.org/abs/2510.03621v3"
+    },
+    {
+      "title": "Disguised complex balance via positive algebraic geometry",
+      "type": "paper",
+      "relationship": "background",
+      "location": "https://arxiv.org/abs/2607.04810v1"
+    }
+  ],
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "Codex",
+        "models": [],
+        "tool_setup": "AI-assisted source analysis, proof drafting, manuscript editing and exact arithmetic."
+      }
+    ],
+    "notes": "The development and manuscript were prepared with AI assistance; exact model identifiers were not recorded for every stage."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "The complete eleven-declaration Solution has passed strict Lean 4.35.0-rc2 compilation and standard-axiom probes. An independent Mathlib-only Challenge has passed statement comparison and all six bundled kernel checks. The offline pinned Lake environment is checked. Earlier native Lean 4.30.0 checks and reused supplier target artifacts are labelled separately. Agent review checks model semantics and paper alignment; no independent human peer review or Palomar editorial acceptance is asserted."
+  },
+  "alignment": {
+    "namespace": "SharedResourceSubmission",
+    "statements": [
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.realization_core",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.sharing_threshold",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.sharing_equality_witness",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.unique_positive_equilibrium",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.uniform_permanence",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.homogeneous_nonlinear_stability",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.complex_balanced_global_convergence",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.exact_bistability_and_instability",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.transported_uniform_permanence",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.transported_complex_balanced_global_convergence",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      },
+      {
+        "source": "Companion manuscript",
+        "lean": "SharedResourceSubmission.transported_complex_balanced_nonlinear_stability",
+        "module": "Challenge",
+        "status": "verified",
+        "note": "Complete model endpoint strictly checked on the submission pins and compared against its independent ordinary statement; see verification/local-check.json and CLAIM_MAP.md."
+      }
+    ]
+  },
+  "related_formalizations": [
+    {
+      "id": "https://github.com/mmislan/palomar-endotactic-permanence/tree/c72c945264565397ecc3eee779e6bd5f3f3a061d",
+      "relationship": "builds-on",
+      "note": "Includes the 66-module natural-complex compact-permanence supplier, with exact native source hashes and the separately authenticated prior target port. Its saved checks do not certify the new shared-resource model bridges."
+    },
+    {
+      "id": "https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/MassAction",
+      "relationship": "builds-on",
+      "note": "The permanence supplier adapts the imported finite affine barrier development, with upstream Apache-2.0 attribution and exact source provenance."
+    }
+  ]
+}

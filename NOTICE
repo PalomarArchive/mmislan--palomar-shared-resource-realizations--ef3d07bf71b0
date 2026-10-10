@@ -1,0 +1,17 @@
+Shared-resource mass-action realizations and dynamics
+Original contribution and responsible maintainer: Michael Mislan.
+Apache-2.0 covers the original proof development and companion manuscript.
+
+The selected closure reuses the local DisguisedToricAssemblies and
+CoreCouplingCAC modules listed in MIGRATION_PROVENANCE.json. Their exact
+research source bytes and source identities are preserved in the input bundle.
+Mathlib and its pinned Git dependencies retain their upstream licenses.
+The generated HomogeneousHurwitz proof body is preserved, with only the
+documented module visibility transformation.
+
+The selected EndotacticPermanence supplier closure is preserved under Apache-2.0.
+Its imported affine mass-action sources derive from OpenAI's math repository at
+commit adc7f1241b42e322a6451854ab7e4b4c146bf78a. The source URLs and hashes are
+recorded in PERMANENCE_UPSTREAM_PROVENANCE.json; selected local module identities
+and hashes are recorded in MIGRATION_PROVENANCE.json. Saved verification of that
+supplier does not certify the new model bridges or their target-toolchain ports.

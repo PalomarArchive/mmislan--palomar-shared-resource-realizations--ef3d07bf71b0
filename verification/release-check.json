@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "kind": "file-only release audit; no Lean or verifier execution",
+  "checked_source_files": 173,
+  "source_hashes_match_saved_verification": true,
+  "unchanged_build_configuration_and_receipts": [
+    "comparator.json",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "lean-toolchain",
+    "verification/local-check.json",
+    "verification/supplier-reuse.json",
+    "verification/target-artifacts.json"
+  ],
+  "metadata_schema": "v0.4",
+  "selected_declarations": 11,
+  "verification_evidence": "local-check.json",
+  "paper_evidence_note": "The paper hashes in local-check.json identify the original reviewed manuscript. This release changes its title and one abstract sentence only; the current paper is identified below. Proof sources and all verification evidence are unchanged.",
+  "paper": {
+    "pdf": "paper/main.pdf",
+    "sha256": "6a8bf6327627f838af5e561eb77176d42b2ace1c181d13a84fa5e93db68bdd1a",
+    "pages": 22,
+    "tex_build": "PASS",
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "off_page_text_offsets": false,
+    "visual_review": "PASS: 22 rendered pages inspected",
+    "lean_executed": false,
+    "source_sha256": "6a4d2eff219334ad4bb8a4309a069f7a75a91c47265e6dea8c9b0a6d0f8a1508"
+  },
+  "publication_performed": false,
+  "intake_performed": false
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharedResourceSubmission.realization_core",
+    "SharedResourceSubmission.sharing_threshold",
+    "SharedResourceSubmission.sharing_equality_witness",
+    "SharedResourceSubmission.unique_positive_equilibrium",
+    "SharedResourceSubmission.uniform_permanence",
+    "SharedResourceSubmission.homogeneous_nonlinear_stability",
+    "SharedResourceSubmission.complex_balanced_global_convergence",
+    "SharedResourceSubmission.exact_bistability_and_instability",
+    "SharedResourceSubmission.transported_uniform_permanence",
+    "SharedResourceSubmission.transported_complex_balanced_global_convergence",
+    "SharedResourceSubmission.transported_complex_balanced_nonlinear_stability"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

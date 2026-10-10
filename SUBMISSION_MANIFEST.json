@@ -1,0 +1,1060 @@
+{
+  "scope": "Release source manifest",
+  "files": [
+    {
+      "path": ".github/workflows/palomar-check.yml",
+      "bytes": 759,
+      "sha256": "02cd7907c31d38185a245ce00dd9c71718fff2863fc5ff447e40e0f26d69b12a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 29,
+      "sha256": "c5e849a047287b5a1514a350175e5b90c8360133425c8a06b29b69f3f9faf292"
+    },
+    {
+      "path": "anc/experiments/exact_counterexample_audit.py",
+      "bytes": 2279,
+      "sha256": "4ce46666a28736b70e2abaf8a3cdeb960e18ec15f124d98fc41c97f6bb60e18b"
+    },
+    {
+      "path": "anc/experiments/exact_middle_chetaev_audit.py",
+      "bytes": 2848,
+      "sha256": "79c5d9a20748b6845c7c2a3afd14b6e6c97f28782d9093ee9c30f946b95b8482"
+    },
+    {
+      "path": "anc/experiments/homogeneous_hurwitz_certificate.py",
+      "bytes": 20574,
+      "sha256": "e7da0155280fd440329785253b520f5975f4eb47029e6479cd491c7e22b32a47"
+    },
+    {
+      "path": "anc/experiments/outside_locus_examples.py",
+      "bytes": 6358,
+      "sha256": "370d249932c2182610437092e24a62063f79f16424880f1db52680369bddb20a"
+    },
+    {
+      "path": "anc/experiments/realization_diagnostic.py",
+      "bytes": 8378,
+      "sha256": "20699ff681e64111a7e03f7078a4b174c9cb7b6afc3aa5ae86e4c0d91d818910"
+    },
+    {
+      "path": "anc/experiments/sharing_intervals.py",
+      "bytes": 3681,
+      "sha256": "e82d5de5622d72e0be71b508ebc0b4f352edf895772329e55bcdbcd62d993b7e"
+    },
+    {
+      "path": "anc/receipts/compact_permanence.historical.json",
+      "bytes": 12294,
+      "sha256": "0de6bfc86999edf0cf64b35c42877f12287e4ca7e3a856fee80f906fd544b47c"
+    },
+    {
+      "path": "anc/receipts/EXACT_COUNTEREXAMPLE_AUDIT.json",
+      "bytes": 1772,
+      "sha256": "87f8f3ebbdbe575c84b71882f15a2dbac4b846bec48dad258981270b2eef1a49"
+    },
+    {
+      "path": "anc/receipts/homogeneous_hurwitz_certificate.json",
+      "bytes": 837,
+      "sha256": "692a491609827c2706b2bd1eed698819023e000fb5315d386d6d8487d295179a"
+    },
+    {
+      "path": "anc/receipts/HomogeneousHurwitz.verify.json",
+      "bytes": 14671,
+      "sha256": "3c32b86f974f26a67ccc971b60757bd245b86acf17b14a89ff149222bed702bf"
+    },
+    {
+      "path": "anc/receipts/MIDDLE_CHETAEV_AUDIT.json",
+      "bytes": 1559,
+      "sha256": "b0ee9d92dd9b726f4aadedaf00e342a0e523e88ef3ad4563170bd5c7bf54a901"
+    },
+    {
+      "path": "anc/receipts/outside_locus_examples.json",
+      "bytes": 634,
+      "sha256": "1a2b567e91fb48b98711f01df6373598ec2316cfeab1d84e42c1df8553fdc90f"
+    },
+    {
+      "path": "anc/receipts/PublicationMain.verify.json",
+      "bytes": 26547,
+      "sha256": "735b5cedeefc93f3219cf646a6498173577ab8e89b4034570fc6aa7dc09584e5"
+    },
+    {
+      "path": "anc/receipts/realization_diagnostic.json",
+      "bytes": 41605,
+      "sha256": "6efc73ca16984f4d7221ca4e77913b32eda27720a3e770b9e2bd6a4f7012725a"
+    },
+    {
+      "path": "anc/receipts/sharing_intervals.json",
+      "bytes": 10271,
+      "sha256": "151f2cb648d2ec3176581c467fbe0f2eb08d8de0b79116671150339f2c862dba"
+    },
+    {
+      "path": "BUILD.md",
+      "bytes": 3307,
+      "sha256": "a1485785ed56d21a1d34543461f336aea43517707e57a130f04b61cf4727bb35"
+    },
+    {
+      "path": "Challenge.lean",
+      "bytes": 27026,
+      "sha256": "bbffb19eb9b1a2db5c1ac7848eb7f01b140c5b6c1a4b196146b26dabbba07d8a"
+    },
+    {
+      "path": "CLAIM_MAP.md",
+      "bytes": 3433,
+      "sha256": "d9a7ca9e8d4f2bb6f8ec7e55b9182fa2cf434457be921e60ee3b341893e032ac"
+    },
+    {
+      "path": "comparator.json",
+      "bytes": 892,
+      "sha256": "f24d0da796839256e3860e03e118094487c35c427ceccc15b98a339a21de09ac"
+    },
+    {
+      "path": "formalization.yaml",
+      "bytes": 8815,
+      "sha256": "c231d49ab55e57b792add1982393e87efe2fdc2dbd9148584128a97510a95a03"
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3681,
+      "sha256": "34ee7f1de51171720b2208d793738c87c55564a76750a2958256038c07826b94"
+    },
+    {
+      "path": "lakefile.toml",
+      "bytes": 468,
+      "sha256": "a2ac014e83e7fd1b6f46e7ea059ae7346912f2e05b145f29b42a6a1caa64ec43"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 29,
+      "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11558,
+      "sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363"
+    },
+    {
+      "path": "MIGRATION_PROVENANCE.json",
+      "bytes": 153532,
+      "sha256": "5023f3c56046e497adf1ca669d79ce00cab5ca893b29d0c6efed11e660704da9"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1100,
+      "sha256": "a38ce06f235334b060544241f8f594b0a9666f83ef48323dd4cfbdff6de40d49"
+    },
+    {
+      "path": "paper/figures/fig_branch.pdf",
+      "bytes": 68952,
+      "sha256": "5d53041853d78a15d0bc533057146c14f82f06ac7a92cf11c689a6e0a3d02e1c"
+    },
+    {
+      "path": "paper/figures/fig_gap.pdf",
+      "bytes": 70344,
+      "sha256": "e6a12b6851b2908c38ccfe4bf1327245cee50f27e12c77e6c02299812cd70ba2"
+    },
+    {
+      "path": "paper/main.pdf",
+      "bytes": 636677,
+      "sha256": "6a8bf6327627f838af5e561eb77176d42b2ace1c181d13a84fa5e93db68bdd1a"
+    },
+    {
+      "path": "paper/main.tex",
+      "bytes": 70815,
+      "sha256": "6a4d2eff219334ad4bb8a4309a069f7a75a91c47265e6dea8c9b0a6d0f8a1508"
+    },
+    {
+      "path": "PERMANENCE_UPSTREAM_PROVENANCE.json",
+      "bytes": 14246,
+      "sha256": "2e78bd15b8218eaa8594fdd07355f75fa03a879f6044f04d72007cfb88389f1d"
+    },
+    {
+      "path": "proofs/CoreCouplingCAC/Isolation.lean",
+      "bytes": 3323,
+      "sha256": "a0af1df60f2ee526e52db178f314d0ceb9bff48a1e7f19bb73c3868830cffac6"
+    },
+    {
+      "path": "proofs/CoreCouplingCAC/Source.lean",
+      "bytes": 2289,
+      "sha256": "6c6885fd45b71326d127ab1b89c47e36dd5f12ea66ad604268660838b19eab87"
+    },
+    {
+      "path": "proofs/CoreCouplingCAC/SourceAdapter.lean",
+      "bytes": 3072,
+      "sha256": "7da0df50ebdc62b7301cb458ecb4b8bc79749036026b4e71d08fe28231a9deac"
+    },
+    {
+      "path": "proofs/DisguisedToricAssemblies/BalancedFlux.lean",
+      "bytes": 1181,
+      "sha256": "3c72cef1f9d5021413e9763f9215bc5fbca6ba0f216a470d1dc590d17d486127"
+    },
+    {
+      "path": "proofs/DisguisedToricAssemblies/CACFluxConstruction.lean",
+      "bytes": 4529,
+      "sha256": "5742b29d03b2316a696f05b53b365c0ea66d95c72004930fde288215163a8b34"
+    },
+    {
+      "path": "proofs/DisguisedToricAssemblies/CACSufficient.lean",
+      "bytes": 2736,
+      "sha256": "988b9bbdaef5184fa877c3c58f8feee72494d8575abe89611ffa4f9667c3154e"
+    },
+    {
+      "path": "proofs/DisguisedToricAssemblies/ConvexDual.lean",
+      "bytes": 3921,
+      "sha256": "89a92f74e577b0e411ad9e49c69f786255bc9f889aa83eb0c11a8a2abaa5a4ca"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ActiveMinimumDrift.lean",
+      "bytes": 2050,
+      "sha256": "66013adbb8dd0ff19951b0cdc4c4efd81001557858c7927c68fd5e87aa5efa02"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/AffineGeometry.lean",
+      "bytes": 898,
+      "sha256": "d82281c68c74674de49e3ad451f82968f07a34ecc10f12f0da5f617fd369d1a6"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/AffineObservable.lean",
+      "bytes": 3010,
+      "sha256": "0f76687ef4aaabd65bbc69cbbcea30a998de993e5089d588557352b0a8e397a0"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/BarrierFamily.lean",
+      "bytes": 3061,
+      "sha256": "4db6da7b7855f4effcbcf2067e19cd2f9a247f6f8c014500a503f7edf45d411c"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/BarrierInvariance.lean",
+      "bytes": 1239,
+      "sha256": "a25b3a9f883ca82473b1fc4cd98422dd3fc214120df4a174d57776875641d9ab"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/BoundedField.lean",
+      "bytes": 5029,
+      "sha256": "b229e6d8f5b56b99ae97b39648f1cd53baa1073f7a9998b900c0707b9f97127b"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/CappedMinimumAC.lean",
+      "bytes": 2251,
+      "sha256": "9d732fac73215b95d2cc118cf4f51a65f110e6271ef748d1ab9641fec4ca113f"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/CaratheodoryCurve.lean",
+      "bytes": 3443,
+      "sha256": "bd467fca6751fe7dafe5c4770c9ba31bf2cca2a5328551c483a334c988f63fbb"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/CaratheodoryInterface.lean",
+      "bytes": 3419,
+      "sha256": "c6ea0f436269e52f6cdaffad312fdb93f5cc1c88d8f5a326949311e6211e9faf"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ClampedMassAction.lean",
+      "bytes": 3526,
+      "sha256": "874d6719c976104b92acada846d891862cf5c0821468c1ce769a59102851f785"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ClassPreservation.lean",
+      "bytes": 2002,
+      "sha256": "252f2dd6e3aa6c48173c1fbb336fba0c3cde3c00ce9886599a2a5265e51d9769"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/CompactCoverage.lean",
+      "bytes": 2635,
+      "sha256": "2e7f5dd967bc42169724faffd7053f095d06a36253d1b693d09fc3164a5236c5"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/CompactPermanence.lean",
+      "bytes": 5367,
+      "sha256": "10a229d501902ba01700fe985ea54328503c298037d2cf1bea72986d8110aa9f"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/DyadicCoverage.lean",
+      "bytes": 2001,
+      "sha256": "17c4341f13c37ceed19680966eeb807d3eb94d4123b5b64334d9a6d2bc8b5930"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/EndotacticBarrier.lean",
+      "bytes": 6206,
+      "sha256": "99de806cc7a2a7e037c0a8e607043ac58f4d5a34019a00d63a95adc3b470db05"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/EndotacticTrapping.lean",
+      "bytes": 4842,
+      "sha256": "2412d62f7816b66170cf864c95917e9fa19e0b39ce5a69b27896e67deba38c4e"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/EndotacticWitness.lean",
+      "bytes": 2094,
+      "sha256": "59d76daf720bb1dbeda7f3774c927ee5437345501465733d9482e3a3567c04b1"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/FamilyPlateau.lean",
+      "bytes": 6857,
+      "sha256": "785e3b8606a5bd6261168db2b9baaa47495ccbe3aa6968318857bd385159c7bf"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/FiniteEntryAC.lean",
+      "bytes": 1827,
+      "sha256": "8bec2f6e69798d519f49822e2392d5b43f714f362559673d03c40fa2ed7d3129"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/FiniteMinAC.lean",
+      "bytes": 3502,
+      "sha256": "a07c4a0eed8de6ee3b6305c7b4c4b769792af4724fe183205f1320c7970e7109"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ForwardUniqueness.lean",
+      "bytes": 3091,
+      "sha256": "4de134435a41b5aeb308000cb81fb51c0a8f403d30ef35e325acfc4b7b15227a"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/GeometricFamily.lean",
+      "bytes": 4167,
+      "sha256": "087b087691dec109e842c0e7dba767f27a2b807e27a255746155b1fe51781f06"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/GlobalBoundedCurve.lean",
+      "bytes": 2796,
+      "sha256": "6a15e8b81ba8fac15bddd20751d14c70e5e0580e23d9a6a91585c4a3a51eed2c"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/GlobalMassAction.lean",
+      "bytes": 1891,
+      "sha256": "ea09ff52ff38de4ccc23139cd14104908dae829300c65f18c9413b35a4a9ca87"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/ActivityLimits.lean",
+      "bytes": 5095,
+      "sha256": "7566767d5a14612670c8cd15db99265ba19dc6f4324d39be899525f576e93a72"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineCertificates.lean",
+      "bytes": 6352,
+      "sha256": "02cd7d9662206a7d79aefcf62a9cd483c2f28ef609e4dcabebaf092377756414"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineExistence.lean",
+      "bytes": 1380,
+      "sha256": "34543a47375009d51df081ceb140a0c7ff7fa8a7cdddf7c5d1f5566be68a758e"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineGlobalGluing.lean",
+      "bytes": 14643,
+      "sha256": "7cf47bc4298cb3d124e6126ffd2597ac05fc5241b8dc641aa50d9fc7a31ef719"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineGluing.lean",
+      "bytes": 8259,
+      "sha256": "9d00a1f1ef7e542981cbce72c7919ba0d6fa69118e7b35a4dbde8f9dfc2271ce"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineLayers.lean",
+      "bytes": 11898,
+      "sha256": "034864c1570dcfd120246a3068da5f53cdedb6aa68825a1a776bf41ef74f2f73"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineLocalBand.lean",
+      "bytes": 4484,
+      "sha256": "c695f64b34c20e8e2d6f53abbf2d670d425c49beb618bcf33838052346ed40e3"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineLocalConstructor.lean",
+      "bytes": 1848,
+      "sha256": "7d6beba0bbeb9d143b0ab77d11bd21046ef0281ad5f3672710d6af7b2a042a5a"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineLocalization.lean",
+      "bytes": 9300,
+      "sha256": "f27ae8643751c9c6bc4b593f9cfd0e363a128cd6b4dd511bb584e06552ebf228"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/AffineUniformCertificate.lean",
+      "bytes": 1621,
+      "sha256": "f6f930ee3f8a015b572e1a30bc2473ff33d81c6e08a213537b2f78639b8aed70"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/ClampExtension.lean",
+      "bytes": 3593,
+      "sha256": "f05c621cf2381463b732b4893cc28f1bea43aa36435a372430c9cb9dce79d1e5"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/CoordinateEmbedding.lean",
+      "bytes": 8899,
+      "sha256": "8be1d084cda365a2c47421464bb54ed88d0873a1780b32666dba66428ab1d4cf"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/FixedMinimum.lean",
+      "bytes": 6796,
+      "sha256": "8d92c474bd77b81ed6936f803a7206d3e7296d583285368666a350ef2aa1bdf8"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/FixedMinimumEstimates.lean",
+      "bytes": 12361,
+      "sha256": "ce75fd5e3587fdb2b340de183c31dbb44c3385cb51c8049bf9f9d7daafac635a"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/GlueLocalCertificates.lean",
+      "bytes": 2693,
+      "sha256": "ebb3df9eba1e5a0140b2728831f2d5637c970ff10a6e3826aaf33d70407be7ba"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/IntervalGluing.lean",
+      "bytes": 10669,
+      "sha256": "df6c63dfdc0eda5af8af4df3aefa7c29c7fb2971eaf2fb613a88e13f060555f9"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/LayerSequence.lean",
+      "bytes": 2206,
+      "sha256": "bc46456e1af65dcb6bbae52e4685f709c59802cf783a93d0687cdff04b86e605"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/LocalCertificateRadius.lean",
+      "bytes": 1652,
+      "sha256": "217dd7dd06050b5ac44424934faf2236480adc61593314b1812b1a2bf75f2e77"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/Model.lean",
+      "bytes": 3035,
+      "sha256": "e112cd8cf9d72dca2e174b81ff313e2685ea05c628a9205107b465740846dbed"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/MonomialOrder.lean",
+      "bytes": 6672,
+      "sha256": "8d7179c73491db9a294e25337b800e48795eb80637cac2385a1e45bfbcd629eb"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/PlateauCertificate.lean",
+      "bytes": 3539,
+      "sha256": "37788f21b1b7814c6ce3403b842422830b568cd6dc36a5b319106e7318fcbedb"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/PlateauGeometry.lean",
+      "bytes": 5320,
+      "sha256": "b4157d5eea79378fceb4cfdda4b13fa749aad501ce108402cf69cd64b7156cfd"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/PolyhedronGeometry.lean",
+      "bytes": 6472,
+      "sha256": "f8f0ff760cbd4a6ddd652e908b4e497e683f9e77d4a8e543711b606e1180386e"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/PowerAsymptotics.lean",
+      "bytes": 4249,
+      "sha256": "94d5f1568a4eb76e98684d92842a641ecf8383f6f8ed4ed2b9fcc7511e782079"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/ReciprocalBox.lean",
+      "bytes": 3023,
+      "sha256": "dacd6a1c60b0ce6989e79d7071f73f420d5d895b58d978cdc284a3da4ed1ca9c"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/SignTolerance.lean",
+      "bytes": 5445,
+      "sha256": "086f4163aea0468a0ccecb3453e0aac2d8023bbfc4ea79eb08918978564a55c7"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/SmallParameter.lean",
+      "bytes": 7550,
+      "sha256": "870955937b300eae6fca2fcf72c233e5a95de9d9a112bb871501858f68b4a024"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/TypeFamily.lean",
+      "bytes": 6390,
+      "sha256": "60055a98637048403a17d99a36bf42e293fe66dfe0db8fc03ec93047f508abce"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/TypeFamilyCertificate.lean",
+      "bytes": 4304,
+      "sha256": "42be40066e5323e69d3c21669bb58c580c4330f302ffc63de8777d0f7b00cbd5"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/Imported/UniformOffsetDecay.lean",
+      "bytes": 4635,
+      "sha256": "61ae661cc17643d2659941c825399d9275757ca8984dcf8a05909117a6fae4b9"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/MassActionDynamics.lean",
+      "bytes": 4045,
+      "sha256": "4846e56187553eb85fd943afba7bd71555cfd16ad38ecc98747eb5b830fa617b"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/MassActionModel.lean",
+      "bytes": 2820,
+      "sha256": "763cf10190ac094758e89aa2b83060a1457bfd9437d1cb2ddfbb4756cf040ae4"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/MassActionRegularity.lean",
+      "bytes": 2239,
+      "sha256": "7c110eb183d4ab679e31406e97525631ab9e9c6424e0bae341b6ffdc2c9f518e"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/MeasurablePicard.lean",
+      "bytes": 5481,
+      "sha256": "75bbd9ce24fec3cab58729b1b23f132f1acf811671e60d0c4ca167cfef52ed08"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/MeasurablePicardIteration.lean",
+      "bytes": 5007,
+      "sha256": "35dee2cc02729691806c8d5e93d07f0c492c6e5c12af62e54425bcba34228693"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/NetworkDrift.lean",
+      "bytes": 5590,
+      "sha256": "50c8d20505cf8f7f76646009f81a3a41229a908916da7d834121e8912c107dcd"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ObservableDynamics.lean",
+      "bytes": 5093,
+      "sha256": "8ef9e437dfdfe14dc295d8b74047eb3317c6bcf17c29a0c1e44c9c716b614719"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/PlateauBox.lean",
+      "bytes": 2070,
+      "sha256": "195a7e49741c544b3c9ebe1475d2936f911ea9a4d9074c8f94f04945b8a0b2f1"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/RateBoxDrift.lean",
+      "bytes": 3205,
+      "sha256": "974ca4f8560501c7d2b1c0bbbf3e2e843bdb58f13dd2dc2afec38e7bc9a9b39e"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/ScaleIteration.lean",
+      "bytes": 2639,
+      "sha256": "8d473e41dafa94abb528f08d12d472399a90401f1282062ed8f12e79e73fabcb"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/TailFiniteEntryAC.lean",
+      "bytes": 1713,
+      "sha256": "b7bf4d3dea381dc2f0125d925bec1e1f878362e77003ae22335238513840621f"
+    },
+    {
+      "path": "proofs/EndotacticPermanence/UniformScaleAbsorption.lean",
+      "bytes": 3376,
+      "sha256": "b4d2a5b6f6551277707a8d2ed32a9c8b7e6c419dd678f1aa3c578a8fae6e554e"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/AutonomousRegularity.lean",
+      "bytes": 3883,
+      "sha256": "fca3e3852a4a160b8b29f3039715e9de4d8a0bcd16fbe2f84543cbc1050d687b"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/BalancedRowsExtraction.lean",
+      "bytes": 2352,
+      "sha256": "52b30f7f6346d48a253001f162aaffb7b5255d3f9cf1db049b19aa4c646644cc"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/BilinearEnergy.lean",
+      "bytes": 4611,
+      "sha256": "492dc5a3858780045bbd25ec9eb5dfb965dcd7176d04e05af01dc257344bf4a9"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/BlockEnergy.lean",
+      "bytes": 6551,
+      "sha256": "7cbba3b5389f2f919a54c8c33c7ccaee4204c8236f878d8b54e1ea88f550779a"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/BlockSpectrum.lean",
+      "bytes": 1991,
+      "sha256": "3f1d24ff9502722da782ed508a6d7a47e713996ad04827f72a60228f588ee45b"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CertifiedBlockEnergy.lean",
+      "bytes": 6076,
+      "sha256": "1b71178482777ec580091eb01f3d576169badcc6cce169e2651bb2f27f08e387"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/ChetaevEstimate.lean",
+      "bytes": 6381,
+      "sha256": "c7005936f3640c12b21b05bdc1918c645adf788cbf397f8227efd59dc00b1b50"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CirculationCoercivity.lean",
+      "bytes": 4129,
+      "sha256": "0fc966ed9332553b75fb9a2a4136256948e8aca54b306ca7a843aaffa8973587"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CirculationEntropy.lean",
+      "bytes": 4071,
+      "sha256": "e9169907bb2b3cbecd7c2e0c413bf99ef97aa446d4f46fc0e61b79b4df63c372"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/ClassicalPermanence.lean",
+      "bytes": 6080,
+      "sha256": "a9d88fd053e6ee5698fc12de95f868c2044cbf9dc953e416053d16a9bda53e90"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CompactLyapunov.lean",
+      "bytes": 4819,
+      "sha256": "83296822b4953638259a17054e6bdfbf782754bcff64ef68f9946b0334681537"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CompanionCalculus.lean",
+      "bytes": 6685,
+      "sha256": "d81c7565f908ed12a64a5888446903828947bb32fc717b87d5cbf99b780215c4"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CompanionEnergy.lean",
+      "bytes": 3977,
+      "sha256": "d70500123ed24afe9a8a89dad1ca7eccc6cc9f93096aedc8e5da01a965398aff"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CoordinateJacobian.lean",
+      "bytes": 5033,
+      "sha256": "cd2c22ed6f4fccf34d4c61145be57890902080acae8e84f1f4b6b07dfc931b84"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CounterexampleDynamics.lean",
+      "bytes": 1725,
+      "sha256": "12473180340b75ce4d65240c9acf2a8620afed1b496a2742ef4e56ed57e4acd8"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CubicCompanionEnergy.lean",
+      "bytes": 6260,
+      "sha256": "ddf129be1dee56173052af12e3d2b98967aadd0f67f0e46566a9224aafa5b4f7"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/CubicHurwitz.lean",
+      "bytes": 1892,
+      "sha256": "e9568e133cacccaf48bfbe09f77dc858a54872a7f441feaf0e4c22bcbaf5e91e"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/DynamicsDefinitions.lean",
+      "bytes": 3318,
+      "sha256": "6a5c18d4638ba7955195f2307dcc2e2212a3ffc742deb7ad01258acac0b9d084"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EnergyBilinearAlgebra.lean",
+      "bytes": 8136,
+      "sha256": "a9f9fb8e89f5f99e314bc027b5098172a97669bfbf5ffeaf79606b5cd99bd603"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EnergyZeros.lean",
+      "bytes": 1704,
+      "sha256": "0c10290f9355e7b9bd074a8195f1c293ddc144e9f302b7427955e787c1fda283"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EntropyConvergence.lean",
+      "bytes": 7404,
+      "sha256": "80acfeb3aea628a1ceb300e1ad44dec951f6713b408b2c6964ec241a2c35bab9"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EntropyCoordinates.lean",
+      "bytes": 4851,
+      "sha256": "130e10735ff6346380f89a26aa02f66189cd1296b0fd1563f62febcc2b3d1eb3"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EntropyFunctional.lean",
+      "bytes": 3781,
+      "sha256": "32b6a00537735972c4235f594e5bfb0e0d5c06b7b805c39f1a8c0fdd16274070"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/EquilibriumStability.lean",
+      "bytes": 6183,
+      "sha256": "c98fcce86ae2e194fef7a0e58d799100b18dc37384f6f6dcfa8b5840aaa746fd"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/ExactCounterexample.lean",
+      "bytes": 6774,
+      "sha256": "cc1366a10e1f396043c0a2584abbcddebe1a03ad3a6cb3445786598fa44442f6"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/ExponentialEstimate.lean",
+      "bytes": 4560,
+      "sha256": "f1ed568b100bfff353d5156311db5a862eadb3789a4ba7a956e1d420d02f2a60"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/GraphGeometry.lean",
+      "bytes": 2305,
+      "sha256": "285ae1f2192aa3c6f51c6618bca18bdf317c832ac2afdd9373391b6367ac9964"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/HomogeneousJacobian.lean",
+      "bytes": 6263,
+      "sha256": "95e08cb702f492cdd7bd29fd31e5ca4a7d4869984979897a4d7963b327f2b30e"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/HomogeneousStability.lean",
+      "bytes": 5033,
+      "sha256": "2f5159db9771cf89db2233a96b5a879ccecd43bad6787a7493e4078a0ee6f542"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/IndexedPermanence.lean",
+      "bytes": 2951,
+      "sha256": "3f2a5b27aa8c9cd27e57918e4098e635798431b477b366793eb2231c555417df"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/LinearCoordinates.lean",
+      "bytes": 2463,
+      "sha256": "4a97c3ef4d07dbb1dad12d0492def44f431cb9847fe86ff3ec8cfb160c3db36d"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MatrixEnergyCalculus.lean",
+      "bytes": 5089,
+      "sha256": "51953c1d5a2800aecd7c9a90e65b9bbb730e1e0cb5cd12bafa91e64ac3f78478"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MatrixQuadraticEnergy.lean",
+      "bytes": 5947,
+      "sha256": "b1c0e6b74192ff950b38f81aa3316b2041a4b006605415fa49d99458e1d9b34e"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MatrixQuarticEnergy.lean",
+      "bytes": 6255,
+      "sha256": "34eee6d83773e83d279ef5498beb7ad14f225effe7e5aa089d30d5a73fe220ed"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MeanCoordinates.lean",
+      "bytes": 4511,
+      "sha256": "25f244edfc1970cc535ce726d248a65f83ba391ebf34c0524661f22f0f180c8e"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MiddleChetaevCertificate.lean",
+      "bytes": 5599,
+      "sha256": "47130aca0206525c4b31264f7b8aa5b2ce9d8a8e0f44237e0b2f2b0c7d501d82"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/MonomialJacobian.lean",
+      "bytes": 4446,
+      "sha256": "73587b5a8c028637e5f897f655e091b5c10909f902007db96cd7cb6f2c27ff0d"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/NaturalNetwork.lean",
+      "bytes": 5123,
+      "sha256": "2dfe214c33fbd1e1a827b510039f3397e818740477e98513601f52eac1cd04cc"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/NonlinearEnergy.lean",
+      "bytes": 3522,
+      "sha256": "0e4d55e0ff7e437ce7925a477e05e7b2a4f783028cbd21372f1594d19b30df0b"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/NonlinearInstability.lean",
+      "bytes": 2996,
+      "sha256": "635caa76ed23a6dab7157e646edeebefdc1bc8668bf90493e4487d9ae4943a90"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/PhysicalBlockEnergy.lean",
+      "bytes": 5218,
+      "sha256": "c7444ebee7cb29699ceb60b607cf3347a181348499dceddb90f0324aea9c3104"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/PositivePerturbations.lean",
+      "bytes": 838,
+      "sha256": "0e0beff117cd23dcca5862b7cc54f4f9fded3bd6fb99febf0c576a882eaa10a6"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/QuadraticBounds.lean",
+      "bytes": 4494,
+      "sha256": "7397d94d347c9e9ebff8516769a83adb0745cd15b730fd46b610232f6913dfa2"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/QuadraticCoercivity.lean",
+      "bytes": 2680,
+      "sha256": "bceb46a8ad3bda9a178e7dd365b8ab4c89c81de999c6efe530ed080bfcaf284b"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/QuarticHurwitz.lean",
+      "bytes": 2803,
+      "sha256": "dec7a46fd973c1bd290feca45970bd9d3dfa12d65af4767c4baa29aabea99b1c"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/ScalarDecay.lean",
+      "bytes": 2920,
+      "sha256": "f761fd6757c6e1408caa27c3a67d739c47ce735663fd65e46a8e85cb219f5adc"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/SharedEntropy.lean",
+      "bytes": 5831,
+      "sha256": "dea744ffa6d203b45245739b596ccc290ae898c35b810e8e99291bbb8b3a0f42"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/SharedNetwork.lean",
+      "bytes": 6194,
+      "sha256": "56845558778c77fa119190dba3e9435c458d1805d8c6cdf1f34b4438cb9d76be"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/StrictCompanionEnergy.lean",
+      "bytes": 4789,
+      "sha256": "7ce6ab7815e155e8495ccae93873fa90e5c9d33b2cacf9a76568b319a6f5203a"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/SubmissionAlgebra.lean",
+      "bytes": 3658,
+      "sha256": "2d2a23f51e962d4e50c05c7428e6a04aae9af99814363eadca29e33a60a13900"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TaylorAlgebra.lean",
+      "bytes": 2214,
+      "sha256": "b7570594c0fc54ff7c49ba75e326f3d0185173a465ec0e388b0a3a5f2505775f"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedBalancedEnergy.lean",
+      "bytes": 2589,
+      "sha256": "266929d0e2eecdb54fcd901422448a3fc867714a8e67bd56d9e5813a6d489f2c"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedBalancedStability.lean",
+      "bytes": 4362,
+      "sha256": "6a079e7ad1a0f4eac5fee461bc732df504b1657c79285e30b170650526c63b92"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedClassicalPermanence.lean",
+      "bytes": 6220,
+      "sha256": "937b9515f7f5fce3054dcf65e8fda126430848a82cfcc321c880b3abf0414b43"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedJacobian.lean",
+      "bytes": 3777,
+      "sha256": "b0239fabee4d3c014d9b6646e2263ea20efcdee31c83b0f9db1a630363e90383"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedNetwork.lean",
+      "bytes": 6158,
+      "sha256": "f27e03c7cfcb17b4effdcc7dcd31ca2485bfb96ca37d1425c9abe7c9e8ea0749"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/TransportedPermanence.lean",
+      "bytes": 2976,
+      "sha256": "c35c06191371161bc2ac086b90a26cbe96bc814d5fa05d2d36506efa144ab1ae"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/UniqueEquilibrium.lean",
+      "bytes": 3815,
+      "sha256": "8ecf810efa9ea997c8bd4b720ab762c516d04e9574c132de3d53d3070cc5131a"
+    },
+    {
+      "path": "proofs/SharedResourceDynamics/WeightedJacobianEnergy.lean",
+      "bytes": 5326,
+      "sha256": "76e7d0addedf93b52a8cc069ac77cafe0f4b7f57fcac51ac0ff1667cdd1c4a1a"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ABTransferCriterion.lean",
+      "bytes": 5944,
+      "sha256": "b0cd28d1b0d46bd0af8ced4afb5ca6b22ab8d1d6424f80a3e121ec291f2751ce"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ABTransferDual.lean",
+      "bytes": 3619,
+      "sha256": "298828e2a3719fe2161d0137a8b6503cae418137da9d6b19c72b0e5a6b8a2ac3"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ABTransferFlux.lean",
+      "bytes": 5273,
+      "sha256": "602b4a080c024723ba11dc59ea91109d8c82696669416cbb49c9b02c8738b0f2"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ABTransferSource.lean",
+      "bytes": 3482,
+      "sha256": "f4a51f9c27554c00aff2c701527d20431328a79492e89ab219d11efa7b75d7b0"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ATransferCriterion.lean",
+      "bytes": 8075,
+      "sha256": "82e32d89f56bfc697c3ce41ceb7c025d3c7d29fd7cc3a77a6889f68da9b56041"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ATransferDual.lean",
+      "bytes": 5211,
+      "sha256": "4bd262240e10ce573aa776c4a7202cdba70c43371a022c5ad2ff3a5d72e48273"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ATransferFlux.lean",
+      "bytes": 4980,
+      "sha256": "8d8567baaba51636365e82f9a749afc4931b2d5a2a26ac2a57216566acec92a4"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ATransferSource.lean",
+      "bytes": 5002,
+      "sha256": "23968225620c65499460ba02478c5b1ff5fbed1d06362b3dbba22f2dc6e3e8fe"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/BCurrentObstruction.lean",
+      "bytes": 5683,
+      "sha256": "8bfa9549b00f94610948969ee84af51e079410ed37338559f7fc114ee81881a0"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/BReservoirObstruction.lean",
+      "bytes": 4291,
+      "sha256": "14155afbe780b8d92be6e2f3178f77262d977fed9df4d3a8512280abf2dede78"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/Circulation.lean",
+      "bytes": 2600,
+      "sha256": "000160556ff2b8bf15c19f84102dca0352313192a8e85f791b6d005b918b17bd"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/CurrentDual.lean",
+      "bytes": 2728,
+      "sha256": "b42e7d749a2c1942105c80987318af51ead6797773a864e948e2290beed6e25c"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/EntropyQuadratic.lean",
+      "bytes": 1963,
+      "sha256": "ee15fbc1e57c72849bd6bd8bf4a670e6fdc8fc107b96b29b301815ea7d1a1833"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/Geometry.lean",
+      "bytes": 1941,
+      "sha256": "b6077e805db0def49df0923f5336beaf519ded7d2afc5aae38249dc8cec8a4e9"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/HomogeneousHurwitz.lean",
+      "bytes": 39610,
+      "sha256": "662cdc33e39de6a42c10f06360c285e219f2c3da71d06a68d9820176d054b462"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/LiteralWitness.lean",
+      "bytes": 2950,
+      "sha256": "61b110b8c8c19c38b8bc1f137714698417cc79c3ca8bccf9cac4275057e54101"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/LowerCut.lean",
+      "bytes": 2400,
+      "sha256": "fa0a48a45c74b6b42b0a2c271b9ffc3861ac1f9d11731c4a45af90da9ad6e051"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/Main.lean",
+      "bytes": 2774,
+      "sha256": "fa97d399cfdd77c6f9b78633ed9d510f04fd81424c7871badefbf7192d364811"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ModuleScaling.lean",
+      "bytes": 4283,
+      "sha256": "0801428d9bde24fc69133b8b4731c223a6a9d09bc1ee6b28ac94cb79aa259fe4"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/NaturalEndpoint.lean",
+      "bytes": 7919,
+      "sha256": "dc8519e47c4ec47acc6460911b2c51dc8d729dc66f5db40ae1dbf3164a5c64d3"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/OrdinaryBridge.lean",
+      "bytes": 4675,
+      "sha256": "b56faeecba64cd61c214e8f9c2d3325e6d7ee2b5fe1be6f58a269407201c8db7"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/OrdinaryEndpoint.lean",
+      "bytes": 4955,
+      "sha256": "06cbaf5d7c95baf7ca0591b3b7bf4c48e7c0e5054c70e26fe86a9c09397152b8"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ParameterCriterion.lean",
+      "bytes": 4808,
+      "sha256": "6bc348646132a7a759b7e0997b0ae803f6ae6154fa5e180b2ed01eafa8b59444"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ParameterLiteral.lean",
+      "bytes": 1000,
+      "sha256": "828f656f7c7b8440b42331968487cfa191be4065fe0cee5cf72b491c50c5f3f6"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/PublicationMain.lean",
+      "bytes": 3719,
+      "sha256": "8e73d80bcd4ed9f8fc4c3e73b67005a8b627aa06021af656ce1121ddd998a193"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/QuadraticCut.lean",
+      "bytes": 4143,
+      "sha256": "e97222330d527343a7c3fc3ac5b9b2318ae5b4eea98b278474e67239f6dcfa94"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ReservoirDual.lean",
+      "bytes": 3561,
+      "sha256": "f8036bd6ca06ae95ac95008b48e5b9a509b894d766bb1c24ee5156c781b4ca70"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ReservoirPeak.lean",
+      "bytes": 2157,
+      "sha256": "2051ad67b671527cc4fce3890a0060903e70b9a486a98c9df50f53b9340f13b4"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ScalarAlgebra.lean",
+      "bytes": 4531,
+      "sha256": "ab08552b755a3f0afb16570dc02ab95c3cd1885c4c60aec410fbebdfee1b2b6d"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ScalarMonotone.lean",
+      "bytes": 4177,
+      "sha256": "c3db14668e9dff14544249bdbd83b18889b01c3df1953ea3352e773ee97248f8"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/ScalarReconstruction.lean",
+      "bytes": 3042,
+      "sha256": "2a4801ddd723a58f2f825fded540ff34d82c40f330fe4b4da220ae1f4c7e8bd9"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/SharedFlux.lean",
+      "bytes": 7273,
+      "sha256": "78f558d10dcdd4a187f8869da0f59cba148afa6e90057f2cc5283e051d9823ab"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/SharingThreshold.lean",
+      "bytes": 5757,
+      "sha256": "e023a59a7c8ecd3055fa3f6a9472df41d83c8667888e6f3e20d01e1c7ae67f4b"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/Source.lean",
+      "bytes": 6133,
+      "sha256": "665a202c9f85f44f80ab8f8bbaecd5172af624d06ba638008102dc8fbcba5dbb"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/SourceReduction.lean",
+      "bytes": 7520,
+      "sha256": "5af3d661608d00714c97bd15eb8375395b0665ea4a9463c395ff97c868471e79"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/StateCriterion.lean",
+      "bytes": 7549,
+      "sha256": "9601d9dd6fca89a1d929b8db6afcac16683c2829d2b1121c2ed703687f64cf57"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/WeakConnectivity.lean",
+      "bytes": 5890,
+      "sha256": "401f31585f294ffb260b619b7754f30bca200237efc2137c9bea390c53075003"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/WeakLiteral.lean",
+      "bytes": 930,
+      "sha256": "910f22d1d8edb67aef81948511398e91ddc175f974079a36d871684ba448162c"
+    },
+    {
+      "path": "proofs/SharedResourceRealizations/WeakRealization.lean",
+      "bytes": 4651,
+      "sha256": "d40ecc3005b7de8a6f1e7cc3ff44915e1dc6585773c7c17a3034e8a8cbe0393c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2415,
+      "sha256": "c90da08b6b9d4ed5396e423f378ec52f48523508cf417c8601cbf41d819b0fa3"
+    },
+    {
+      "path": "scripts/build_paper.py",
+      "bytes": 2974,
+      "sha256": "d6a5ba74415e2607a1cfecea78c591e593acef23dd18d665a8f640e5ec2821bc"
+    },
+    {
+      "path": "Solution.lean",
+      "bytes": 872,
+      "sha256": "74ade30e1ddb9650f6004e066d595d6c21c569771d626666840eb6afb1a2c205"
+    },
+    {
+      "path": "verification/local-check.json",
+      "bytes": 71446,
+      "sha256": "362e919b695b00e671e52db263a4760e19a5d73d55fd8060b5f4c236beb231b3"
+    },
+    {
+      "path": "verification/release-check.json",
+      "bytes": 1354,
+      "sha256": "e9145d0092bf55fb7af7ac6979df225ef59b7711d43578f2bc5ccfb3b234bd0f"
+    },
+    {
+      "path": "verification/supplier-reuse.json",
+      "bytes": 37402,
+      "sha256": "bd9b429fd7fa872b6d48ec49b2a10c1f0a47550b4096bf8a34bb0d2dffe0c597"
+    },
+    {
+      "path": "verification/target-artifacts.json",
+      "bytes": 575467,
+      "sha256": "568db20eb8fde28821bd06ffdeb5a9e8b7740905fa34d947944ae407933e16a6"
+    }
+  ]
+}

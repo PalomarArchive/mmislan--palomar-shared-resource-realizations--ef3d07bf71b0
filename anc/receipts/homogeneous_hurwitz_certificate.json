@@ -1,0 +1,48 @@
+{
+ "matrix": "rows: [-2b, z+2e, 1, 0], [b, -(1+z+e), -1, 0], [D, -Dz, -D-u-4t, 3], [0, 0, u+2t, -(2+d)], b = 1+w",
+ "positivity_domain": "w,z,e,D,u,t > 0 and d = 1 + delta, delta >= 0",
+ "c1": {
+  "monomials_in_delta_form": 8,
+  "constant": 6
+ },
+ "c2": {
+  "monomials_in_delta_form": 23,
+  "constant": 11
+ },
+ "c3": {
+  "monomials_in_delta_form": 31,
+  "constant": 6
+ },
+ "c4": {
+  "monomials_in_delta_form": 18,
+  "constant": 0
+ },
+ "D2": {
+  "monomials_in_delta_form": 100,
+  "constant": 60
+ },
+ "D3": {
+  "monomials_in_delta_form": 926,
+  "constant": 360
+ },
+ "d_equals_1": {
+  "Delta2": {
+   "monomials": 65,
+   "constant": 60
+  },
+  "Delta3": {
+   "monomials": 368,
+   "constant": 360
+  }
+ },
+ "c3_negative_monomials_in_d_form": [
+  [
+   "u",
+   -1
+  ],
+  [
+   "e * u",
+   -1
+  ]
+ ]
+}

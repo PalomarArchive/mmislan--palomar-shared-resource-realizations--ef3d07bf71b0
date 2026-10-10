@@ -1,0 +1,381 @@
+{
+  "status": "PASS",
+  "scope": "Source-bound checked artifacts for all shipped Lean modules; independent comparison and six-kernel acceptance of the eleven selected Solution declarations",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "lake_manifest_sha256": "34ee7f1de51171720b2208d793738c87c55564a76750a2958256038c07826b94",
+  "packages": [
+    {
+      "name": "mathlib",
+      "rev": "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+    },
+    {
+      "name": "plausible",
+      "rev": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912"
+    },
+    {
+      "name": "LeanSearchClient",
+      "rev": "95e037bfdc31d3916ac615446847fb01960e2719"
+    },
+    {
+      "name": "importGraph",
+      "rev": "10930f8138f0462dbd744a91fc03a16fae0e046f"
+    },
+    {
+      "name": "proofwidgets",
+      "rev": "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+    },
+    {
+      "name": "aesop",
+      "rev": "75d936c7af167cc93fac0d31237682fc2204591d"
+    },
+    {
+      "name": "Qq",
+      "rev": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334"
+    },
+    {
+      "name": "batteries",
+      "rev": "ed9b316aabe389fec1ef43c3326ab48c7e59be42"
+    },
+    {
+      "name": "Cli",
+      "rev": "2842b9871b04862f944c032e34052cb9448ccb71"
+    }
+  ],
+  "source_hashes": {
+    "Challenge.lean": "bbffb19eb9b1a2db5c1ac7848eb7f01b140c5b6c1a4b196146b26dabbba07d8a",
+    "Solution.lean": "74ade30e1ddb9650f6004e066d595d6c21c569771d626666840eb6afb1a2c205",
+    "proofs/CoreCouplingCAC/Isolation.lean": "a0af1df60f2ee526e52db178f314d0ceb9bff48a1e7f19bb73c3868830cffac6",
+    "proofs/CoreCouplingCAC/Source.lean": "6c6885fd45b71326d127ab1b89c47e36dd5f12ea66ad604268660838b19eab87",
+    "proofs/CoreCouplingCAC/SourceAdapter.lean": "7da0df50ebdc62b7301cb458ecb4b8bc79749036026b4e71d08fe28231a9deac",
+    "proofs/DisguisedToricAssemblies/BalancedFlux.lean": "3c72cef1f9d5021413e9763f9215bc5fbca6ba0f216a470d1dc590d17d486127",
+    "proofs/DisguisedToricAssemblies/CACFluxConstruction.lean": "5742b29d03b2316a696f05b53b365c0ea66d95c72004930fde288215163a8b34",
+    "proofs/DisguisedToricAssemblies/CACSufficient.lean": "988b9bbdaef5184fa877c3c58f8feee72494d8575abe89611ffa4f9667c3154e",
+    "proofs/DisguisedToricAssemblies/ConvexDual.lean": "89a92f74e577b0e411ad9e49c69f786255bc9f889aa83eb0c11a8a2abaa5a4ca",
+    "proofs/EndotacticPermanence/ActiveMinimumDrift.lean": "66013adbb8dd0ff19951b0cdc4c4efd81001557858c7927c68fd5e87aa5efa02",
+    "proofs/EndotacticPermanence/AffineGeometry.lean": "d82281c68c74674de49e3ad451f82968f07a34ecc10f12f0da5f617fd369d1a6",
+    "proofs/EndotacticPermanence/AffineObservable.lean": "0f76687ef4aaabd65bbc69cbbcea30a998de993e5089d588557352b0a8e397a0",
+    "proofs/EndotacticPermanence/BarrierFamily.lean": "4db6da7b7855f4effcbcf2067e19cd2f9a247f6f8c014500a503f7edf45d411c",
+    "proofs/EndotacticPermanence/BarrierInvariance.lean": "a25b3a9f883ca82473b1fc4cd98422dd3fc214120df4a174d57776875641d9ab",
+    "proofs/EndotacticPermanence/BoundedField.lean": "b229e6d8f5b56b99ae97b39648f1cd53baa1073f7a9998b900c0707b9f97127b",
+    "proofs/EndotacticPermanence/CappedMinimumAC.lean": "9d732fac73215b95d2cc118cf4f51a65f110e6271ef748d1ab9641fec4ca113f",
+    "proofs/EndotacticPermanence/CaratheodoryCurve.lean": "bd467fca6751fe7dafe5c4770c9ba31bf2cca2a5328551c483a334c988f63fbb",
+    "proofs/EndotacticPermanence/CaratheodoryInterface.lean": "c6ea0f436269e52f6cdaffad312fdb93f5cc1c88d8f5a326949311e6211e9faf",
+    "proofs/EndotacticPermanence/ClampedMassAction.lean": "874d6719c976104b92acada846d891862cf5c0821468c1ce769a59102851f785",
+    "proofs/EndotacticPermanence/ClassPreservation.lean": "252f2dd6e3aa6c48173c1fbb336fba0c3cde3c00ce9886599a2a5265e51d9769",
+    "proofs/EndotacticPermanence/CompactCoverage.lean": "2e7f5dd967bc42169724faffd7053f095d06a36253d1b693d09fc3164a5236c5",
+    "proofs/EndotacticPermanence/CompactPermanence.lean": "10a229d501902ba01700fe985ea54328503c298037d2cf1bea72986d8110aa9f",
+    "proofs/EndotacticPermanence/DyadicCoverage.lean": "17c4341f13c37ceed19680966eeb807d3eb94d4123b5b64334d9a6d2bc8b5930",
+    "proofs/EndotacticPermanence/EndotacticBarrier.lean": "99de806cc7a2a7e037c0a8e607043ac58f4d5a34019a00d63a95adc3b470db05",
+    "proofs/EndotacticPermanence/EndotacticTrapping.lean": "2412d62f7816b66170cf864c95917e9fa19e0b39ce5a69b27896e67deba38c4e",
+    "proofs/EndotacticPermanence/EndotacticWitness.lean": "59d76daf720bb1dbeda7f3774c927ee5437345501465733d9482e3a3567c04b1",
+    "proofs/EndotacticPermanence/FamilyPlateau.lean": "785e3b8606a5bd6261168db2b9baaa47495ccbe3aa6968318857bd385159c7bf",
+    "proofs/EndotacticPermanence/FiniteEntryAC.lean": "8bec2f6e69798d519f49822e2392d5b43f714f362559673d03c40fa2ed7d3129",
+    "proofs/EndotacticPermanence/FiniteMinAC.lean": "a07c4a0eed8de6ee3b6305c7b4c4b769792af4724fe183205f1320c7970e7109",
+    "proofs/EndotacticPermanence/ForwardUniqueness.lean": "4de134435a41b5aeb308000cb81fb51c0a8f403d30ef35e325acfc4b7b15227a",
+    "proofs/EndotacticPermanence/GeometricFamily.lean": "087b087691dec109e842c0e7dba767f27a2b807e27a255746155b1fe51781f06",
+    "proofs/EndotacticPermanence/GlobalBoundedCurve.lean": "6a15e8b81ba8fac15bddd20751d14c70e5e0580e23d9a6a91585c4a3a51eed2c",
+    "proofs/EndotacticPermanence/GlobalMassAction.lean": "ea09ff52ff38de4ccc23139cd14104908dae829300c65f18c9413b35a4a9ca87",
+    "proofs/EndotacticPermanence/MassActionDynamics.lean": "4846e56187553eb85fd943afba7bd71555cfd16ad38ecc98747eb5b830fa617b",
+    "proofs/EndotacticPermanence/MassActionModel.lean": "763cf10190ac094758e89aa2b83060a1457bfd9437d1cb2ddfbb4756cf040ae4",
+    "proofs/EndotacticPermanence/MassActionRegularity.lean": "7c110eb183d4ab679e31406e97525631ab9e9c6424e0bae341b6ffdc2c9f518e",
+    "proofs/EndotacticPermanence/MeasurablePicard.lean": "75bbd9ce24fec3cab58729b1b23f132f1acf811671e60d0c4ca167cfef52ed08",
+    "proofs/EndotacticPermanence/MeasurablePicardIteration.lean": "35dee2cc02729691806c8d5e93d07f0c492c6e5c12af62e54425bcba34228693",
+    "proofs/EndotacticPermanence/NetworkDrift.lean": "50c8d20505cf8f7f76646009f81a3a41229a908916da7d834121e8912c107dcd",
+    "proofs/EndotacticPermanence/ObservableDynamics.lean": "8ef9e437dfdfe14dc295d8b74047eb3317c6bcf17c29a0c1e44c9c716b614719",
+    "proofs/EndotacticPermanence/PlateauBox.lean": "195a7e49741c544b3c9ebe1475d2936f911ea9a4d9074c8f94f04945b8a0b2f1",
+    "proofs/EndotacticPermanence/RateBoxDrift.lean": "974ca4f8560501c7d2b1c0bbbf3e2e843bdb58f13dd2dc2afec38e7bc9a9b39e",
+    "proofs/EndotacticPermanence/ScaleIteration.lean": "8d473e41dafa94abb528f08d12d472399a90401f1282062ed8f12e79e73fabcb",
+    "proofs/EndotacticPermanence/TailFiniteEntryAC.lean": "b7bf4d3dea381dc2f0125d925bec1e1f878362e77003ae22335238513840621f",
+    "proofs/EndotacticPermanence/UniformScaleAbsorption.lean": "b4d2a5b6f6551277707a8d2ed32a9c8b7e6c419dd678f1aa3c578a8fae6e554e",
+    "proofs/EndotacticPermanence/Imported/ActivityLimits.lean": "7566767d5a14612670c8cd15db99265ba19dc6f4324d39be899525f576e93a72",
+    "proofs/EndotacticPermanence/Imported/AffineCertificates.lean": "02cd7d9662206a7d79aefcf62a9cd483c2f28ef609e4dcabebaf092377756414",
+    "proofs/EndotacticPermanence/Imported/AffineExistence.lean": "34543a47375009d51df081ceb140a0c7ff7fa8a7cdddf7c5d1f5566be68a758e",
+    "proofs/EndotacticPermanence/Imported/AffineGlobalGluing.lean": "7cf47bc4298cb3d124e6126ffd2597ac05fc5241b8dc641aa50d9fc7a31ef719",
+    "proofs/EndotacticPermanence/Imported/AffineGluing.lean": "9d00a1f1ef7e542981cbce72c7919ba0d6fa69118e7b35a4dbde8f9dfc2271ce",
+    "proofs/EndotacticPermanence/Imported/AffineLayers.lean": "034864c1570dcfd120246a3068da5f53cdedb6aa68825a1a776bf41ef74f2f73",
+    "proofs/EndotacticPermanence/Imported/AffineLocalBand.lean": "c695f64b34c20e8e2d6f53abbf2d670d425c49beb618bcf33838052346ed40e3",
+    "proofs/EndotacticPermanence/Imported/AffineLocalConstructor.lean": "7d6beba0bbeb9d143b0ab77d11bd21046ef0281ad5f3672710d6af7b2a042a5a",
+    "proofs/EndotacticPermanence/Imported/AffineLocalization.lean": "f27ae8643751c9c6bc4b593f9cfd0e363a128cd6b4dd511bb584e06552ebf228",
+    "proofs/EndotacticPermanence/Imported/AffineUniformCertificate.lean": "f6f930ee3f8a015b572e1a30bc2473ff33d81c6e08a213537b2f78639b8aed70",
+    "proofs/EndotacticPermanence/Imported/ClampExtension.lean": "f05c621cf2381463b732b4893cc28f1bea43aa36435a372430c9cb9dce79d1e5",
+    "proofs/EndotacticPermanence/Imported/CoordinateEmbedding.lean": "8be1d084cda365a2c47421464bb54ed88d0873a1780b32666dba66428ab1d4cf",
+    "proofs/EndotacticPermanence/Imported/FixedMinimum.lean": "8d92c474bd77b81ed6936f803a7206d3e7296d583285368666a350ef2aa1bdf8",
+    "proofs/EndotacticPermanence/Imported/FixedMinimumEstimates.lean": "ce75fd5e3587fdb2b340de183c31dbb44c3385cb51c8049bf9f9d7daafac635a",
+    "proofs/EndotacticPermanence/Imported/GlueLocalCertificates.lean": "ebb3df9eba1e5a0140b2728831f2d5637c970ff10a6e3826aaf33d70407be7ba",
+    "proofs/EndotacticPermanence/Imported/IntervalGluing.lean": "df6c63dfdc0eda5af8af4df3aefa7c29c7fb2971eaf2fb613a88e13f060555f9",
+    "proofs/EndotacticPermanence/Imported/LayerSequence.lean": "bc46456e1af65dcb6bbae52e4685f709c59802cf783a93d0687cdff04b86e605",
+    "proofs/EndotacticPermanence/Imported/LocalCertificateRadius.lean": "217dd7dd06050b5ac44424934faf2236480adc61593314b1812b1a2bf75f2e77",
+    "proofs/EndotacticPermanence/Imported/Model.lean": "e112cd8cf9d72dca2e174b81ff313e2685ea05c628a9205107b465740846dbed",
+    "proofs/EndotacticPermanence/Imported/MonomialOrder.lean": "8d7179c73491db9a294e25337b800e48795eb80637cac2385a1e45bfbcd629eb",
+    "proofs/EndotacticPermanence/Imported/PlateauCertificate.lean": "37788f21b1b7814c6ce3403b842422830b568cd6dc36a5b319106e7318fcbedb",
+    "proofs/EndotacticPermanence/Imported/PlateauGeometry.lean": "b4157d5eea79378fceb4cfdda4b13fa749aad501ce108402cf69cd64b7156cfd",
+    "proofs/EndotacticPermanence/Imported/PolyhedronGeometry.lean": "f8f0ff760cbd4a6ddd652e908b4e497e683f9e77d4a8e543711b606e1180386e",
+    "proofs/EndotacticPermanence/Imported/PowerAsymptotics.lean": "94d5f1568a4eb76e98684d92842a641ecf8383f6f8ed4ed2b9fcc7511e782079",
+    "proofs/EndotacticPermanence/Imported/ReciprocalBox.lean": "dacd6a1c60b0ce6989e79d7071f73f420d5d895b58d978cdc284a3da4ed1ca9c",
+    "proofs/EndotacticPermanence/Imported/SignTolerance.lean": "086f4163aea0468a0ccecb3453e0aac2d8023bbfc4ea79eb08918978564a55c7",
+    "proofs/EndotacticPermanence/Imported/SmallParameter.lean": "870955937b300eae6fca2fcf72c233e5a95de9d9a112bb871501858f68b4a024",
+    "proofs/EndotacticPermanence/Imported/TypeFamily.lean": "60055a98637048403a17d99a36bf42e293fe66dfe0db8fc03ec93047f508abce",
+    "proofs/EndotacticPermanence/Imported/TypeFamilyCertificate.lean": "42be40066e5323e69d3c21669bb58c580c4330f302ffc63de8777d0f7b00cbd5",
+    "proofs/EndotacticPermanence/Imported/UniformOffsetDecay.lean": "61ae661cc17643d2659941c825399d9275757ca8984dcf8a05909117a6fae4b9",
+    "proofs/SharedResourceDynamics/AutonomousRegularity.lean": "fca3e3852a4a160b8b29f3039715e9de4d8a0bcd16fbe2f84543cbc1050d687b",
+    "proofs/SharedResourceDynamics/BalancedRowsExtraction.lean": "52b30f7f6346d48a253001f162aaffb7b5255d3f9cf1db049b19aa4c646644cc",
+    "proofs/SharedResourceDynamics/BilinearEnergy.lean": "492dc5a3858780045bbd25ec9eb5dfb965dcd7176d04e05af01dc257344bf4a9",
+    "proofs/SharedResourceDynamics/BlockEnergy.lean": "7cbba3b5389f2f919a54c8c33c7ccaee4204c8236f878d8b54e1ea88f550779a",
+    "proofs/SharedResourceDynamics/BlockSpectrum.lean": "3f1d24ff9502722da782ed508a6d7a47e713996ad04827f72a60228f588ee45b",
+    "proofs/SharedResourceDynamics/CertifiedBlockEnergy.lean": "1b71178482777ec580091eb01f3d576169badcc6cce169e2651bb2f27f08e387",
+    "proofs/SharedResourceDynamics/ChetaevEstimate.lean": "c7005936f3640c12b21b05bdc1918c645adf788cbf397f8227efd59dc00b1b50",
+    "proofs/SharedResourceDynamics/CirculationCoercivity.lean": "0fc966ed9332553b75fb9a2a4136256948e8aca54b306ca7a843aaffa8973587",
+    "proofs/SharedResourceDynamics/CirculationEntropy.lean": "e9169907bb2b3cbecd7c2e0c413bf99ef97aa446d4f46fc0e61b79b4df63c372",
+    "proofs/SharedResourceDynamics/ClassicalPermanence.lean": "a9d88fd053e6ee5698fc12de95f868c2044cbf9dc953e416053d16a9bda53e90",
+    "proofs/SharedResourceDynamics/CompactLyapunov.lean": "83296822b4953638259a17054e6bdfbf782754bcff64ef68f9946b0334681537",
+    "proofs/SharedResourceDynamics/CompanionCalculus.lean": "d81c7565f908ed12a64a5888446903828947bb32fc717b87d5cbf99b780215c4",
+    "proofs/SharedResourceDynamics/CompanionEnergy.lean": "d70500123ed24afe9a8a89dad1ca7eccc6cc9f93096aedc8e5da01a965398aff",
+    "proofs/SharedResourceDynamics/CoordinateJacobian.lean": "cd2c22ed6f4fccf34d4c61145be57890902080acae8e84f1f4b6b07dfc931b84",
+    "proofs/SharedResourceDynamics/CounterexampleDynamics.lean": "12473180340b75ce4d65240c9acf2a8620afed1b496a2742ef4e56ed57e4acd8",
+    "proofs/SharedResourceDynamics/CubicCompanionEnergy.lean": "ddf129be1dee56173052af12e3d2b98967aadd0f67f0e46566a9224aafa5b4f7",
+    "proofs/SharedResourceDynamics/CubicHurwitz.lean": "e9568e133cacccaf48bfbe09f77dc858a54872a7f441feaf0e4c22bcbaf5e91e",
+    "proofs/SharedResourceDynamics/DynamicsDefinitions.lean": "6a5c18d4638ba7955195f2307dcc2e2212a3ffc742deb7ad01258acac0b9d084",
+    "proofs/SharedResourceDynamics/EnergyBilinearAlgebra.lean": "a9f9fb8e89f5f99e314bc027b5098172a97669bfbf5ffeaf79606b5cd99bd603",
+    "proofs/SharedResourceDynamics/EnergyZeros.lean": "0c10290f9355e7b9bd074a8195f1c293ddc144e9f302b7427955e787c1fda283",
+    "proofs/SharedResourceDynamics/EntropyConvergence.lean": "80acfeb3aea628a1ceb300e1ad44dec951f6713b408b2c6964ec241a2c35bab9",
+    "proofs/SharedResourceDynamics/EntropyCoordinates.lean": "130e10735ff6346380f89a26aa02f66189cd1296b0fd1563f62febcc2b3d1eb3",
+    "proofs/SharedResourceDynamics/EntropyFunctional.lean": "32b6a00537735972c4235f594e5bfb0e0d5c06b7b805c39f1a8c0fdd16274070",
+    "proofs/SharedResourceDynamics/EquilibriumStability.lean": "c98fcce86ae2e194fef7a0e58d799100b18dc37384f6f6dcfa8b5840aaa746fd",
+    "proofs/SharedResourceDynamics/ExactCounterexample.lean": "cc1366a10e1f396043c0a2584abbcddebe1a03ad3a6cb3445786598fa44442f6",
+    "proofs/SharedResourceDynamics/ExponentialEstimate.lean": "f1ed568b100bfff353d5156311db5a862eadb3789a4ba7a956e1d420d02f2a60",
+    "proofs/SharedResourceDynamics/GraphGeometry.lean": "285ae1f2192aa3c6f51c6618bca18bdf317c832ac2afdd9373391b6367ac9964",
+    "proofs/SharedResourceDynamics/HomogeneousJacobian.lean": "95e08cb702f492cdd7bd29fd31e5ca4a7d4869984979897a4d7963b327f2b30e",
+    "proofs/SharedResourceDynamics/HomogeneousStability.lean": "2f5159db9771cf89db2233a96b5a879ccecd43bad6787a7493e4078a0ee6f542",
+    "proofs/SharedResourceDynamics/IndexedPermanence.lean": "3f2a5b27aa8c9cd27e57918e4098e635798431b477b366793eb2231c555417df",
+    "proofs/SharedResourceDynamics/LinearCoordinates.lean": "4a97c3ef4d07dbb1dad12d0492def44f431cb9847fe86ff3ec8cfb160c3db36d",
+    "proofs/SharedResourceDynamics/MatrixEnergyCalculus.lean": "51953c1d5a2800aecd7c9a90e65b9bbb730e1e0cb5cd12bafa91e64ac3f78478",
+    "proofs/SharedResourceDynamics/MatrixQuadraticEnergy.lean": "b1c0e6b74192ff950b38f81aa3316b2041a4b006605415fa49d99458e1d9b34e",
+    "proofs/SharedResourceDynamics/MatrixQuarticEnergy.lean": "34eee6d83773e83d279ef5498beb7ad14f225effe7e5aa089d30d5a73fe220ed",
+    "proofs/SharedResourceDynamics/MeanCoordinates.lean": "25f244edfc1970cc535ce726d248a65f83ba391ebf34c0524661f22f0f180c8e",
+    "proofs/SharedResourceDynamics/MiddleChetaevCertificate.lean": "47130aca0206525c4b31264f7b8aa5b2ce9d8a8e0f44237e0b2f2b0c7d501d82",
+    "proofs/SharedResourceDynamics/MonomialJacobian.lean": "73587b5a8c028637e5f897f655e091b5c10909f902007db96cd7cb6f2c27ff0d",
+    "proofs/SharedResourceDynamics/NaturalNetwork.lean": "2dfe214c33fbd1e1a827b510039f3397e818740477e98513601f52eac1cd04cc",
+    "proofs/SharedResourceDynamics/NonlinearEnergy.lean": "0e4d55e0ff7e437ce7925a477e05e7b2a4f783028cbd21372f1594d19b30df0b",
+    "proofs/SharedResourceDynamics/NonlinearInstability.lean": "635caa76ed23a6dab7157e646edeebefdc1bc8668bf90493e4487d9ae4943a90",
+    "proofs/SharedResourceDynamics/PhysicalBlockEnergy.lean": "c7444ebee7cb29699ceb60b607cf3347a181348499dceddb90f0324aea9c3104",
+    "proofs/SharedResourceDynamics/PositivePerturbations.lean": "0e0beff117cd23dcca5862b7cc54f4f9fded3bd6fb99febf0c576a882eaa10a6",
+    "proofs/SharedResourceDynamics/QuadraticBounds.lean": "7397d94d347c9e9ebff8516769a83adb0745cd15b730fd46b610232f6913dfa2",
+    "proofs/SharedResourceDynamics/QuadraticCoercivity.lean": "bceb46a8ad3bda9a178e7dd365b8ab4c89c81de999c6efe530ed080bfcaf284b",
+    "proofs/SharedResourceDynamics/QuarticHurwitz.lean": "dec7a46fd973c1bd290feca45970bd9d3dfa12d65af4767c4baa29aabea99b1c",
+    "proofs/SharedResourceDynamics/ScalarDecay.lean": "f761fd6757c6e1408caa27c3a67d739c47ce735663fd65e46a8e85cb219f5adc",
+    "proofs/SharedResourceDynamics/SharedEntropy.lean": "dea744ffa6d203b45245739b596ccc290ae898c35b810e8e99291bbb8b3a0f42",
+    "proofs/SharedResourceDynamics/SharedNetwork.lean": "56845558778c77fa119190dba3e9435c458d1805d8c6cdf1f34b4438cb9d76be",
+    "proofs/SharedResourceDynamics/StrictCompanionEnergy.lean": "7ce6ab7815e155e8495ccae93873fa90e5c9d33b2cacf9a76568b319a6f5203a",
+    "proofs/SharedResourceDynamics/SubmissionAlgebra.lean": "2d2a23f51e962d4e50c05c7428e6a04aae9af99814363eadca29e33a60a13900",
+    "proofs/SharedResourceDynamics/TaylorAlgebra.lean": "b7570594c0fc54ff7c49ba75e326f3d0185173a465ec0e388b0a3a5f2505775f",
+    "proofs/SharedResourceDynamics/TransportedBalancedEnergy.lean": "266929d0e2eecdb54fcd901422448a3fc867714a8e67bd56d9e5813a6d489f2c",
+    "proofs/SharedResourceDynamics/TransportedBalancedStability.lean": "6a079e7ad1a0f4eac5fee461bc732df504b1657c79285e30b170650526c63b92",
+    "proofs/SharedResourceDynamics/TransportedClassicalPermanence.lean": "937b9515f7f5fce3054dcf65e8fda126430848a82cfcc321c880b3abf0414b43",
+    "proofs/SharedResourceDynamics/TransportedJacobian.lean": "b0239fabee4d3c014d9b6646e2263ea20efcdee31c83b0f9db1a630363e90383",
+    "proofs/SharedResourceDynamics/TransportedNetwork.lean": "f27e03c7cfcb17b4effdcc7dcd31ca2485bfb96ca37d1425c9abe7c9e8ea0749",
+    "proofs/SharedResourceDynamics/TransportedPermanence.lean": "c35c06191371161bc2ac086b90a26cbe96bc814d5fa05d2d36506efa144ab1ae",
+    "proofs/SharedResourceDynamics/UniqueEquilibrium.lean": "8ecf810efa9ea997c8bd4b720ab762c516d04e9574c132de3d53d3070cc5131a",
+    "proofs/SharedResourceDynamics/WeightedJacobianEnergy.lean": "76e7d0addedf93b52a8cc069ac77cafe0f4b7f57fcac51ac0ff1667cdd1c4a1a",
+    "proofs/SharedResourceRealizations/ABTransferCriterion.lean": "b0cd28d1b0d46bd0af8ced4afb5ca6b22ab8d1d6424f80a3e121ec291f2751ce",
+    "proofs/SharedResourceRealizations/ABTransferDual.lean": "298828e2a3719fe2161d0137a8b6503cae418137da9d6b19c72b0e5a6b8a2ac3",
+    "proofs/SharedResourceRealizations/ABTransferFlux.lean": "602b4a080c024723ba11dc59ea91109d8c82696669416cbb49c9b02c8738b0f2",
+    "proofs/SharedResourceRealizations/ABTransferSource.lean": "f4a51f9c27554c00aff2c701527d20431328a79492e89ab219d11efa7b75d7b0",
+    "proofs/SharedResourceRealizations/ATransferCriterion.lean": "82e32d89f56bfc697c3ce41ceb7c025d3c7d29fd7cc3a77a6889f68da9b56041",
+    "proofs/SharedResourceRealizations/ATransferDual.lean": "4bd262240e10ce573aa776c4a7202cdba70c43371a022c5ad2ff3a5d72e48273",
+    "proofs/SharedResourceRealizations/ATransferFlux.lean": "8d8567baaba51636365e82f9a749afc4931b2d5a2a26ac2a57216566acec92a4",
+    "proofs/SharedResourceRealizations/ATransferSource.lean": "23968225620c65499460ba02478c5b1ff5fbed1d06362b3dbba22f2dc6e3e8fe",
+    "proofs/SharedResourceRealizations/BCurrentObstruction.lean": "8bfa9549b00f94610948969ee84af51e079410ed37338559f7fc114ee81881a0",
+    "proofs/SharedResourceRealizations/BReservoirObstruction.lean": "14155afbe780b8d92be6e2f3178f77262d977fed9df4d3a8512280abf2dede78",
+    "proofs/SharedResourceRealizations/Circulation.lean": "000160556ff2b8bf15c19f84102dca0352313192a8e85f791b6d005b918b17bd",
+    "proofs/SharedResourceRealizations/CurrentDual.lean": "b42e7d749a2c1942105c80987318af51ead6797773a864e948e2290beed6e25c",
+    "proofs/SharedResourceRealizations/EntropyQuadratic.lean": "ee15fbc1e57c72849bd6bd8bf4a670e6fdc8fc107b96b29b301815ea7d1a1833",
+    "proofs/SharedResourceRealizations/Geometry.lean": "b6077e805db0def49df0923f5336beaf519ded7d2afc5aae38249dc8cec8a4e9",
+    "proofs/SharedResourceRealizations/HomogeneousHurwitz.lean": "662cdc33e39de6a42c10f06360c285e219f2c3da71d06a68d9820176d054b462",
+    "proofs/SharedResourceRealizations/LiteralWitness.lean": "61b110b8c8c19c38b8bc1f137714698417cc79c3ca8bccf9cac4275057e54101",
+    "proofs/SharedResourceRealizations/LowerCut.lean": "fa0a48a45c74b6b42b0a2c271b9ffc3861ac1f9d11731c4a45af90da9ad6e051",
+    "proofs/SharedResourceRealizations/Main.lean": "fa97d399cfdd77c6f9b78633ed9d510f04fd81424c7871badefbf7192d364811",
+    "proofs/SharedResourceRealizations/ModuleScaling.lean": "0801428d9bde24fc69133b8b4731c223a6a9d09bc1ee6b28ac94cb79aa259fe4",
+    "proofs/SharedResourceRealizations/NaturalEndpoint.lean": "dc8519e47c4ec47acc6460911b2c51dc8d729dc66f5db40ae1dbf3164a5c64d3",
+    "proofs/SharedResourceRealizations/OrdinaryBridge.lean": "b56faeecba64cd61c214e8f9c2d3325e6d7ee2b5fe1be6f58a269407201c8db7",
+    "proofs/SharedResourceRealizations/OrdinaryEndpoint.lean": "06cbaf5d7c95baf7ca0591b3b7bf4c48e7c0e5054c70e26fe86a9c09397152b8",
+    "proofs/SharedResourceRealizations/ParameterCriterion.lean": "6bc348646132a7a759b7e0997b0ae803f6ae6154fa5e180b2ed01eafa8b59444",
+    "proofs/SharedResourceRealizations/ParameterLiteral.lean": "828f656f7c7b8440b42331968487cfa191be4065fe0cee5cf72b491c50c5f3f6",
+    "proofs/SharedResourceRealizations/PublicationMain.lean": "8e73d80bcd4ed9f8fc4c3e73b67005a8b627aa06021af656ce1121ddd998a193",
+    "proofs/SharedResourceRealizations/QuadraticCut.lean": "e97222330d527343a7c3fc3ac5b9b2318ae5b4eea98b278474e67239f6dcfa94",
+    "proofs/SharedResourceRealizations/ReservoirDual.lean": "f8036bd6ca06ae95ac95008b48e5b9a509b894d766bb1c24ee5156c781b4ca70",
+    "proofs/SharedResourceRealizations/ReservoirPeak.lean": "2051ad67b671527cc4fce3890a0060903e70b9a486a98c9df50f53b9340f13b4",
+    "proofs/SharedResourceRealizations/ScalarAlgebra.lean": "ab08552b755a3f0afb16570dc02ab95c3cd1885c4c60aec410fbebdfee1b2b6d",
+    "proofs/SharedResourceRealizations/ScalarMonotone.lean": "c3db14668e9dff14544249bdbd83b18889b01c3df1953ea3352e773ee97248f8",
+    "proofs/SharedResourceRealizations/ScalarReconstruction.lean": "2a4801ddd723a58f2f825fded540ff34d82c40f330fe4b4da220ae1f4c7e8bd9",
+    "proofs/SharedResourceRealizations/SharedFlux.lean": "78f558d10dcdd4a187f8869da0f59cba148afa6e90057f2cc5283e051d9823ab",
+    "proofs/SharedResourceRealizations/SharingThreshold.lean": "e023a59a7c8ecd3055fa3f6a9472df41d83c8667888e6f3e20d01e1c7ae67f4b",
+    "proofs/SharedResourceRealizations/Source.lean": "665a202c9f85f44f80ab8f8bbaecd5172af624d06ba638008102dc8fbcba5dbb",
+    "proofs/SharedResourceRealizations/SourceReduction.lean": "5af3d661608d00714c97bd15eb8375395b0665ea4a9463c395ff97c868471e79",
+    "proofs/SharedResourceRealizations/StateCriterion.lean": "9601d9dd6fca89a1d929b8db6afcac16683c2829d2b1121c2ed703687f64cf57",
+    "proofs/SharedResourceRealizations/WeakConnectivity.lean": "401f31585f294ffb260b619b7754f30bca200237efc2137c9bea390c53075003",
+    "proofs/SharedResourceRealizations/WeakLiteral.lean": "910f22d1d8edb67aef81948511398e91ddc175f974079a36d871684ba448162c",
+    "proofs/SharedResourceRealizations/WeakRealization.lean": "d40ecc3005b7de8a6f1e7cc3ff44915e1dc6585773c7c17a3034e8a8cbe0393c"
+  },
+  "comparator_config_sha256": "f24d0da796839256e3860e03e118094487c35c427ceccc15b98a339a21de09ac",
+  "solution": {
+    "strict_warning_policy": true,
+    "receipt_sha256": "772e3c3d676d778d556d3d7ec7b26defa18efa803a61092fc6d1fc01a262ea69",
+    "run_id": "raf-target-solution-20261009T215759",
+    "interfaces": [
+      {
+        "declaration_name": "SharedResourceSubmission.realization_core",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [inst_2 : Nonempty.{u_1 + 1} I] (p : SharedResourceRealizations.Rates.{u_1} I)\n(hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p),\nAnd\n(@Exists.{u_1 + 1} (SharedResourceRealizations.Complex.{u_1} I → SharedResourceRealizations.Complex.{u_1} I → Real)\nfun (l : SharedResourceRealizations.Complex.{u_1} I → SharedResourceRealizations.Complex.{u_1} I → Real) =>\nAnd\n(∀ (c t : SharedResourceRealizations.Complex.{u_1} I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(l c t))\n(And\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real (l c c) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(And (@SharedResourceRealizations.StronglyConnected.{u_1} (SharedResourceRealizations.Complex.{u_1} I) l)\n(∀ (x : SharedResourceRealizations.State.{u_1} I),\n@Eq.{u_1 + 1} ((s : SharedResourceRealizations.Species.{u_1} I) → Real)\n(@SharedResourceRealizations.auxiliaryDerivative.{u_1} I inst inst_1 l x)\n(@SharedResourceRealizations.sourceDerivative.{u_1} I inst inst_1 p x)))))\n(And\n(∀ (x : SharedResourceRealizations.State.{u_1} I),\n@SharedResourceRealizations.State.Positive.{u_1} I x →\nIff\n(@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 x\n(@SharedResourceRealizations.coefficient.{u_1} I inst_1 p))\n(And (@SharedResourceRealizations.Stationary.{u_1} I inst p x)\n(∀ (i : I),\nAnd\n(@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@SharedResourceRealizations.State.z.{u_1} I x))))\n(@LE.le.{0} Real Real.instLE\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.Rates.e.{u_1} I p i)\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@HPow.hPow.{0, 0, 0} Real Nat Real\n(@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n(@SharedResourceRealizations.State.B.{u_1} I x i)))))\n(And\n(Iff\n(@Exists.{u_1 + 1} (SharedResourceRealizations.State.{u_1} I)\nfun (x : SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceRealizations.State.Positive.{u_1} I x)\n(@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 x\n(@SharedResourceRealizations.coefficient.{u_1} I inst_1 p)))\n(@SharedResourceRealizations.EndpointTest.{u_1} I inst inst_2 p))\n(And\n(@SharedResourceRealizations.EndpointTest.{u_1} I inst inst_2 p →\n@Exists.{u_1 + 1} (SharedResourceRealizations.State.{u_1} I)\nfun (x : SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceRealizations.State.Positive.{u_1} I x)\n(@Exists.{u_1 + 1}\n(SharedResourceRealizations.Complex.{u_1} I → SharedResourceRealizations.Complex.{u_1} I → Real)\nfun\n(l :\nSharedResourceRealizations.Complex.{u_1} I → SharedResourceRealizations.Complex.{u_1} I → Real) =>\nAnd\n(∀ (c t : SharedResourceRealizations.Complex.{u_1} I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (l c t))\n(And\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real (l c c)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(And\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real\n(@Finset.sum.{u_1, 0} (SharedResourceRealizations.Complex.{u_1} I) Real\nReal.instAddCommMonoid\n(@Finset.univ.{u_1} (SharedResourceRealizations.Complex.{u_1} I)\n(@instFintypeSum.{u_1, 0}\n(Prod.{u_1, 0} I (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{u_1, 0} I\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) inst\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun (t : SharedResourceRealizations.Complex.{u_1} I) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (l c t)\n(@SharedResourceRealizations.activity.{u_1} I x c))\n(@Finset.sum.{u_1, 0} (SharedResourceRealizations.Complex.{u_1} I) Real\nReal.instAddCommMonoid\n(@Finset.univ.{u_1} (SharedResourceRealizations.Complex.{u_1} I)\n(@instFintypeSum.{u_1, 0}\n(Prod.{u_1, 0} I (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{u_1, 0} I\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) inst\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun (t : SharedResourceRealizations.Complex.{u_1} I) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (l t c)\n(@SharedResourceRealizations.activity.{u_1} I x t)))\n(∀ (y : SharedResourceRealizations.State.{u_1} I),\n@Eq.{u_1 + 1} ((s : SharedResourceRealizations.Species.{u_1} I) → Real)\n(@SharedResourceRealizations.auxiliaryDerivative.{u_1} I inst inst_1 l y)\n(@SharedResourceRealizations.sourceDerivative.{u_1} I inst inst_1 p y))))))\n(And\n(∀ (sa sb : I → I → Real),\n(∀ (i j : I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sa i j)) →\n(∀ (i j : I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sb i j)) →\n(∀ (i : I),\n@Eq.{1} Real (sa i i)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) →\n(∀ (i : I),\n@Eq.{1} Real (sb i i)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) →\n∀ (x : SharedResourceRealizations.State.{u_1} I),\n@SharedResourceRealizations.State.Positive.{u_1} I x →\nIff\n(@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 x\n(@SharedResourceRealizations.abCoefficient.{u_1} I inst inst_1 p sa sb))\n(And\n(@SharedResourceRealizations.ABStationary.{u_1} I inst p x\n(@SharedResourceRealizations.transferFlux.{u_1} I sa x)\n(@SharedResourceRealizations.bTransferFlux.{u_1} I sb x))\n(∀ (i : I),\nAnd\n(@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@SharedResourceRealizations.State.z.{u_1} I x))))\n(@LE.le.{0} Real Real.instLE\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.Rates.e.{u_1} I p i)\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@HPow.hPow.{0, 0, 0} Real Nat Real\n(@instHPow.{0, 0} Real Nat\n(@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n(@SharedResourceRealizations.State.B.{u_1} I x i)))))\n(And\n(∀ (sa sb : I → I → Real),\n(∀ (i j : I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sa i j)) →\n(∀ (i j : I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sb i j)) →\n(∀ (i : I),\n@Eq.{1} Real (sa i i)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) →\n(∀ (i : I),\n@Eq.{1} Real (sb i i)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) →\n∀ (x : SharedResourceRealizations.State.{u_1} I),\n@SharedResourceRealizations.State.Positive.{u_1} I x →\n@SharedResourceRealizations.ABStationary.{u_1} I inst p x\n(@SharedResourceRealizations.transferFlux.{u_1} I sa x)\n(@SharedResourceRealizations.bTransferFlux.{u_1} I sb x) →\n(∀ (i : I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@SharedResourceRealizations.State.z.{u_1} I x)))) →\n(∀ (i : I),\n@LE.le.{0} Real Real.instLE\n(@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(@SharedResourceRealizations.Rates.e.{u_1} I p i)\n(@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n(@SharedResourceRealizations.State.B.{u_1} I x i)\n(@HPow.hPow.{0, 0, 0} Real Nat Real\n(@instHPow.{0, 0} Real Nat\n(@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n(@SharedResourceRealizations.State.A.{u_1} I x i)\n(@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n(@SharedResourceRealizations.State.B.{u_1} I x i)) →\n@Exists.{u_1 + 1}\n(SharedResourceRealizations.Complex.{u_1} I →\nSharedResourceRealizations.Complex.{u_1} I → Real)\nfun\n(l :\nSharedResourceRealizations.Complex.{u_1} I →\nSharedResourceRealizations.Complex.{u_1} I → Real) =>\nAnd\n(∀ (c t : SharedResourceRealizations.Complex.{u_1} I),\n@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(l c t))\n(And\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real (l c c)\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(And\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real\n(@Finset.sum.{u_1, 0} (SharedResourceRealizations.Complex.{u_1} I) Real\nReal.instAddCommMonoid\n(@Finset.univ.{u_1} (SharedResourceRealizations.Complex.{u_1} I)\n(@instFintypeSum.{u_1, 0}\n(Prod.{u_1, 0} I\n(Fin\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{u_1, 0} I\n(Fin\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\ninst\n(Fin.fintype\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun (t : SharedResourceRealizations.Complex.{u_1} I) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(l c t) (@SharedResourceRealizations.activity.{u_1} I x c))\n(@Finset.sum.{u_1, 0} (SharedResourceRealizations.Complex.{u_1} I) Real\nReal.instAddCommMonoid\n(@Finset.univ.{u_1} (SharedResourceRealizations.Complex.{u_1} I)\n(@instFintypeSum.{u_1, 0}\n(Prod.{u_1, 0} I\n(Fin\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{u_1, 0} I\n(Fin\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\ninst\n(Fin.fintype\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype\n(@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun (t : SharedResourceRealizations.Complex.{u_1} I) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n(l t c) (@SharedResourceRealizations.activity.{u_1} I x t)))\n(∀ (y : SharedResourceRealizations.State.{u_1} I),\n@Eq.{u_1 + 1} ((s : SharedResourceRealizations.Species.{u_1} I) → Real)\n(@SharedResourceRealizations.auxiliaryDerivative.{u_1} I inst inst_1 l y)\n(@SharedResourceRealizations.abSourceDerivative.{u_1} I inst inst_1 p sa\nsb y)))))\n(∀ (sa sb : I → I → Real) (ell : SharedResourceRealizations.Species.{u_1} I → Real),\n(∀ (c : SharedResourceRealizations.Complex.{u_1} I),\n@Eq.{1} Real\n(@Finset.sum.{u_1, 0} (SharedResourceRealizations.Species.{u_1} I) Real Real.instAddCommMonoid\n(@Finset.univ.{u_1} (SharedResourceRealizations.Species.{u_1} I)\n(@instFintypeSum.{u_1, 0}\n(Prod.{u_1, 0} I (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(@instFintypeProd.{u_1, 0} I\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\nfun (s : SharedResourceRealizations.Species.{u_1} I) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (ell s)\n(@SharedResourceRealizations.abCoefficient.{u_1} I inst inst_1 p sa sb c s))\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) →\n@Eq.{u_1 + 1} (SharedResourceRealizations.Species.{u_1} I → Real) ell\n(@OfNat.ofNat.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real) (nat_lit 0)\n(@Zero.toOfNat0.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.instZero.{u_1, 0} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) => Real.instZero)))))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.sharing_threshold",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I] (u v : Real)\n(hu : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) u)\n(hv : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) v),\nIff\n(@Exists.{u_1 + 1} (SharedResourceRealizations.State.{u_1} I) fun (x : SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceRealizations.State.Positive.{u_1} I x)\n(@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 x\n(@SharedResourceRealizations.coefficient.{u_1} I inst_1\n(SharedResourceRealizations.sharingRates.{u_1} I u v))))\n(@LE.le.{0} Real Real.instLE v\n(@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@Nat.cast.{0} Real Real.instNatCast (@Fintype.card.{u_1} I inst))\n(@OfNat.ofNat.{0} Real (nat_lit 8)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.sharing_equality_witness",
+        "elaborated_type": "And\n(@SharedResourceRealizations.State.Positive.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\nSharedResourceRealizations.sharingBoundary)\n(And\n(@SharedResourceRealizations.Stationary.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(SharedResourceRealizations.sharingRates.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@OfNat.ofNat.{0} Real (nat_lit 4)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))\nSharedResourceRealizations.sharingBoundary)\n(And\n(@SharedResourceRealizations.NaturalRealizableFor.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\nSharedResourceRealizations.sharingBoundary\n(@SharedResourceRealizations.coefficient.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(SharedResourceRealizations.sharingRates.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@HDiv.hDiv.{0, 0, 0} Real Real Real\n(@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@OfNat.ofNat.{0} Real (nat_lit 4)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))))\n(@Exists.{1}\n(SharedResourceRealizations.Complex.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →\nSharedResourceRealizations.Complex.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →\nReal)\nfun\n(l :\nSharedResourceRealizations.Complex.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →\nReal) =>\nAnd\n(∀\n(c t :\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(l c t))\n(And\n(∀\n(c :\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))),\n@Eq.{1} Real (l c c) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(And\n(∀\n(c :\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))),\n@Eq.{1} Real\n(@Finset.sum.{0, 0}\n(SharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\nReal Real.instAddCommMonoid\n(@Finset.univ.{0}\n(SharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n(@instFintypeSum.{0, 0}\n(Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun\n(t :\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (l c t)\n(@SharedResourceRealizations.activity.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\nSharedResourceRealizations.sharingBoundary c))\n(@Finset.sum.{0, 0}\n(SharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\nReal Real.instAddCommMonoid\n(@Finset.univ.{0}\n(SharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n(@instFintypeSum.{0, 0}\n(Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))\nfun\n(t :\nSharedResourceRealizations.Complex.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) =>\n@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (l t c)\n(@SharedResourceRealizations.activity.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\nSharedResourceRealizations.sharingBoundary t)))\n(∀\n(y :\nSharedResourceRealizations.State.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))),\n@Eq.{1}\n((s :\nSharedResourceRealizations.Species.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) →\nReal)\n(@SharedResourceRealizations.auxiliaryDerivative.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) l y)\n(@SharedResourceRealizations.sourceDerivative.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(SharedResourceRealizations.sharingRates.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@HDiv.hDiv.{0, 0, 0} Real Real Real\n(@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@OfNat.ofNat.{0} Real (nat_lit 4)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))\ny)))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.unique_positive_equilibrium",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[Nonempty.{u_1 + 1} I] (p : SharedResourceRealizations.Rates.{u_1} I)\n(hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p)\n(hd :\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n(@SharedResourceRealizations.Rates.d.{u_1} I p)),\n@ExistsUnique.{u_1 + 1} (SharedResourceRealizations.State.{u_1} I)\nfun (x : SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceRealizations.State.Positive.{u_1} I x) (@SharedResourceRealizations.Stationary.{u_1} I inst p x)",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.uniform_permanence",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I] (p : SharedResourceRealizations.Rates.{u_1} I)\n(hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p),\n@Exists.{u_1 + 1} (Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\nfun (K : Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) =>\nAnd (@Set.Nonempty.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real) K)\n(And\n(@IsCompact.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\nK)\n(And\n(∀ (y : SharedResourceRealizations.Species.{u_1} I → Real),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) K y →\n∀ (s : SharedResourceRealizations.Species.{u_1} I),\n@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(y s))\n(∀ (Q : Set.{u_1} (SharedResourceRealizations.State.{u_1} I)),\n@IsCompact.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n(@Set.image.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(SharedResourceRealizations.Species.{u_1} I → Real) (@SharedResourceRealizations.coordinates.{u_1} I)\nQ) →\n(∀ (x : SharedResourceRealizations.State.{u_1} I),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(Set.{u_1} (SharedResourceRealizations.State.{u_1} I))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.State.{u_1} I)) Q x →\n@SharedResourceRealizations.State.Positive.{u_1} I x) →\n@Exists.{1} Real fun (T : Real) =>\nAnd\n(@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) T)\n(∀ (x0 : SharedResourceRealizations.State.{u_1} I),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(Set.{u_1} (SharedResourceRealizations.State.{u_1} I))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.State.{u_1} I)) Q x0 →\n@Exists.{u_1 + 1} (Real → SharedResourceRealizations.State.{u_1} I)\nfun (X : Real → SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceSubmission.UniqueForwardFrom.{u_1} I inst inst_1 p x0 X)\n(∀ (t : Real),\n@LE.le.{0} Real Real.instLE T t →\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) K\n(@SharedResourceRealizations.coordinates.{u_1} I (X t)))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.homogeneous_nonlinear_stability",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I] (a b e u v d : Real)\n(ha : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) a)\n(hb : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b)\n(he : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) e)\n(hu : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) u)\n(hv : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) v)\n(hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) d)\n(xstar : SharedResourceRealizations.State.{u_1} I) (hx : @SharedResourceRealizations.State.Positive.{u_1} I xstar)\n(hs :\n@SharedResourceRealizations.Stationary.{u_1} I inst (SharedResourceSubmission.homogeneousRates.{u_1} I a b e u v d)\nxstar),\n@SharedResourceSubmission.LocallyExponentiallyStable.{u_1} I inst inst_1\n(SharedResourceSubmission.homogeneousRates.{u_1} I a b e u v d) xstar",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.complex_balanced_global_convergence",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I] (p : SharedResourceRealizations.Rates.{u_1} I)\n(hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p) (xstar : SharedResourceRealizations.State.{u_1} I)\n(hx : @SharedResourceRealizations.State.Positive.{u_1} I xstar)\n(hcb :\n@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 xstar\n(@SharedResourceRealizations.coefficient.{u_1} I inst_1 p))\n(x0 : SharedResourceRealizations.State.{u_1} I),\n@SharedResourceRealizations.State.Positive.{u_1} I x0 →\n@Exists.{u_1 + 1} (Real → SharedResourceRealizations.State.{u_1} I)\nfun (X : Real → SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceSubmission.UniqueForwardFrom.{u_1} I inst inst_1 p x0 X)\n(@Filter.Tendsto.{0, u_1} Real (SharedResourceRealizations.Species.{u_1} I → Real)\n(fun (t : Real) => @SharedResourceRealizations.coordinates.{u_1} I (X t))\n(@Filter.atTop.{0} Real Real.instPreorder)\n(@nhds.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n(@SharedResourceRealizations.coordinates.{u_1} I xstar)))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.exact_bistability_and_instability",
+        "elaborated_type": "And\n(@SharedResourceRealizations.Rates.Positive.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nSharedResourceSubmission.counterexampleRates)\n(And\n(∀ (x : SharedResourceRealizations.State.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))),\n@SharedResourceRealizations.State.Positive.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nx →\nIff\n(@SharedResourceRealizations.Stationary.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nSharedResourceSubmission.counterexampleRates x)\n(Or\n(@Eq.{1}\n(SharedResourceRealizations.State.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\nx\n(SharedResourceSubmission.counterexampleState\n(@HDiv.hDiv.{0, 0, 0} Real Real Real\n(@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n(@OfNat.ofNat.{0} Real (nat_lit 2)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))\n(Or\n(@Eq.{1}\n(SharedResourceRealizations.State.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\nx\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))\n(@Eq.{1}\n(SharedResourceRealizations.State.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\nx\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 7)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5))))))))))))\n(And\n(@SharedResourceRealizations.State.Positive.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(SharedResourceSubmission.counterexampleState\n(@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n(@OfNat.ofNat.{0} Real (nat_lit 2)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))\n(And\n(@SharedResourceRealizations.State.Positive.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))\n(And\n(@SharedResourceRealizations.State.Positive.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 7)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))))))))\n(And\n(@SharedResourceSubmission.LocallyExponentiallyStable.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nSharedResourceSubmission.counterexampleRates\n(SharedResourceSubmission.counterexampleState\n(@HDiv.hDiv.{0, 0, 0} Real Real Real\n(@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n(@OfNat.ofNat.{0} Real (nat_lit 2)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))\n(And\n(@SharedResourceSubmission.LocallyExponentiallyStable.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nSharedResourceSubmission.counterexampleRates\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 7)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))))))))\n(@SharedResourceSubmission.Unstable.{0}\n(Fin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n(instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\nSharedResourceSubmission.counterexampleRates\n(SharedResourceSubmission.counterexampleState\n(@OfNat.ofNat.{0} Real (nat_lit 3)\n(@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n(@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n(@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.transported_uniform_permanence",
+        "elaborated_type": "∀ {I : Type u_1} [inst : Fintype.{u_1} I]\n[inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I] (p : SharedResourceRealizations.Rates.{u_1} I)\n(hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p) (sa sb : I → I → Real)\n(hsa :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sa i j))\n(hsb :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sb i j))\n(_hda : ∀ (i : I), @Eq.{1} Real (sa i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(_hdb : ∀ (i : I), @Eq.{1} Real (sb i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))),\n@Exists.{u_1 + 1} (Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\nfun (K : Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) =>\nAnd (@Set.Nonempty.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real) K)\n(And\n(@IsCompact.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\nK)\n(And\n(∀ (y : SharedResourceRealizations.Species.{u_1} I → Real),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) K y →\n∀ (s : SharedResourceRealizations.Species.{u_1} I),\n@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n(y s))\n(∀ (Q : Set.{u_1} (SharedResourceRealizations.State.{u_1} I)),\n@IsCompact.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n(@Set.image.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(SharedResourceRealizations.Species.{u_1} I → Real) (@SharedResourceRealizations.coordinates.{u_1} I)\nQ) →\n(∀ (x : SharedResourceRealizations.State.{u_1} I),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(Set.{u_1} (SharedResourceRealizations.State.{u_1} I))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.State.{u_1} I)) Q x →\n@SharedResourceRealizations.State.Positive.{u_1} I x) →\n@Exists.{1} Real fun (T : Real) =>\nAnd\n(@LE.le.{0} Real Real.instLE\n(@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) T)\n(∀ (x0 : SharedResourceRealizations.State.{u_1} I),\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.State.{u_1} I)\n(Set.{u_1} (SharedResourceRealizations.State.{u_1} I))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.State.{u_1} I)) Q x0 →\n@Exists.{u_1 + 1} (Real → SharedResourceRealizations.State.{u_1} I)\nfun (X : Real → SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceSubmission.TransportedUniqueForwardFrom.{u_1} I inst inst_1 p sa sb x0 X)\n(∀ (t : Real),\n@LE.le.{0} Real Real.instLE T t →\n@Membership.mem.{u_1, u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(Set.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real))\n(@Set.instMembership.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)) K\n(@SharedResourceRealizations.coordinates.{u_1} I (X t)))))))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.transported_complex_balanced_global_convergence",
+        "elaborated_type": "∀ {I : Type u_1}\n[inst : Fintype.{u_1} I] [inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I]\n(p : SharedResourceRealizations.Rates.{u_1} I) (hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p)\n(sa sb : I → I → Real)\n(hsa :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sa i j))\n(hsb :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sb i j))\n(hda : ∀ (i : I), @Eq.{1} Real (sa i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(hdb : ∀ (i : I), @Eq.{1} Real (sb i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(xstar : SharedResourceRealizations.State.{u_1} I) (hx : @SharedResourceRealizations.State.Positive.{u_1} I xstar)\n(hcb :\n@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 xstar\n(@SharedResourceRealizations.abCoefficient.{u_1} I inst inst_1 p sa sb))\n(x0 : SharedResourceRealizations.State.{u_1} I),\n@SharedResourceRealizations.State.Positive.{u_1} I x0 →\n@Exists.{u_1 + 1} (Real → SharedResourceRealizations.State.{u_1} I)\nfun (X : Real → SharedResourceRealizations.State.{u_1} I) =>\nAnd (@SharedResourceSubmission.TransportedUniqueForwardFrom.{u_1} I inst inst_1 p sa sb x0 X)\n(@Filter.Tendsto.{0, u_1} Real (SharedResourceRealizations.Species.{u_1} I → Real)\n(fun (t : Real) => @SharedResourceRealizations.coordinates.{u_1} I (X t))\n(@Filter.atTop.{0} Real Real.instPreorder)\n(@nhds.{u_1} (SharedResourceRealizations.Species.{u_1} I → Real)\n(@Pi.topologicalSpace.{0, u_1} (SharedResourceRealizations.Species.{u_1} I)\n(fun (a : SharedResourceRealizations.Species.{u_1} I) => Real)\nfun (i : SharedResourceRealizations.Species.{u_1} I) =>\n@UniformSpace.toTopologicalSpace.{0} Real\n(@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n(@SharedResourceRealizations.coordinates.{u_1} I xstar)))",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration_name": "SharedResourceSubmission.transported_complex_balanced_nonlinear_stability",
+        "elaborated_type": "∀ {I : Type u_1}\n[inst : Fintype.{u_1} I] [inst_1 : DecidableEq.{u_1 + 1} I] [Nonempty.{u_1 + 1} I]\n(p : SharedResourceRealizations.Rates.{u_1} I) (hp : @SharedResourceRealizations.Rates.Positive.{u_1} I p)\n(sa sb : I → I → Real)\n(hsa :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sa i j))\n(hsb :\n∀ (i j : I),\n@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (sb i j))\n(hda : ∀ (i : I), @Eq.{1} Real (sa i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(hdb : ∀ (i : I), @Eq.{1} Real (sb i i) (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n(xstar : SharedResourceRealizations.State.{u_1} I) (hx : @SharedResourceRealizations.State.Positive.{u_1} I xstar)\n(hcb :\n@SharedResourceRealizations.NaturalRealizableFor.{u_1} I inst inst_1 xstar\n(@SharedResourceRealizations.abCoefficient.{u_1} I inst inst_1 p sa sb)),\n@SharedResourceSubmission.TransportedLocallyExponentiallyStable.{u_1} I inst inst_1 p sa sb xstar",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ]
+  },
+  "challenge": {
+    "role": "Independent Mathlib-only statement carrier; deliberate holes are not proof evidence",
+    "deliberate_statement_holes": 11,
+    "source_sha256": "bbffb19eb9b1a2db5c1ac7848eb7f01b140c5b6c1a4b196146b26dabbba07d8a"
+  },
+  "comparison": {
+    "receipt_sha256": "87f36d451e3a87c2c6f6987baedf049e2330da20feb227b7dbc2ba2d74339be1",
+    "run_id": "raf-target-registry-20261010T001725",
+    "kernels": [
+      "Lean paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron",
+      "Lean default"
+    ],
+    "acceptance": "Your solution is okay!",
+    "exports": [
+      {
+        "module": "Challenge",
+        "sha256": "a3f9c37b3223731df7543559eebdb23f1c238365c31b7a567d9ddf2acc93872b",
+        "bytes": 71260464
+      },
+      {
+        "module": "Solution",
+        "sha256": "ae130f5bef9c32b3140621227a0966641b34f0a93f9c78aef112b020789336d2",
+        "bytes": 434920272
+      }
+    ],
+    "offline_pinned_lake_environment": "PASS: authenticated prior offline strict root check on identical source, pins and checked import contracts",
+    "authenticated_completed_stage_reuse": {
+      "prior_receipt_sha256": "20d964e3343b957085c014dabdc8222a73fdea55b987d92b94af3cc146cd0d12",
+      "offline_receipt_sha256": "4d6ae4885a89f460e962cbfce29b64eb0f07ab35d0d0daa97cfcaa9a648ae9fb",
+      "scope": "Completed offline strict Solution root check and its complete export; its source closure is identical. The separately compiled Challenge changed only its local auxiliary-cache boundaries and declaration order and must be exported fresh.",
+      "prior_failed_comparison_admitted": false
+    },
+    "bounded_resources": {
+      "physical_memory_cap_bytes": 2415919104,
+      "swap_cap_bytes": 2147483648,
+      "cpu_quota": "100000 100000",
+      "task_cap": 64
+    },
+    "admitted_utc": "2026-10-10T00:17:55.881791+00:00"
+  },
+  "historical_checks": "Native Lean 4.30.0 receipts and the 66 reused strict target supplier artifacts are separate evidence.",
+  "paper": {
+    "sha256": "5acd6a5a3e0cfcb009e8b13c58e78f67feb08fe80d1c16c37e1d4bd1dd1de15b",
+    "source_sha256": "bc733988cea9fa5d3d82360e0ce82c0e4bf1390936a7b7c258e58ba46067f510",
+    "pages": 22,
+    "tex_build": "PASS",
+    "visual_review": "PASS: agent inspected every rendered page, pages 1-22; blank author fields, mathematical displays and bibliography checked"
+  },
+  "public_publication": false,
+  "cloud_submission": false,
+  "registry_intake": false
+}

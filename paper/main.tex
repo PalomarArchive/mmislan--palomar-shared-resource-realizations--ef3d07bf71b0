@@ -1,0 +1,928 @@
+\pdfoutput=1
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------------------
+% Constructive weakly reversible and complex-balanced realizations for
+% shared-resource mass-action systems.
+% Author metadata: set the three macros below before submission.
+% ---------------------------------------------------------------------------
+\newcommand{\PaperAuthor}{}
+\newcommand{\PaperAffiliation}{}
+\newcommand{\PaperDate}{9 October 2026}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+% Font expansion is off: with it, pdfTeX (MiKTeX 25.12) once placed a line of text far off the
+% page (a layout-dependent Td offset).  build.py scans the PDF for such offsets.
+\usepackage[expansion=false]{microtype}
+\usepackage[a4paper,margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,longtable,float}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\usepackage{xcolor}
+\usepackage[hyphens,obeyspaces,spaces]{url}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Realizations and dynamics of shared-resource mass-action systems},
+  pdfauthor={\PaperAuthor},
+  pdfsubject={Chemical reaction network theory, realizations, complex balance},
+  pdfkeywords={mass-action kinetics, complex balance, weak reversibility, dynamical equivalence,
+    disguised toric locus, shared resource, Lean 4}}
+
+\setlist{itemsep=2pt,topsep=3pt}
+\setlength{\emergencystretch}{1.5em}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareUrlCommand\lean{\urlstyle{tt}}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pos}[1]{[#1]_+}
+\newcommand{\Cb}{\mathcal C}
+\newcommand{\net}{\mathcal I}
+\newcommand{\diag}{\operatorname{diag}}
+
+\title{Realizations and dynamics of shared-resource mass-action systems}
+\author{\PaperAuthor\\[2pt]\small\PaperAffiliation}
+\date{\PaperDate}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ordinary mass-action realizations are characterized for a finite family of private two-species modules coupled through a dynamically active shared resource with its own buffer. Every positive parameter vector admits a strongly connected realization of the same polynomial vector field. At a prescribed positive concentration, a complex-balanced realization, allowing any finite collection of additional integer-exponent complexes on the same species, exists exactly when the concentration is stationary and two explicit local flux inequalities hold; a uniform circulation then supplies the rates. For the heterogeneous family without transport, elimination of the private concentrations gives radical upper cuts, rational lower cuts, and an exact endpoint sign test for the parameter locus. The state criterion also holds with arbitrary simultaneous directed transfers of either private species between modules. A homogeneous example has the sharp sharing threshold $v\le n/8$ in the module count $n$, including equality, with an exact two-module realization. The realization transition is distinct from the dynamical stability boundary: for removal rate $d\ge1$ the positive equilibrium is unique and, for identical modules, locally exponentially stable on both sides of the threshold, by an exact Routh--Hurwitz certificate in which the characteristic polynomial is affine in $d$; for $d<1$ an exact rational example has two locally exponentially stable positive equilibria separated by an unstable one. The realization criteria and the stated nonlinear dynamical conclusions are verified in Lean~4, including global positive classical solutions, compact-initial uniform permanence, uniqueness for $d\ge1$, homogeneous local exponential stability, complex-balanced convergence, transported complex-balanced stability, and all three nonlinear equilibrium dynamics in the exact example. Scalar sensitivity and large-count asymptotics remain conventional analytic deductions; illustrative rational calculations have separate receipts.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Modular reaction models often couple several private subsystems through a common dynamic variable. Even when each module has a small description, the shared variable creates feedback that prevents equilibrium and realization questions from being decided module by module. We study a deliberately explicit family with private conversion, input and removal, quadratic interconversion, and a shared turnover subsystem. The purpose is to identify exactly when the coupled polynomial field admits a mass-action representation that is weakly reversible or complex balanced, how that answer changes with the number of modules, and how it relates to the stability of the equilibria.
+
+The variables should be read as lumped module coordinates and a shared resource/buffer pair rather than a validated microscopic mechanism. The family provides a tractable setting in which resource sharing and transport are dynamically active, yet the realization constraints reduce to local flux inequalities and one scalar equilibrium test. Its constructions supply deterministic representation certificates and a benchmark for algorithms seeking hidden complex balance in fitted reaction models.
+
+\subsection{The family}
+Let $I$ be a nonempty finite set, $n=|I|$, with private species $A_i,B_i$ ($i\in I$) and shared species $z,H$. All parameters
+\[
+ a_i,b_i,e_i,u,v,d>0
+\]
+are dimensionless. The source reactions, with the two directions listed in order, are
+\begin{align*}
+ A_i&\rightleftharpoons B_i+z &&(1,1),&
+ 0&\rightleftharpoons A_i &&(a_i,1),\\
+ 0&\rightleftharpoons B_i &&(b_i,1),&
+ B_i&\rightleftharpoons 2A_i &&(e_i,e_i),\\
+ z&\rightleftharpoons H &&(u,1),&
+ H&\rightleftharpoons 2z &&(1,v),\qquad H\longrightarrow0\quad(d).
+\end{align*}
+Here $0$ is the zero complex, not an additional species. The induced polynomial equations are
+\begin{align}
+ \dot A_i&=a_i-2A_i+B_i z+2e_i(B_i-A_i^2),\label{eq:A}\\
+ \dot B_i&=b_i+A_i-(1+z)B_i-e_i(B_i-A_i^2),\label{eq:B}\\
+ \dot z&=\sum_i(A_i-B_i z)-uz+3H-2vz^2,\label{eq:z}\\
+ \dot H&=uz+vz^2-(2+d)H.\label{eq:H}
+\end{align}
+The original complex set is
+\[
+ \Cb=\{0,z,H,2z\}\cup\{A_i,B_i,B_i+z,2A_i:i\in I\},
+\]
+each complex being its vector of nonnegative integer exponents in $\N^{2n+2}$. The ODE has $2n+2$ dynamic variables.
+
+An alternative realization may change the reactions and their nonnegative rate constants and may add finitely many complexes on the \emph{same} species, that is, additional exponent vectors. It must reproduce the polynomial field at every positive concentration. Additional complexes are not additional dynamic species, chemical intermediates with their own equations, quasi-steady-state reductions, or hidden-variable models. This is a question about a deterministic field (dynamical equivalence in the sense of~\cite{CraciunPantea,Szederkenyi}), not about recovering a unique microscopic mechanism. Rate zero means an absent edge; self loops are omitted.
+
+For concentrations $x>0$ write $x^c=\prod_s x_s^{c_s}$. A realization with rates $k_{ct}$ is complex balanced at $x$~\cite{HornJackson,Feinberg} when
+\begin{equation}\label{eq:cb}
+ \sum_t k_{ct}x^c=\sum_t k_{tc}x^t\qquad\text{for every complex }c.
+\end{equation}
+A weakly reversible realization has every edge on a directed cycle; we shall construct the stronger property of a strongly connected positive support. A parameter vector whose field admits a complex-balanced realization at some positive state is called disguised toric~\cite{BCS,BCHJR}. The distinction between independent vertex activities and common concentration monomials is essential: positive activities $m_c$ may be chosen separately to prove weak reversibility, whereas complex balance at a concentration requires the single compatible assignment $m_c=x^c$.
+
+\subsection{Main results}
+\begin{theorem}[State criterion and constructive realizations]\label{thm:main}
+For every nonempty finite $I$ and positive parameters, the field \eqref{eq:A}--\eqref{eq:H} has an ordinary strongly connected mass-action realization on $\Cb$. At a given positive state $x=(A_i,B_i,z,H)$, it has a complex-balanced ordinary realization with arbitrary finite additional complexes if and only if $x$ is stationary and
+\begin{equation}\label{eq:budgets}
+ K_i:=A_i-B_i z\ge0,\qquad
+ J_i:=e_i(B_i-A_i^2)\le B_i\qquad(i\in I).
+\end{equation}
+Whenever these conditions hold, the realization can be chosen on $\Cb$ itself and its rates are explicitly obtained from Tables~\ref{tab:private} and~\ref{tab:shared}.
+\end{theorem}
+
+The quantities $K_i$ (the net private-to-shared \emph{current}) and $B_i-J_i$ (the \emph{reservoir} margin) are constraints on the representation of the field. They are not thermodynamic inequalities, conservation laws, or stability boundaries. The initial questions therefore do not all have an unconditional affirmative answer: weak reversibility is unconditional for positive parameters, while complex balance is conditional, with both exact constructions and exact impossibility certificates.
+
+Section~\ref{sec:scalar} eliminates the state and gives an exact parameter test (Theorem~\ref{thm:parameters}); Section~\ref{sec:transport} proves that the state criterion survives arbitrary simultaneous directed A/B transfer between modules (Theorem~\ref{thm:transport}); Section~\ref{sec:sharing} derives the sharp sharing threshold $v\le n/8$ for a homogeneous example (Corollary~\ref{cor:threshold}), its exact large-count asymptotics with the exact limiting constant, and the dependence of the stationary branch on $v$ (Figures~\ref{fig:branch} and~\ref{fig:gap}). Section~\ref{sec:dynamics} studies the dynamics outside the complex-balanced locus: for $d\ge1$ the positive equilibrium is unique and, for identical modules, locally exponentially stable for every $v$ (Theorems~\ref{thm:unique} and~\ref{thm:hurwitz}), so the sharing threshold is a change in realizability and not a stabilization threshold; for $d<1$ an exact rational example exhibits three positive equilibria, one unstable (Example~\ref{ex:unstable}).
+
+\subsection{Relation to the literature and formal scope}
+General source reduction and flux-cone feasibility for complex-balanced realizations are established results of Craciun, Jin and Yu~\cite{CJY}; positive flux-cone formulations of the disguised toric locus and concentration elimination have also been studied~\cite{BCHJR,MDR}, and the realization problem itself goes back to dynamical equivalence and linear-programming formulations~\cite{CraciunPantea,Szederkenyi,JSS}. Our contribution is the explicit family criterion with its two structural obstructions, the uniform constructive circulation, transfer invariance, the sharp threshold, and the separation of the realization transition from local stability, all with a formally checked algebraic critical path. No classification of arbitrary reaction networks or topological conclusion about a tied parameter slice is asserted, and no priority is claimed for generic flux feasibility or source reduction.
+
+The realization theorems and the selected nonlinear model conclusions are formally checked on the separately pinned submission environment (Appendix~\ref{app:formal}). The formal dynamics proof differentiates the actual polynomial field, constructs strict quadratic energies, proves the nonlinear estimates, and obtains classical global positive trajectories from the included permanence supplier. Strict entropy and compact trapping prove convergence directly. The implicit-function and asymptotic arguments in Proposition~\ref{prop:scaling} remain conventional analytic results.
+
+\section{Ordinary rates, balanced fluxes, and source reduction}\label{sec:flux}
+For a finite complex set $C\supseteq\Cb$, let $b_c\in\R^{2n+2}$ be the coefficient of $x^c$ in the prescribed field, setting $b_c=0$ at added complexes. Coefficientwise realization means
+\begin{equation}\label{eq:coefficient}
+ \sum_t k_{ct}(t-c)=b_c\qquad(c\in C).
+\end{equation}
+Distinct ordinary monomials are linearly independent on the positive orthant. Thus \eqref{eq:coefficient} is equivalent to equality of the polynomial fields there. In particular, a new source exponent absent from the original polynomial has zero coefficient row. The formal development verifies this independence using multivariate polynomial extensionality on a product of infinite intervals.
+
+\begin{lemma}[Rate--flux equivalence]\label{lem:rateflux}
+Fix positive activities $m_c$. Nonnegative rates satisfying \eqref{eq:coefficient} and the activity balance \eqref{eq:cb}, with $m$ replacing $x^c$, are equivalent to a nonnegative matrix $q$ satisfying
+\begin{equation}\label{eq:flux}
+ \sum_t q_{ct}=\sum_t q_{tc},\qquad
+ \sum_t q_{ct}(t-c)=m_c b_c.
+\end{equation}
+The conversions are $q_{ct}=m_c k_{ct}$ and $k_{ct}=q_{ct}/m_c$.
+\end{lemma}
+\begin{proof}
+Multiplication or division by $m_c>0$ preserves signs and gives both identities. Moreover, for every state $y$,
+\[
+ \sum_{c,t}\frac{q_{ct}}{m_c}y^c(t-c)
+ =\sum_c\frac{y^c}{m_c}\sum_t q_{ct}(t-c)
+ =\sum_c y^c b_c.
+\]
+Thus reconstruction gives equality of the entire ordinary field, not merely equality at the balancing state. Self loops have zero drift and can be removed without affecting balance.
+\end{proof}
+
+\begin{lemma}[Eliminating a zero row]\label{lem:reduction}
+A finite nonnegative balanced flux matrix realizing the prescribed rows can be reduced to the original complex set by removing all additional zero-row vertices, while preserving nonnegativity, balance, and the drift at every retained vertex.
+\end{lemma}
+\begin{proof}
+Remove a zero-row vertex $v$. Ignore its self loop and put $s=\sum_{w\ne v}q_{vw}$. Balance gives $s=\sum_{u\ne v}q_{uv}$. If $s=0$, nonnegativity makes every incident nonself flux zero. If $s>0$, define, for retained vertices,
+\[
+ q'_{uw}=q_{uw}+\frac{q_{uv}q_{vw}}{s}.
+\]
+The new outgoing total at $u$ is its previous outgoing total, because the removed flux $q_{uv}$ is restored by the added terms. The incoming total is also preserved, using balance at $v$. The change in drift at $u$ is
+\[
+ -q_{uv}(v-u)+\frac{q_{uv}}{s}\sum_{w\ne v}q_{vw}(w-u)=0,
+\]
+since $\sum_wq_{vw}(w-v)=0$. Discard generated self loops if desired. Induction on the number of added vertices completes the reduction. The proof also permits indexed duplicate coordinates during elimination; the usual geometric representation has distinct vertices.
+\end{proof}
+
+The general source-reduction principle is due to Craciun, Jin and Yu~\cite{CJY}; the formula is included because it is the exact dependency of the unrestricted necessity proof below. It removes zero-row complexes from a realization certificate; it does not eliminate dynamic species from an ODE.
+
+\section{The two obstructions}\label{sec:necessity}
+Summing all drift rows of a balanced matrix gives zero:
+\[
+ \sum_{c,t}q_{ct}(t-c)=0.
+\]
+At common monomial activities this is stationarity of the prescribed field. We next prove the local inequalities, using source reduction only where needed.
+
+\begin{lemma}[Current obstruction]\label{lem:current}
+Every complex-balanced realization, with any finite auxiliaries, satisfies $K_i\ge0$.
+\end{lemma}
+\begin{proof}
+On exponent vectors define the convex piecewise linear function
+\[
+ F_i(y)=\max\{-y_{B_i},-y_z\}=-\min\{y_{B_i},y_z\}.
+\]
+Choose a supporting gradient $g_c\in\{-\mathbf e_{B_i},-\mathbf e_z\}$ at each vertex. Write $h_c=-g_c$. The support inequality is
+\[
+ h_c\cdot(t-c)+F_i(t)-F_i(c)\ge0.
+\]
+Multiply by $q_{ct}\ge0$ and sum. Balance cancels the potential difference, so $\sum_c h_c\cdot(m_c b_c)\ge0$.
+
+At the original vertices choose $h=\mathbf e_z$ at $0$ and at every $B_j,2A_j$, and choose $h=\mathbf e_{B_i}$ at every $A_j,B_j+z,z,H,2z$. These are valid choices, including ties. Only the $A_i$ and $B_i+z$ rows contribute: their contributions are respectively $A_i$ and $-B_i z$. Added vertices have zero rows, so their supporting choices contribute zero. The total is $K_i$.
+\end{proof}
+
+The tie choices matter. The freedom to choose the support at ties is what removes every transport and resource contribution from the pairing, and no bound on the number or molecularity of the added complexes is needed.
+
+\begin{lemma}[Reservoir obstruction]\label{lem:reservoir}
+Every complex-balanced realization, with any finite auxiliaries, satisfies $J_i\le B_i$.
+\end{lemma}
+\begin{proof}
+Use Lemma~\ref{lem:reduction} to obtain a balanced matrix on $\Cb$. Define the linear weight
+\[
+ L_i(y)=y_{A_i}+\sum_j y_{B_j}.
+\]
+Its unique value two occurs at $T=2A_i$. All other vertices have value at most one; $B_i$ has value one. The $B_i$ row has $L_i$-drift $(e_i-1)B_i$, hence
+\[
+ (e_i-1)B_i=\sum_tq_{B_i t}(L_i(t)-1)\le q_{B_i T}.
+\]
+The $T$ row has $L_i$-drift $-e_iA_i^2$. Every nonself outgoing edge from $T$ falls by at least one in $L_i$. Therefore
+\[
+ \sum_{t\ne T}q_{Tt}\le e_iA_i^2.
+\]
+Balance at $T$ makes this outgoing nonself total equal to the incoming nonself total, which is at least $q_{B_iT}$. Combining the inequalities gives $(e_i-1)B_i\le e_iA_i^2$, equivalent to $J_i\le B_i$.
+\end{proof}
+
+No classification of the outgoing reactions at $B_i+z$ is used. In particular, coordinate zeros do not by themselves force the entire $B_i+z$ row to go to $A_i$: half of that flux to $2A_i$ and half to the zero complex gives the same row. The two obstructions explain the structural limitation: aggregate resource or transport surplus does not erase the individual restrictions imposed by monomial source rows and balanced flow.
+
+\section{A uniform constructive circulation}\label{sec:construction}
+Temporarily take independent data $A_i,B_i,T_i,w_i,U,V,H$ and put
+\[
+ K_i=A_i-w_i,\quad J_i=e_i(B_i-T_i),\quad
+ j_i^+=\pos{J_i},\quad j_i^-=\pos{-J_i},\quad
+ \tau=\max\{0,V-\tfrac32H\}.
+\]
+The private and shared edges carry the fluxes in the following tables. Every unspecified flux is zero.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{ll@{\qquad}ll}
+\toprule
+Edge & Flux & Edge & Flux\\
+\midrule
+$0\to A_i$ & $a_i$ & $0\to B_i$ & $b_i$\\
+$A_i\to B_i+z$ & $w_i$ & $B_i+z\to A_i$ & $w_i$\\
+$A_i\to B_i$ & $K_i$ & $A_i\to z$ & $K_i$\\
+$A_i\to0$ & $w_i+j_i^-$ & $A_i\to2A_i$ & $j_i^-$\\
+$B_i\to2A_i$ & $e_iB_i-j_i^+$ & $B_i\to A_i$ & $2j_i^+$\\
+$B_i\to0$ & $B_i-j_i^+$ & $2A_i\to B_i$ & $e_iT_i$\\
+\bottomrule
+\end{tabular}
+\caption{Private fluxes, repeated for every module.}\label{tab:private}
+\end{table}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{ll@{\qquad}ll}
+\toprule
+Edge & Flux & Edge & Flux\\
+\midrule
+$z\to H$ & $U$ & $z\to2z$ & $\tau$\\
+$z\to0$ & $\tau$ & $2z\to H$ & $V$\\
+$H\to z$ & $3H-2V+2\tau$ & $H\to2z$ & $V-\tau$\\
+$H\to0$ & $\sum_iK_i-\tau$ & &\\
+\bottomrule
+\end{tabular}
+\caption{Shared fluxes, appearing once for the entire assembly.}\label{tab:shared}
+\end{table}
+
+\begin{proposition}[Flux identities]\label{prop:table}
+Suppose all primitive data are nonnegative, $K_i\ge0$, $J_i\le B_i$, and
+\begin{align}
+ a_i&=w_i+2K_i-2J_i,& b_i&=B_i-K_i+J_i,\label{eq:privatebalance}\\
+ \sum_iK_i&=U+2V-3H,& U+V&=(2+d)H.\label{eq:sharedbalance}
+\end{align}
+Then the table is nonnegative and balanced. Its row drift equals the prescribed coefficient row multiplied by the activities
+\begin{equation}\label{eq:activities}
+ (m_{A_i},m_{B_i},m_{B_i+z},m_{2A_i})=(A_i,B_i,w_i,T_i),\qquad
+ (m_0,m_z,m_H,m_{2z})=(1,U/u,H,V/v).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Since $j_i^+-j_i^-=J_i$, we have $j_i^+\le e_iB_i$ and $j_i^+\le B_i$. Also $0\le\tau\le V$. The conditions $\sum_iK_i\ge0$ and \eqref{eq:sharedbalance} give $\tau\le\sum_iK_i$: for the nonzero branch,
+\[
+ \sum_iK_i-(V-\tfrac32H)=(d+\tfrac12)H\ge0.
+\]
+The definition of $\tau$ gives $3H-2V+2\tau\ge0$. These verify every sign.
+
+At $B_i+z$ balance is $w_i=w_i$. At $2A_i$ it is $e_iT_i=j_i^-+e_iB_i-j_i^+$. At $B_i$ the outgoing total is $(1+e_i)B_i$, and its incoming total is $b_i+K_i+e_iT_i$; equality is the second identity in \eqref{eq:privatebalance}. At $A_i$ the outgoing total is $2w_i+2K_i+2j_i^-$, and the incoming total is $a_i+w_i+2j_i^+$; equality is the first identity. At $0$, balance is
+\[
+ \sum_i(a_i+b_i)=\sum_i(w_i+B_i-J_i+K_i).
+\]
+At $z,2z,H$, balance follows respectively from $\sum_iK_i=U+2V-3H$, the cancellation $\tau+(V-\tau)=V$, and $U+V=(2+d)H$.
+
+For completeness, the nonzero coordinates of the private row drifts, in the order $(A_i,B_i,z)$, are
+\[
+ A_i:(-2A_i,A_i,A_i),\qquad
+ B_i:(2e_iB_i,-(1+e_i)B_i,0),
+\]
+\[
+ B_i+z:(w_i,-w_i,-w_i),\qquad
+ 2A_i:(-2e_iT_i,e_iT_i,0).
+\]
+The shared rows, in the order $(z,H)$, are $z:(-U,U)$, $H:(3H,-(2+d)H)$ and $2z:(-2V,V)$. The zero row has private coordinates $(a_i,b_i)$ and zero shared coordinates. This is precisely the weighted source coefficient table.
+\end{proof}
+
+\begin{remark}[Why the breakpoint $V=\tfrac32H$ occurs]\label{rem:tau}
+The only potentially negative shared flux is $q_{H,z}=3H-2V+2\tau$, whose nonnegativity requires $\tau\ge V-\tfrac32H$; the other shared fluxes require $0\le\tau\le\min\{V,\sum_iK_i\}$. The table uses the smallest nonnegative feasible adjustment, and the stationary identities prove its feasibility. In fact every $\tau$ in the interval $[\max\{0,V-\tfrac32H\},\ \min\{V,\sum_iK_i\}]$ gives a valid shared table: increasing $\tau$ adds equal flux at $z\to2z$ and $z\to0$, twice as much at $H\to z$, and subtracts the increment at $H\to2z$ and $H\to0$, leaving balance and every row drift unchanged. The parameter $\tau$ describes a nonuniqueness of the certificate; it is not a kinetic parameter of the prescribed field and carries no biochemical meaning.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, complex-balanced part]
+For sufficiency substitute
+\[
+ T_i=A_i^2,\quad w_i=B_i z,\quad U=uz,\quad V=vz^2.
+\]
+Stationarity gives \eqref{eq:privatebalance}--\eqref{eq:sharedbalance}; the budgets give the signs. All activities in \eqref{eq:activities} are now the common monomials $x^c$. Lemma~\ref{lem:rateflux} gives the desired ordinary rates $k_{ct}=q_{ct}/x^c$ and equality of fields. Lemmas~\ref{lem:current} and~\ref{lem:reservoir}, together with stationarity, prove necessity. Zero flux means an absent edge, including on boundary cases; strict positivity of every listed edge is not required.
+\end{proof}
+
+\section{Weak reversibility for every positive parameter}\label{sec:wr}
+Put
+\[
+ \kappa_i=\frac{e_i b_i}{2(1+e_i)},\qquad H_0=\frac{\sum_i\kappa_i}{2d}.
+\]
+Then $0<\kappa_i<b_i$, $\kappa_i<e_i b_i$ and $H_0>0$. In the table take
+\[
+ A_i=a_i+\kappa_i,\quad B_i=b_i,\quad
+ T_i=b_i-\kappa_i/e_i,\quad w_i=a_i,\qquad
+ U=H_0,\quad V=(1+d)H_0,\quad H=H_0,
+\]
+where the independent $T_i$ replaces $A_i^2$. Thus $K_i=J_i=\kappa_i$, and all identities of Proposition~\ref{prop:table} hold. The independent activities \eqref{eq:activities} are positive. Dividing by them supplies an ordinary realization of the same polynomial field.
+
+Its support is strongly connected. The edges $0\to A_i$, $0\to B_i$, $A_i\to B_i+z$, $B_i+z\to A_i$, $B_i\to2A_i$, $2A_i\to B_i$, and $A_i,B_i\to0$ connect each private complex to and from zero. The positive edge $A_i\to z$ supplies a path from zero to $z$, using any module. The edges $z\to H$, $2z\to H$, $H\to2z$, and $H\to0$ connect the shared complexes. In particular,
+\[
+ V-\tau>0,\qquad \sum_iK_i-\tau>0:
+\]
+if $d>1/2$, these fluxes are $3H_0/2$ and $(d+1/2)H_0$; otherwise they are $(1+d)H_0$ and $2dH_0$. This completes the weakly reversible assertion of Theorem~\ref{thm:main}. The construction does not impose monomial compatibility on its independent activities; that freedom is exactly what distinguishes the unconditional weakly reversible result from the conditional complex-balanced one. The witness has at most $12n+7$ edges on $4n+4$ complexes, so the certificate is linear in the number of modules.
+
+\section{Eliminating concentrations: an exact parameter test}\label{sec:scalar}
+Set $c_i=a_i+2b_i$, $s_i=a_i+b_i$. Adding \eqref{eq:A} to twice \eqref{eq:B} at stationarity yields $(z+2)B_i=c_i$. The remaining private equation is $e_iA_i^2+A_i=s_i+(e_i-1)B_i$. Therefore, for $z\ge0$, define
+\begin{align}
+ B_i(z)&=\frac{c_i}{z+2},& T_i(z)&=s_i+(e_i-1)B_i(z),\label{eq:reducedB}\\
+ A_i(z)&=\frac{2T_i(z)}{1+\sqrt{1+4e_iT_i(z)}},&
+ K_i(z)&=A_i(z)-zB_i(z).\label{eq:reducedA}
+\end{align}
+The expression $T_i(z)$ is positive even if $e_i<1$: $B_i(z)\le c_i/2$, hence
+\[
+ T_i(z)=s_i-B_i(z)+e_iB_i(z)>0,
+ \qquad s_i-c_i/2=a_i/2>0.
+\]
+The displayed $A_i(z)$ is the unique positive quadratic root, written in rationalized form to avoid subtractive cancellation. Also
+\begin{equation}\label{eq:residual}
+ H(z)=\frac{uz+vz^2}{2+d},\quad
+ G(z)=\frac{v(1+2d)z^2-u(1-d)z}{2+d},\quad
+ R(z)=G(z)-\sum_iK_i(z).
+\end{equation}
+Positive stationary states correspond exactly to positive zeros of $R$, with concentrations reconstructed by these formulas. This is an equilibrium reduction, not an autonomous scalar equation for the trajectory $z(t)$.
+
+\begin{lemma}[Strict current monotonicity]\label{lem:monotone}
+Each $K_i$ strictly decreases on $[0,\infty)$.
+\end{lemma}
+\begin{proof}
+For $z_2>z_1\ge0$, $B_i(z_2)<B_i(z_1)$ and direct subtraction of the quadratic identities gives
+\begin{align*}
+ &[K_i(z_2)-K_i(z_1)]\,[1+e_i(A_i(z_1)+A_i(z_2))]\\
+ &\hspace{1em}=[B_i(z_2)-B_i(z_1)]\,[1+e_i+2e_i(A_i(z_1)+A_i(z_2))].
+\end{align*}
+Both bracketed factors are positive, so the current difference is negative.
+\end{proof}
+
+The differential form of the same identity is
+\begin{equation}\label{eq:Kprime}
+ K_i'(z)=-\frac{c_i}{(z+2)^2}\cdot\frac{1+e_i+4e_iA_i(z)}{1+2e_iA_i(z)}<0.
+\end{equation}
+The concentration $A_i(z)$ itself need not decrease when $e_i<1$; the current, not the concentration, is the useful monotone quantity.
+
+Define
+\[
+ z_0=\max\left\{0,\frac{u(1-d)}{v(1+2d)}\right\}.
+\]
+For positive $z$, $G(z)\ge0$ exactly when $z\ge z_0$. Moreover $G$ is nondecreasing on $[z_0,\infty)$, and Lemma~\ref{lem:monotone} makes $R$ strictly increasing there.
+
+To express the budgets, put
+\begin{align*}
+ P_i&=b_i+e_i c_i^2>0,&
+ Q_i&=(3-e_i)c_i-4s_i,&
+ C_i&=-2a_i-2e_i c_i<0,\\
+ r_i&=\frac{-Q_i+\sqrt{Q_i^2-4P_iC_i}}{2P_i},&
+ \ell_i&=\begin{cases}0,&e_i\le1,\\
+ \dfrac{c_i(e_i-1)}{e_i s_i^2}-2,&e_i>1.
+ \end{cases}
+\end{align*}
+The identity
+\begin{equation}\label{eq:cutidentity}
+ \bigl[e_i(zB_i(z))^2+zB_i(z)-T_i(z)\bigr](z+2)^2
+ =P_i z^2+Q_i z+C_i
+\end{equation}
+shows $K_i(z)\ge0\iff z\le r_i$ for $z\ge0$. Indeed the quadratic in the left bracket is increasing in its nonnegative argument, and its zero is $A_i(z)$. The polynomial on the right has one positive and one negative root. At $z=r_i$, $K_i(r_i)=0$.
+
+The other budget is equivalent to $A_i(z)\le s_i$, since $e_iA_i^2+A_i=s_i+(e_i-1)B_i$. If $e_i\le1$ it is automatic. Otherwise comparison with the same increasing quadratic gives
+\begin{align*}
+ A_i(z)\le s_i&\iff e_is_i^2+s_i\ge s_i+(e_i-1)B_i(z)
+ \iff (e_i-1)\frac{c_i}{z+2}\le e_i s_i^2\\
+ &\iff z+2\ge\frac{c_i(e_i-1)}{e_is_i^2}\iff z\ge\ell_i,
+\end{align*}
+where all denominators are positive. Finally set
+\begin{equation}\label{eq:endpoints}
+ L=\max\{z_0,\max_i\ell_i\},\qquad U_*=\min_i r_i.
+\end{equation}
+
+\begin{theorem}[Parameter criterion]\label{thm:parameters}
+The heterogeneous family has an ordinary complex-balanced realization at some positive concentration, allowing arbitrary finite auxiliary complexes, if and only if
+\begin{equation}\label{eq:endpointtest}
+ L\le U_*,\qquad R(L)\le0,\qquad R(U_*)\ge0.
+\end{equation}
+If the test passes, there is exactly one admissible scalar root, and the table reconstructs a realization at that root. Equality is included in every inequality.
+\end{theorem}
+\begin{proof}
+A realizable stationary state satisfies every budget, so $L\le z\le U_*$. Its shared equation gives $G(z)=\sum_iK_i(z)\ge0$, explaining the resource cut in $L$. Monotonicity of $R$ yields the endpoint signs. Conversely, $R$ is continuous on $[L,U_*]$. The intermediate value theorem gives a zero there, and strict monotonicity gives uniqueness. Since $R(0)=-\sum_iA_i(0)<0$, this zero is positive even when $L=0$. Reconstruction gives a positive stationary state satisfying the budgets, and Theorem~\ref{thm:main} supplies ordinary rates.
+\end{proof}
+
+\section{Simultaneous directed transfer of both private species}\label{sec:transport}
+Let $\sigma^A_{ij},\sigma^B_{ij}\ge0$, with zero diagonals, be arbitrary directed transfer rates. Add
+\[
+ A_i\longrightarrow A_j\quad(\sigma^A_{ij}),\qquad
+ B_i\longrightarrow B_j\quad(\sigma^B_{ij}).
+\]
+At a common state their fluxes and net inflows are
+\[
+ t^A_{ij}=\sigma^A_{ij}A_i,\quad t^B_{ij}=\sigma^B_{ij}B_i,\qquad
+ \net^X_i=\sum_jt^X_{ji}-\sum_jt^X_{ij},\quad \sum_i\net^X_i=0.
+\]
+The private stationary equations become $\dot A_i+\net^A_i=0$ and $\dot B_i+\net^B_i=0$, where the dotted expressions are the base right-hand sides. The shared equations remain \eqref{eq:z}--\eqref{eq:H}.
+
+\begin{theorem}[Unrestricted A/B-transfer criterion]\label{thm:transport}
+For every positive state and every such pair of directed transfer matrices, an ordinary complex-balanced realization of the enlarged polynomial field, allowing arbitrary finite auxiliary complexes, exists exactly when the enlarged field is stationary and \eqref{eq:budgets} holds. A realization is obtained by adding the prescribed transfer fluxes to Tables~\ref{tab:private} and~\ref{tab:shared}, then dividing by common source monomials.
+\end{theorem}
+\begin{proof}
+The current proof is unchanged: all A-transfer sources use $\mathbf e_{B_i}$, which annihilates A-transfer vectors, and all B-transfer sources use $\mathbf e_z$, which annihilates B-transfer vectors. The reservoir weight $L_i$ takes value one at every B-transfer source and target; no A-transfer occurs at $B_i$ or $2A_i$. Thus both reservoir row evaluations remain exactly those in Lemma~\ref{lem:reservoir}. Zero-row reduction still applies to every auxiliary. Balance again forces enlarged stationarity.
+
+For sufficiency the stationary identities become
+\[
+ a_i+\net^A_i=w_i+2K_i-2J_i,\qquad
+ b_i+\net^B_i=B_i-K_i+J_i.
+\]
+The table's private imbalances are canceled by the added transfer edges. Balance at zero follows by summing these identities and using both zero-sum net inflows. All shared balances and all flux signs are as before. Each added row is the prescribed ordinary transfer row weighted by its common source monomial. Lemma~\ref{lem:rateflux} completes reconstruction and all-state equality.
+\end{proof}
+
+Transport may move the equilibrium. Invariance of the local test at a prescribed stationary state does not mean that a parameter vector's status is independent of transport, and the untransported scalar test of Theorem~\ref{thm:parameters} must not be substituted for the enlarged stationarity equations in a transported system. Adding the transfer edges to the strongly connected witness of Section~\ref{sec:wr} preserves strong connectivity and reproduces the enlarged field, so that witness extends to every fixed-rate transported system.
+
+\section{An exact sharing threshold and its consequences}\label{sec:sharing}
+Take identical modules with $a=b=1/8$, $e=2$, and $d=1$, with arbitrary $u,v>0$ and no transport. Then
+\[
+ B(z)=\frac{3}{8(z+2)},\qquad 2A(z)^2+A(z)=\frac14+B(z),
+\]
+\[
+ R_n(z)=vz^2-nK(z),\qquad K(z)=A(z)-zB(z).
+\]
+The reservoir cut is $L=1$, while the current cut is
+\[
+ r=\frac{10+6\sqrt{23}}{13}=2.98269147\ldots>1.
+\]
+At $z=1$ we have $B=1/8$, $A=1/4$, $K=1/8$. At $r$, $K(r)=0$. Hence $R_n(1)=v-n/8$ and $R_n(r)=vr^2>0$.
+
+\begin{corollary}[Sharp sharing threshold]\label{cor:threshold}
+The $n$-module assembly has an ordinary complex-balanced realization with arbitrary finite auxiliaries if and only if
+\[
+ \boxed{v\le n/8.}
+\]
+The rate $u$ affects the concentration $H$, but drops out of this existence threshold at $d=1$.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:parameters} on $[1,r]$. The lower endpoint sign is the only nonautomatic condition.
+\end{proof}
+
+For $v=1/4$, a single isolated module with its own reservoir has no complex-balanced realization, whereas two modules sharing the one resource have the boundary state
+\begin{equation}\label{eq:boundary}
+ A_1=A_2=\tfrac14,\quad B_1=B_2=\tfrac18,\quad z=1,\quad H=\tfrac5{12}\qquad(u=1).
+\end{equation}
+The corresponding ordinary rate table is given in Appendix~\ref{app:rates}; its nonzero rates lie between $1/8$ and $2$. For $n\ge3$, the stationary resource lies strictly between $1$ and $r$, so both local margins are strictly positive. This compares a shared assembly with isolated copies, each having its own shared-species reservoir, at fixed per-module feed parameters; the total private input $\sum_i(a_i+b_i)=n/4$ grows with $n$. It is not an assertion that arbitrary network composition creates balance, nor a demonstrated improvement at fixed total feed, volume, or energetic input, and failure of complex-balanced realizability does not imply dynamical instability (Section~\ref{sec:dynamics}).
+
+\begin{proposition}[General identical-module threshold]\label{prop:count}
+For identical private modules, let $L$ be the common lower endpoint and $r$ the common current cut. If $L<r$ and $K(L)>0$, the exact criterion is
+\[
+ n\ge\frac{G(L)}{K(L)}.
+\]
+For integer $n\ge1$, the least admissible count is $\max\{1,\lceil G(L)/K(L)\rceil\}$. If the quotient is an integer, equality is admissible.
+\end{proposition}
+\begin{proof}
+At $r$, $R_n(r)=G(r)\ge0$ because $r\ge L\ge z_0$. The remaining endpoint sign is $G(L)-nK(L)\le0$. Division by $K(L)>0$ gives the result.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_branch.pdf}
+\caption{Stationary resource branch $z_*(v)$ of the homogeneous family ($a=b=1/8$, $e=2$, $d=1$) for $n=1,2,4$ modules. The admissible band $1\le z\le r$ is where both local margins are nonnegative; the branch enters it exactly at $v=n/8$. By Theorem~\ref{thm:hurwitz} the equilibrium is locally exponentially stable on both sides of the threshold. Curves are illustrative high-precision root values; the certified intervals are in Table~\ref{tab:roots}.}\label{fig:branch}
+\end{figure}
+
+\begin{proposition}[Scalar sensitivity and large-count limit]\label{prop:scaling}
+For the concrete family above, replace the module count by a real $N>0$. There is a unique positive root $z_N$ of $vz^2-NK(z)=0$. It increases strictly with $N$ and decreases strictly with $v$. It is smooth in these parameters, with
+\[
+ \frac{\partial z_N}{\partial N}=\frac{K(z_N)}{2vz_N-NK'(z_N)}>0,\qquad
+ \frac{\partial z_N}{\partial v}=-\frac{z_N^2}{2vz_N-NK'(z_N)}<0.
+\]
+For fixed $v>0$, as $N\to\infty$,
+\begin{equation}\label{eq:asymptotic}
+ z_N\longrightarrow r,\quad NK(z_N)\longrightarrow vr^2,\quad
+ r-z_N=\frac{vr^2}{-K'(r)}\frac1N+O(N^{-2}),
+\end{equation}
+and the limiting constant is, for $v=1/4$,
+\begin{equation}\label{eq:gapconstant}
+ C:=\frac{vr^2}{-K'(r)}=\frac{r^2(r+2)^2(\sqrt{23}-1)}{3\sqrt{23}}
+ =\frac{19225056+3973152\sqrt{23}}{656903}=58.2728707412\ldots;
+\end{equation}
+for general $v$ the constant is $4vC$.
+\end{proposition}
+\begin{proof}
+The residual is negative at zero, positive at $r$, and strictly increasing on $[0,\infty)$, so its root lies in $(0,r)$. The private quadratic implies
+\[
+ B'(z)=-\frac{3}{8(z+2)^2},\qquad
+ A'(z)=\frac{B'(z)}{1+4A(z)},
+\]
+\[
+ K'(z)=A'(z)-B(z)-zB'(z)=B'(z)\left(2+\frac1{1+4A(z)}\right)<0,
+\]
+where $B(z)+(z+2)B'(z)=0$ was used in the form $-B-zB'=2B'$. This agrees with \eqref{eq:Kprime}. Thus the root derivative denominator is positive, and the implicit function theorem gives the formulas. Alternatively, strict parameter monotonicity follows directly by comparing the residuals at their roots; these order comparisons are formalized.
+
+As $N$ grows, $z_N$ is increasing and bounded above by $r$, so it has a limit $\ell\le r$. The defining identity gives $K(z_N)=vz_N^2/N\to0$, and continuity and strict decrease imply $\ell=r$. For the quantitative expansion, set $\varepsilon=1/N$ and solve $K(z)-\varepsilon vz^2=0$ near $(z,\varepsilon)=(r,0)$. The functions are smooth there and $K'(r)\ne0$. The implicit function theorem gives a twice continuously differentiable branch with derivative $vr^2/K'(r)$ at zero. Taylor's theorem gives \eqref{eq:asymptotic}, and uniqueness identifies this branch with $z_N$ for large $N$.
+
+For the constant, write $s=\sqrt{23}$. From $13r^2-20r-56=0$ one finds $B(r)=3/(8(r+2))$, $A(r)=(s-3)/8$, and
+\[
+ -K'(r)=\frac{3s}{4(r+2)^2(s-1)},
+\]
+which gives \eqref{eq:gapconstant} after rationalizing.
+\end{proof}
+
+The $O(N^{-2})$ remainder has no explicit numerical constant here. If a finite-$N$ bound is wanted, the mean value theorem on a certified interval $[z_*,r]$ with $0<m\le-K'\le M$ there gives $vz_N^2/(NM)\le r-z_N\le vz_N^2/(Nm)$.
+
+For $u=1,v=1/4$, a small exact calculation isolates each scalar root by rational bisection. If $N=n$ and $d$ is rational, substitute $A_{\rm target}(z)=zB(z)+G(z)/n$ in $2A^2+A-1/4-B(z)$. On the tested interval the target is nonnegative; the quadratic is increasing in $A\ge0$, so its sign agrees with the scalar residual. Each interval therefore has exact rational sign checks; the theorem supplies uniqueness. Table~\ref{tab:roots} and Figure~\ref{fig:gap} illustrate the limit without serving as proof inputs; the approach to $C$ is slow, and a finite value such as $n=256$ does not make the leading term quantitatively sharp without a remainder bound.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{rcc}
+\toprule
+$n$ & Certified $z_n$ interval & $n(r-z_n)$, approximately\\
+\midrule
+1 & $[0.775306768314,\;0.775306768315]$ & 2.207385\\
+2 & $\{1\}$ & 3.965383\\
+3 & $[1.149656948099,\;1.149656948100]$ & 5.499104\\
+4 & $[1.263359951141,\;1.263359951142]$ & 6.877326\\
+8 & $[1.558218903740,\;1.558218903741]$ & 11.395781\\
+16 & $[1.869224357939,\;1.869224357940]$ & 17.815474\\
+64 & $[2.439462386191,\;2.439462386192]$ & 34.766662\\
+256 & $[2.790985087602,\;2.790985087603]$ & 49.076834\\
+\bottomrule
+\end{tabular}
+\caption{Roots for $v=1/4,d=1$. The decimal intervals are outward rational enclosures (72 exact bisections). The limiting scaled gap is $C$ of \eqref{eq:gapconstant}.}\label{tab:roots}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_gap.pdf}
+\caption{Scaled gap $n(r-z_n)$ for $v=1/4$ against the module count on a logarithmic axis, with the exact limit \eqref{eq:gapconstant}. Values up to $n=256$ agree with the certified Table~\ref{tab:roots}; larger counts are illustrative high-precision values. The plot does not bound the $O(N^{-2})$ remainder.}\label{fig:gap}
+\end{figure}
+
+At $n=3$ the positive margins persist under small parameter perturbations. Indeed $L<z_3<r$, $K(z_3)>0$, and $B-J=1/4-A(z_3)>0$. The reduced formulas depend continuously on all positive parameters, and the simple residual root persists by the implicit function theorem. Thus an open neighborhood, including $d\ne1$, remains realizable. Exact interval checks at $d=9/10$ and $11/10$ confirm two concrete perturbations; the open-neighborhood statement follows from continuity, not from those two samples.
+
+\section{Dynamics outside the complex-balanced locus}\label{sec:dynamics}
+
+\subsection{Rank, permanence, and stability on the locus}
+The coefficient span is the full species space, both without transport and with arbitrary simultaneous A/B transfer. To see this, let a covector $\lambda$ annihilate every coefficient row. The $z$ and $2z$ rows imply $\lambda_H=\lambda_z$ and $\lambda_H=2\lambda_z$, hence both vanish. The $B_i+z$ row gives $\lambda_{A_i}=\lambda_{B_i}$, and the unchanged $2A_i$ row gives $-2e_i\lambda_{A_i}+e_i\lambda_{B_i}=0$. Thus every private coordinate also vanishes. Any equivalent realization therefore has full stoichiometric span, since its coefficient rows lie in its reaction-vector span.
+
+The strongly connected witness of Section~\ref{sec:wr} has one linkage class, also with transfer edges. Established permanence results for weakly reversible networks with one linkage class apply~\cite{GMS}: every positive trajectory of \eqref{eq:A}--\eqref{eq:H}, for every positive parameter vector, eventually enters a fixed compact subset of the open orthant. The conventional argument uses these established analytic results. The formal proof instead applies the included Endotactic permanence supplier to the explicitly constructed full-span natural-complex network, verifies equality with the original field, and upgrades its autonomous absolutely continuous trajectories to classical positive solutions. It obtains one compact positive trap before the initial compact set, and a uniform entry time before the initial point. The same construction handles simultaneous directed A/B transfers. In particular, absence of a complex-balanced representation is not by itself evidence of nonpersistent or unstable dynamics.
+
+At a complex-balanced state $x^*$ with fluxes $q_{ct}$, set $D=\diag(x^*)$ and let $J$ be the Jacobian of its ordinary field. For a perturbation $\eta$, set $w=D^{-1}\eta$ and $L(c)=w\cdot c$. Differentiating the source monomials gives
+\[
+ \eta^T D^{-1}J\eta=\sum_{c,t}q_{ct}L(c)[L(t)-L(c)].
+\]
+Balance implies $\sum_{c,t}q_{ct}[L(t)^2-L(c)^2]=0$. Expanding squares yields the exact identity
+\begin{equation}\label{eq:jacobian}
+ \eta^T D^{-1}J\eta
+ =-\frac12\sum_{c,t}q_{ct}[w\cdot(t-c)]^2.
+\end{equation}
+The finite circulation identity on the right is formally verified. Since the reaction vectors span the full species space, this expression is strictly negative for $\eta\ne0$. It gives local exponential stability in the positive diagonal metric, and smooth dependence on parameters then already yields an open interval beyond the realization boundary on which the equilibrium remains locally exponentially stable. The usual relative-entropy function~\cite{HornJackson}
+\[
+ V(x)=\sum_s\bigl[x_s\log(x_s/x_s^*)-x_s+x_s^*\bigr]
+\]
+has, on writing $\rho_c=x^c/(x^*)^c$, derivative
+\[
+ \dot V=\sum_{c,t}q_{ct}\rho_c\log(\rho_t/\rho_c)
+ \le\sum_{c,t}q_{ct}(\rho_t-\rho_c)=0.
+\]
+The inequality uses $\log r\le r-1$ and the last equality uses balance. Equality forces $\rho_t=\rho_c$ on every positive-flux edge; full span then forces $x=x^*$. Permanence provides a compact positive attracting region, and together with this strict dissipation the invariance principle gives convergence to $x^*$ from every positive initial condition (compare~\cite{SiegelMacLean}). A boundary complex-balanced witness may have several linkage classes, so the single-linkage global-attractor theorem~\cite{Anderson} is not applied to that witness without a support check; the route through the separate strongly connected realization avoids the issue.
+
+\subsection{Uniqueness of the equilibrium for \texorpdfstring{$d\ge1$}{d>=1}}
+\begin{theorem}[Uniqueness and permanence outside the locus]\label{thm:unique}
+For the heterogeneous untransported family with $d\ge1$ and arbitrary positive parameters, the system has exactly one positive equilibrium, whether or not the inequalities \eqref{eq:budgets} hold there. For every positive parameter vector, the system is permanent.
+\end{theorem}
+\begin{proof}
+For $d\ge1$, $z_0=0$ and $G$ is increasing on $[0,\infty)$; every $K_i$ strictly decreases (Lemma~\ref{lem:monotone}); $R(0)=-\sum_iA_i(0)<0$; and $R(z)\to+\infty$. Hence $R$ has exactly one positive zero, and positive equilibria correspond exactly to positive zeros of $R$. Permanence is the external theorem of~\cite{GMS} applied to the strongly connected witness.
+\end{proof}
+
+For the sharing family this holds for every $u,v>0$ and every $n\ge1$. Failure of complex balance therefore does not imply resource collapse, escape to infinity, or multiple positive equilibria in that regime. The restriction $d\ge1$ is not an artifact of the proof: Example~\ref{ex:unstable} has three positive equilibria at $d=1/10$.
+
+\subsection{Local stability for identical modules and \texorpdfstring{$d\ge1$}{d>=1}}
+\begin{theorem}[Local exponential stability]\label{thm:hurwitz}
+Let the modules be identical with positive $a,b,e$, no transport, arbitrary positive $u,v$, and $d\ge1$. Then the unique positive equilibrium is locally exponentially stable, for every integer $n\ge1$. In particular, in the sharing family of Section~\ref{sec:sharing} the equilibrium is locally exponentially stable for every $v>0$, on both sides of $v=n/8$, so the sharing threshold is a change in realizability, not a local bifurcation.
+\end{theorem}
+
+\begin{proof}
+At the equilibrium all private coordinates coincide, $A_i=A$, $B_i=B$, because $B_i=c/(z+2)$ and $A_i$ is determined by $z$. Write
+\[
+ \beta=1+2eA>1,\qquad D=nB>0,\qquad t=vz>0,\qquad
+ \alpha=2\beta+1+z+e,\qquad b_0=\beta(z+2).
+\]
+The Jacobian of \eqref{eq:A}--\eqref{eq:H} at the equilibrium has private blocks with entries $\partial\dot A_i/\partial A_i=-2\beta$, $\partial\dot A_i/\partial B_i=z+2e$, $\partial\dot A_i/\partial z=B$, $\partial\dot B_i/\partial A_i=\beta$, $\partial\dot B_i/\partial B_i=-(1+z+e)$, $\partial\dot B_i/\partial z=-B$; the $z$ row has entries $1$ at every $A_i$, $-z$ at every $B_i$, $-D-u-4t$ at $z$, and $3$ at $H$; the $H$ row has $u+2t$ at $z$ and $-(2+d)$ at $H$. Note that $\partial\dot z/\partial H=3$ for every $d$; only $\partial\dot H/\partial H$ depends on $d$.
+
+\emph{Block decomposition.} Decompose private perturbations into their module average and $n-1$ independent zero-sum directions. Zero-sum directions with $\delta z=\delta H=0$ are invariant, since the shared rows see only module sums, and each is governed by the transverse block
+\[
+ T=\begin{pmatrix}-2\beta&z+2e\\\beta&-(1+z+e)\end{pmatrix},
+ \qquad \det(\lambda I-T)=\lambda^2+\alpha\lambda+b_0,
+\]
+whose coefficients are positive; hence every root has negative real part. Scaling the average private perturbations by the equilibrium value $B$ gives, for the average block, the matrix similar to the physical one
+\begin{equation}\label{eq:M}
+ M=\begin{pmatrix}
+ -2\beta&z+2e&1&0\\
+ \beta&-(1+z+e)&-1&0\\
+ D&-Dz&-D-u-4t&3\\
+ 0&0&u+2t&-(2+d)
+ \end{pmatrix}.
+\end{equation}
+
+\emph{Characteristic polynomial.} The last column of $\lambda I-M$ is affine in $d$, so
+\begin{equation}\label{eq:charaffine}
+ \det(\lambda I-M)=\chi_1(\lambda)+(d-1)\chi_3(\lambda),
+\end{equation}
+where $\chi_1$ is the characteristic polynomial at $d=1$ and $\chi_3$ is that of the upper-left $3\times3$ block. Explicitly $\chi_1=\lambda^4+c_1^{(1)}\lambda^3+c_2^{(1)}\lambda^2+c_3^{(1)}\lambda+c_4^{(1)}$ with
+\begin{align*}
+ c_1^{(1)}&=\alpha+D+u+4t+3,\\
+ c_2^{(1)}&=b_0+\alpha(u+4t+3)+6t+D(2\beta+e+3),\\
+ c_3^{(1)}&=b_0(u+4t+3)+6\alpha t+D(8\beta+4e-1),\\
+ c_4^{(1)}&=3D(2\beta+e-1)+6b_0t,
+\end{align*}
+and $\chi_3=\lambda^3+p_1\lambda^2+p_2\lambda+p_3$ with
+\[
+ p_1=\alpha+D+u+4t,\qquad
+ p_2=b_0+\alpha(u+4t)+D(2\beta+e),\qquad
+ p_3=D(2\beta+e-1)+b_0(u+4t).
+\]
+All of these are positive, so for $d\ge1$ the coefficients $c_k=c_k^{(1)}+(d-1)p_{k-1}$ (with $p_0=1$) of $\det(\lambda I-M)$ are positive.
+
+\emph{Hurwitz determinants.} The quartic Routh--Hurwitz criterion~\cite{Gantmacher} requires in addition
+\[
+ \Delta_2=c_1c_2-c_3>0,\qquad \Delta_3=c_1c_2c_3-c_3^2-c_1^2c_4>0.
+\]
+Substitute $\beta=1+w$ and $d=1+\delta$. As exact integer polynomials in the seven nonnegative variables $(w,z,e,D,u,t,\delta)$, $\Delta_2$ has 100 nonzero monomials with constant term 60, and $\Delta_3$ has 926 nonzero monomials with constant term 360, every coefficient being a positive integer (at $\delta=0$: 65 and 368 monomials). Since $w,z,e,D,u,t>0$ and $\delta\ge0$, both determinants are positive. The identities \eqref{eq:charaffine} and the characteristic polynomial of $T$, the explicit coefficient formulas, and the positivity of $c_1,\dots,c_4,\Delta_2,\Delta_3$ on this domain are kernel-checked in Lean (Appendix~\ref{app:formal}, \lean{HomogeneousHurwitz.lean}); the same expansions are reproduced by a standard-library Python script with exact integer arithmetic. Hence $M$ is Hurwitz, the full Jacobian is Hurwitz, and the linearization theorem gives local exponential stability.
+\end{proof}
+
+The preceding spectral argument is a conventional explanation. The formal proof checks the actual Jacobian and average/zero-sum decomposition, constructs a strict energy using the finite identities of Appendix~\ref{app:quartic}, bounds the actual quadratic remainder, and proves the nonlinear exponential estimate along global positive solutions. It includes the case $n=1$.
+
+\subsection{What happens for \texorpdfstring{$d<1$}{d<1}}
+Below $d=1$ the coefficient $c_3=c_3^{(1)}-(1-d)p_2$ contains the terms $-(1-d)(1+e)u$ as monomials, and neither uniqueness nor stability survives.
+
+\begin{example}[Three equilibria and an unstable one at $d=1/10$]\label{ex:unstable}
+Take one module ($n=1$) with
+\[
+ a=2,\quad b=4,\quad e=1,\quad u=4,\quad v=\tfrac29,\quad d=\tfrac1{10}.
+\]
+Since $e=1$, the private quadratic gives $A=2$ at every equilibrium and $B(z)=10/(z+2)$, so $K(z)=(4-8z)/(z+2)$ and $G(z)=(8z^2-108z)/63$. Clearing denominators, $R(z)=0$ becomes
+\[
+ 2z^3-23z^2+72z-63=(2z-3)(z-3)(z-7)=0,
+\]
+so there are exactly three positive equilibria, $z\in\{\tfrac32,3,7\}$, with $H=(uz+vz^2)/(2+d)$ equal to $\tfrac{65}{21},\tfrac{20}3,\tfrac{500}{27}$. At the middle state $(A,B,z,H)=(2,2,3,\tfrac{20}3)$ the Jacobian has $\det J=c_4=-8<0$, by exact rational cofactor expansion. Since the non-real eigenvalues of a real matrix come in conjugate pairs with positive product, a negative determinant of a real $4\times4$ matrix forces an odd number of negative real eigenvalues among an even number of real ones, hence a positive real eigenvalue; the equilibrium is unstable (numerically, $\lambda\approx0.0307$). The outer two equilibria are locally exponentially stable by exact quartic inequalities. In the order $(c_1,c_2,c_3,c_4)$ their characteristic coefficients are
+\begin{align*}
+ z=\tfrac32 &: \quad (\tfrac{2498}{105},\tfrac{21347}{140},\tfrac{78479}{420},11),\\
+ z=7 &: \quad (\tfrac{973}{30},\tfrac{26443}{90},\tfrac{53443}{90},\tfrac{88}{3}).
+\end{align*}
+Every coefficient is positive. The third Hurwitz determinants are
+\[
+ \Delta_3^{\rm low}=\frac{3930875654999}{6174000}>0,\qquad
+ \Delta_3^{\rm high}=\frac{1281854310127}{243000}>0.
+\]
+Appendix~\ref{app:quartic} supplies the strict quadratic energy construction used by the formal nonlinear proof. The selected exact-example theorem exhausts the positive equilibria, proves local exponential stability of both outer states, and proves a fixed-radius nonlinear exit from arbitrarily close positive initial states at the middle equilibrium. At the middle state, the characteristic polynomial takes the values $-8$ at zero and $2729/6$ at one, so it has a positive real root in $(0,1)$. All three have $K<0$, so this is dynamics strictly outside the complex-balanced locus. The original sign brackets are recorded in \path{anc/receipts/outside_locus_examples.json}; the exact stationary states, Jacobians and quartic coefficients are recorded in \path{anc/receipts/EXACT_COUNTEREXAMPLE_AUDIT.json}.
+\end{example}
+
+\subsection{Open questions}
+Neither Theorem~\ref{thm:hurwitz} nor permanence proves global convergence outside the complex-balanced locus for $d\ge1$; they do not exclude periodic or other invariant sets coexisting with the stable equilibrium. A Lyapunov or contraction argument on the permanent attracting region, exploiting the two-dimensional private dissipation and the shared coupling, is the natural continuation, and Theorem~\ref{thm:hurwitz} removes equilibrium Hopf bifurcation as a candidate mechanism in that family. Heterogeneous modules, transport, and the structure of the bifurcation set for $d<1$ remain distinct dynamical questions.
+
+\section{Using the criterion and interpreting the model}\label{sec:interpretation}
+A practical certificate consists of the parameter vector, the admissible interval $[L,U_*]$, the two endpoint signs, a certified bracket for the unique admissible root, and the rate matrix $q_{ct}/x^c$. Report the smallest current margin $\min_iK_i$ and reservoir margin $\min_i(B_i-J_i)$, and the smallest and largest positive reconstructed rates. The supplied rational interval routine returns these quantities for the base family; uncertain endpoint signs are reported as inconclusive. If $L>U_*$, the cuts are incompatible. If $R(L)>0$ or $R(U_*)<0$, no admissible root exists. At a specified stationary state, a negative $K_i$ or $B_i-J_i$ is an exact obstruction even with arbitrarily many added complexes. A floating solver status alone is not such a certificate, and a floating linear-programming failure must not be turned into a nonrealizability theorem. With transport, the certificate uses enlarged stationarity and the local margins.
+
+The two-module boundary example has positive reconstructed rates between $1/8$ and $2$, so its certificate does not rely on extreme rate magnitudes; rates of different reaction orders are distinguished before dimensional conversion. Strict feasibility in the three-module example supplies robustness. The threshold's independence of $u$ at $d=1$ is a stationary cancellation; transient dynamics still depend on $u$.
+
+The model is open or lumped. A closed molecular-mass interpretation of both $A_i\rightleftharpoons B_i+z$ and $B_i\rightleftharpoons2A_i$ would require
+\[
+ m_A=m_B+m_z,\qquad m_B=2m_A,
+\]
+which gives $m_z=-m_A$. Positive molecular masses cannot satisfy this. A chemical implementation would require chemostatted fuel, waste, or other omitted species; realizability of this field does not establish thermodynamic consistency of a mechanism, and no named biochemical identity is assigned to the species.
+
+For concentration scaling $c=C_0x$ and time $\tau=t/t_0$, a dimensional mass-action constant $k$ at a source of total order $|y|$ corresponds to
+\[
+ \kappa=k\,t_0 C_0^{|y|-1},\qquad
+ k=\kappa C_0^{1-|y|}/t_0.
+\]
+Equal dimensionless numbers on reactions of different orders need not be equal dimensional constants. Ordinary polynomial equivalence also does not identify stochastic generators or microscopic mechanisms.
+
+\appendix
+\section{Exact ordinary rates for the two-module boundary}\label{app:rates}
+For the state \eqref{eq:boundary} and $u=1,v=1/4,d=1$, divide the table fluxes by their source monomials. Every row with index $i$ is repeated for $i=1,2$. All unspecified edges have rate zero.
+\begin{center}
+\begin{tabular}{lc@{\qquad}lc}
+\toprule
+Edge & Rate & Edge & Rate\\
+\midrule
+$0\to A_i$ & $1/8$ & $0\to B_i$ & $1/8$\\
+$A_i\to B_i+z$ & $1/2$ & $B_i+z\to A_i$ & $1$\\
+$A_i\to B_i$ & $1/2$ & $A_i\to z$ & $1/2$\\
+$A_i\to0$ & $1/2$ & $B_i\to2A_i$ & $1$\\
+$B_i\to A_i$ & $2$ & $2A_i\to B_i$ & $2$\\
+$z\to H$ & $1$ & $2z\to H$ & $1/4$\\
+$H\to z$ & $9/5$ & $H\to2z$ & $3/5$\\
+$H\to0$ & $3/5$ & &\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $K_i=1/8$, $J_i=B_i=1/8$, $\tau=0$. The reactions $A_i\to2A_i$ and $B_i\to0$ have rate zero. The smallest positive rate is $1/8$ and the largest is $2$. Exact rational row and balance calculations verify this table; Lean independently exports the exact state and the all-state ordinary witness.
+
+\section{Formal certificate and reproducibility}\label{app:formal}
+The historical algebraic sources use the frozen Lean~4.30.0 environment. The complete standalone submission uses Lean~4.35.0-rc2 with its exact Mathlib manifest and has passed strict root checks, independent statement comparison, and all six bundled kernel checks. Strict compilation treats every warning as an error; the exported proofs use only the standard foundational axioms (\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}). No numerical output, unchecked generator, custom axiom, or admitted theorem enters the algebraic critical path. In the accompanying repository, proof sources are under \path{proofs/SharedResourceRealizations/}; the realization aggregate is \path{PublicationMain.lean} and the Hurwitz certificate is \path{HomogeneousHurwitz.lean}. The historical algebraic declarations live in \lean{SharedResourceRealizations}; their principal interfaces are listed below. The eleven independently compared model endpoints live in \lean{SharedResourceSubmission}, supported by \lean{SharedResourceDynamics}. The accompanying \path{CLAIM_MAP.md} records their exact scope. The toolchain, the Lake manifest hash, the SHA-256 of every proof source, and the axioms of every exported root are pinned in the ancillary manifest and receipts of the source package.
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.43\textwidth}>{\raggedright\arraybackslash}p{0.50\textwidth}}
+\toprule
+Declaration & Verified mathematical content\\
+\midrule
+\endfirsthead
+\toprule Declaration & Verified mathematical content\\\midrule
+\endhead
+\lean{activity_monomial}, \lean{coefficient_source} & Literal natural-exponent source field and coefficient aggregation.\\
+\lean{positive_field_coefficients}, \lean{natural_field_coefficients} & Ordinary field equality on positive concentrations iff coefficient equality for distinct natural-exponent vectors.\\
+\lean{ordinary_flux_equivalence} & Ordinary coefficientwise rates iff weighted balanced fluxes, with positive activities (Lemma~\ref{lem:rateflux}).\\
+\lean{source_reduction} & Removal of every finite collection of zero rows, preserving retained drifts and balance (Lemma~\ref{lem:reduction}).\\
+\lean{ab_extended_reservoir} & Reservoir necessity with arbitrary auxiliaries and simultaneous transport (Lemma~\ref{lem:reservoir}).\\
+\lean{shared_weak_realization} & Ordinary strongly connected realization and equality of the whole field (Section~\ref{sec:wr}).\\
+\lean{natural_realizable_iff_coefficients} & Actual ordinary field predicate equivalent to coefficient feasibility, allowing arbitrary finite auxiliaries.\\
+\lean{natural_state_characterization} & Unrestricted ordinary state criterion for the base family (Theorem~\ref{thm:main}).\\
+\lean{natural_parameter_characterization} & Unrestricted ordinary parameter criterion with explicit endpoint test (Theorem~\ref{thm:parameters}).\\
+\lean{natural_ab_state_characterization}, \lean{ab_literal_witness} & Simultaneous directed A/B-transfer state criterion and ordinary all-state witness (Theorem~\ref{thm:transport}).\\
+\lean{natural_sharing_threshold}, \lean{natural_sharing_boundary}, \lean{sharing_boundary_literal} & Uniform cardinality threshold, equality case, exact boundary state, and ordinary witness (Corollary~\ref{cor:threshold}).\\
+\lean{publicationResolution} & Aggregate ordinary-field family theorem, including both transfer types and full kinetic rank.\\
+\lean{module_count_threshold} & Identical-module endpoint count inequality with explicit interval and positive-current hypotheses (Proposition~\ref{prop:count}).\\
+\lean{sharing_root_increases}, \lean{sharing_root_decreases_rate} & Strict scalar-root order comparisons in real module count and shared rate (Proposition~\ref{prop:scaling}).\\
+\lean{circulation_quadratic_identity}, \lean{ab_coefficient_annihilator_eq_zero} & Finite balanced-flux square identity \eqref{eq:jacobian} and full kinetic rank, including transport.\\
+\lean{averageBlock_charpoly}, \lean{transverseBlock_charpoly} & Characteristic polynomials of the blocks \eqref{eq:M} and $T$ with the explicit coefficients.\\
+\lean{hurwitz_delta2_pos}, \lean{hurwitz_delta3_pos}, \lean{homogeneous_hurwitz_certificate} & Positivity of $c_1,\dots,c_4$, $\Delta_2$, $\Delta_3$ on the open orthant for $d\ge1$, with the expanded 100- and 926-monomial polynomials (Theorem~\ref{thm:hurwitz}).\\
+\lean{transverseBlock_hurwitz} & Every root of a quadratic with positive coefficients has negative real part.\\
+\bottomrule
+\end{longtable}
+
+The realization theorems, their unrestricted auxiliary scope, and ordinary reconstruction are formalized end to end. Proposition~\ref{prop:scaling}'s differentiability and Taylor expansion are complete conventional analytic proofs in this paper; their order comparisons are Lean theorems. The eleven selected \lean{SharedResourceSubmission} endpoints also formalize the actual nonlinear ODE conclusions: positive global classical solutions and compact-initial uniform permanence for the base and transported fields; uniqueness for $d\ge1$ in the base field; homogeneous local exponential stability; convergence from every positive initial state when a complex-balanced realization exists; transported complex-balanced exponential stability; and the exact three-equilibrium example. The permanence supplier is included with authenticated prior target evidence. Its reuse and the fresh model checks are recorded separately. The exact boundary rate range and the finite interval table have separate rational computational receipts. Example~\ref{ex:unstable} also has finite arithmetic receipts; its exhaustive equilibria, outer exponential stability and middle nonlinear instability are covered by the selected formal endpoint. Heterogeneous transported parameter elimination, physical mechanism reconstruction, and stochastic equivalence are outside the statements proved here.
+
+\paragraph{Standalone reproduction.}
+The project root contains the complete selected proof closure, one pinned
+\path{lean-toolchain}, one \path{lake-manifest.json}, and \path{lakefile.toml}.
+The original strict research receipts use Lean~4.30.0 and identify their source
+hashes. Their values are historical evidence for that environment. The standalone
+project uses the separately pinned Lean~4.35.0-rc2 environment; the source migration
+is documented by \path{MIGRATION_PROVENANCE.json}. The manuscript's companion
+package contains one proof tree, without a second Lean tree in \path{anc/}.
+From the standalone project root, the portable build commands are
+\begin{quote}\small
+\begin{verbatim}
+lake exe cache get
+lake build
+python scripts/build_paper.py
+\end{verbatim}
+\end{quote}
+The first command populates dependency artifacts for the existing pins; it does
+not update the dependencies. Build limits are resource limits rather than
+mathematical assumptions. The preserved research commands used 600 seconds for
+the realization aggregate and 3600 seconds for the generated Hurwitz certificate.
+The exact-computation scripts and their receipts are under \path{anc/experiments/}
+and \path{anc/receipts/}. The Hurwitz generator emits a new Lean file only with
+its explicit \path{--emit-lean} option. Reproduction does not require regenerating
+the checked proof source. The interval diagnostic accepts positive rational JSON
+parameters through \path{--input} and a chosen result path through \path{--output}.
+Its interval enclosures and the additional exact counterexample arithmetic
+are computational evidence, separate from the uniform Lean theorems.
+
+\section{A constructive quartic stability certificate}\label{app:quartic}
+Let $p(s)=s^4+as^3+bs^2+cs+d$, with $a,b,c,d>0$ and
+$\Delta=abc-c^2-a^2d>0$. Put $\eta=b^2+ac-4d$. The identity
+\[
+ a^2\eta=(ab-2c)^2+4\Delta+a^3c
+\]
+gives $\eta>0$. For a root $x+iy$ with $x\ge0$, a real root is excluded by
+coefficient positivity. When $y\ne0$, the imaginary equation gives
+$(4x+a)y^2=4x^3+3ax^2+2bx+c$. Eliminating $y^2$ from the real equation gives
+\begin{align*}
+0={}&64x^6+96ax^5+(48a^2+32b)x^4+(8a^3+32ab)x^3\\
+ &+(8a^2b+4\eta)x^2+2a\eta x+\Delta,
+\end{align*}
+whose right-hand side is positive. Hence every root has negative real part.
+
+A strict energy can also be constructed by finite algebra. Let $C$ be the shift
+companion matrix with last row $(-d,-c,-b,-a)$, and let
+\[
+ H=\begin{pmatrix}
+ cd&0&ad&0\\0&bc-ad&0&c\\ad&0&ab-c&0\\0&c&0&a
+ \end{pmatrix},\qquad \ell=(0,c,0,a).
+\]
+For $x=(x_0,x_1,x_2,x_3)$,
+\begin{align*}
+ x^{\mathsf T}Hx={}&cd(x_0+ax_2/c)^2+\Delta x_2^2/c\\
+                  &+a(x_3+cx_1/a)^2+\Delta x_1^2/a.
+\end{align*}
+Thus $H$ is positive definite, and direct multiplication gives
+$C^{\mathsf T}H+HC=-2\ell^{\mathsf T}\ell$. With
+$O=(\ell;\ell C;\ell C^2;\ell C^3)$ one has $\det O=d\Delta^2>0$.
+Consequently
+\[
+ P=\sum_{k=0}^3(C^k)^{\mathsf T}HC^k>0,\qquad
+ C^{\mathsf T}P+PC=-2O^{\mathsf T}O<0.
+\]
+For any real matrix $M$ annihilated by $p$, the injective lift
+$v\mapsto(v,Mv,M^2v,M^3v)$ intertwines $M$ with the companion equation on
+four vector blocks. Applying the preceding quadratic form coordinatewise
+gives a strict Lyapunov form for $M$. Positive definiteness supplies constants
+$m,M_0,q>0$ for which $m\|h\|^2\le E(h)\le M_0\|h\|^2$ and
+$E'(h)[Mh]\le-q\|h\|^2$. A quadratic Taylor remainder
+$\|R(h)\|\le K\|h\|^2$ is dominated in a sufficiently small positive
+neighborhood, giving $E'(h)[Mh+R(h)]\le-q E(h)/(2M_0)$ and the local estimate
+\[
+ \|h(t)\|\le\sqrt{M_0/m}\,e^{-qt/(4M_0)}\|h(0)\|.
+\]
+The initial ball is chosen inside a smaller energy sublevel, so the estimate
+prevents first exit and local continuation gives the forward solution. This
+analytic construction does not require diagonalizability. The new formal
+dynamics development proves this energy estimate for the actual field; global
+positive existence and uniqueness come from the included permanence supplier.
+
+\subsection*{An exact nonlinear exit certificate for the middle equilibrium}
+Write the one-module physical perturbation as $h=(h_A,h_B,h_z,h_H)$.
+At the equilibrium $z=3$, its actual Jacobian is
+\[
+ J=\begin{pmatrix}
+ -10&5&2&0\\5&-5&-2&0\\1&-3&-26/3&3\\0&0&16/3&-21/10
+ \end{pmatrix}.
+\]
+The following symmetric integer matrix gives a direct exit certificate:
+\begingroup\scriptsize
+\[
+ B=\begin{pmatrix}
+ 694005875236&1884029157738&-1992317651642&-2807871292060\\
+ 1884029157738&4750798870089&-4940539315481&-6978974003830\\
+ -1992317651642&-4940539315481&4868127202745&6896580340150\\
+ -2807871292060&-6978974003830&6896580340150&9619986493220
+ \end{pmatrix}.
+\]
+\endgroup
+Direct rational multiplication gives
+$J^{\mathsf T}B+BJ=2D I$, where $D=487769384688>0$.
+Use the Euclidean norm in this argument. For $V(h)=h^{\mathsf T}Bh/2$
+and the actual Taylor equation
+$\dot h=Jh+R(h)$, with $\|R(h)\|\le K\|h\|^2$, this implies
+\[
+ \dot V\ge D\|h\|^2-\|B\|K\|h\|^3.
+\]
+Choose a fixed positive radius $\rho$ so small that
+$\|B\|K\rho\le D/2$ and the ball lies in the positive orthant.
+There is $M>0$ with $V(h)\le M\|h\|^2$, so a trajectory remaining
+in this ball satisfies $\dot V\ge (D/(2M))V$. Positive initial values
+therefore grow exponentially. They cannot remain bounded by $M\rho^2$.
+Since $B_{00}>0$, initial perturbations $h(0)=\theta(1,0,0,0)$ give
+$V(h(0))>0$ for every $\theta\ne0$ and may be chosen arbitrarily small
+while preserving positive concentrations. Global positive existence follows
+from permanence. Each such trajectory exits the same fixed ball, proving
+the ordinary nonlinear instability of the middle equilibrium. This exact
+algebra and nonlinear exit argument are also checked in the selected
+\lean{exact_bistability_and_instability} endpoint; the separate rational
+receipt remains finite arithmetic evidence.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+\bibitem{HornJackson}
+F. Horn and R. Jackson,
+\emph{General mass action kinetics},
+Archive for Rational Mechanics and Analysis \textbf{47} (1972), 81--116.
+\bibitem{Feinberg}
+M. Feinberg,
+\emph{Foundations of Chemical Reaction Network Theory},
+Applied Mathematical Sciences 202, Springer, Cham, 2019.
+\bibitem{CraciunPantea}
+G. Craciun and C. Pantea,
+\emph{Identifiability of chemical reaction networks},
+Journal of Mathematical Chemistry \textbf{44} (2008), 244--259.
+\bibitem{Szederkenyi}
+G. Szederk\'enyi,
+\emph{Computing sparse and dense realizations of reaction kinetic systems},
+Journal of Mathematical Chemistry \textbf{47} (2010), 551--568.
+\bibitem{JSS}
+M. D. Johnston, D. Siegel, and G. Szederk\'enyi,
+\emph{A linear programming approach to weak reversibility and linear conjugacy of chemical reaction networks},
+Journal of Mathematical Chemistry \textbf{50} (2012), 274--288.
+\bibitem{CJY}
+G. Craciun, J. Jin, and P. Y. Yu,
+\emph{An efficient characterization of complex-balanced, detailed-balanced, and weakly reversible systems},
+SIAM Journal on Applied Mathematics \textbf{80} (2020), 183--205.
+\href{https://arxiv.org/abs/1812.06214v4}{arXiv:1812.06214v4}.
+\bibitem{BCS}
+L. Brustenga i Moncus\'{\i}, G. Craciun, and M.-\c{S}. Sorea,
+\emph{Disguised toric dynamical systems},
+Journal of Pure and Applied Algebra \textbf{226} (2022), 107035.
+\bibitem{BCHJR}
+B. Boros, G. Craciun, O. Henriksson, J. Jin, and D. Rojas La Luz,
+\emph{A flux-based approach for analyzing the disguised toric locus of reaction networks},
+\href{https://arxiv.org/abs/2510.03621v3}{arXiv:2510.03621v3} (2026), to appear in Advances in Applied Mathematics.
+\bibitem{MDR}
+S. M\"uller, A. Deshpande, and G. Regensburger,
+\emph{Disguised complex balance via positive algebraic geometry},
+\href{https://arxiv.org/abs/2607.04810v1}{arXiv:2607.04810v1} (2026).
+\bibitem{GMS}
+M. Gopalkrishnan, E. Miller, and A. Shiu,
+\emph{A geometric approach to the Global Attractor Conjecture},
+SIAM Journal on Applied Dynamical Systems \textbf{13} (2014), 758--797.
+\href{https://doi.org/10.1137/130928170}{doi:10.1137/130928170}.
+\bibitem{Anderson}
+D. F. Anderson,
+\emph{A proof of the Global Attractor Conjecture in the single linkage class case},
+SIAM Journal on Applied Mathematics \textbf{71} (2011), 1487--1508.
+\href{https://arxiv.org/abs/1101.0761v6}{arXiv:1101.0761v6}.
+\bibitem{SiegelMacLean}
+D. Siegel and D. MacLean,
+\emph{Global stability of complex balanced mechanisms},
+Journal of Mathematical Chemistry \textbf{27} (2000), 89--110.
+\bibitem{Gantmacher}
+F. R. Gantmacher,
+\emph{The Theory of Matrices}, Vol.~II, Chapter XV,
+Chelsea, New York, 1959.
+\end{thebibliography}
+\end{document}

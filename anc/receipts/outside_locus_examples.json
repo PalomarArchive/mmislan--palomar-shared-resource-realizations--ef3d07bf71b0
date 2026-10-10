@@ -1,0 +1,41 @@
+{
+ "parameters": {
+  "a": "2",
+  "b": "4",
+  "e": "1",
+  "u": "4",
+  "v": "2/9",
+  "d": "1/10"
+ },
+ "module_count": 1,
+ "unstable_state": {
+  "A": "2",
+  "B": "2",
+  "z": "3",
+  "H": "20/3"
+ },
+ "c4_det_jacobian": "-8",
+ "current_margin_K": "-4",
+ "reservoir_margin_B_minus_J": "4",
+ "residual_sign_brackets": [
+  [
+   "23/16",
+   -1,
+   "25/16",
+   1
+  ],
+  [
+   "47/16",
+   1,
+   "49/16",
+   -1
+  ],
+  [
+   "111/16",
+   -1,
+   "113/16",
+   1
+  ]
+ ],
+ "method": "exact Fraction arithmetic; c4 = det(J) by cofactor expansion; R signs via the increasing-quadratic comparison (no square roots)"
+}

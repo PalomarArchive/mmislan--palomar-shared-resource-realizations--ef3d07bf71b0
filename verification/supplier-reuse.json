@@ -1,0 +1,545 @@
+{
+  "reuse_kind": "Existing strict target proof artifacts; package root name rebinding only; no fresh proof replay",
+  "supplier_modules": 66,
+  "fresh_supplier_source_compilation": false,
+  "fresh_selected_solution_kernel_replay": true,
+  "exact_dependency_package_graph_unchanged": true,
+  "manifest_difference": [
+    "name"
+  ],
+  "old_lake_manifest_sha256": "55fc50a5113a34e1c25ea37ebf7e9b4348e034659e1398662052237fbb351c81",
+  "new_lake_manifest_sha256": "34ee7f1de51171720b2208d793738c87c55564a76750a2958256038c07826b94",
+  "prior_strict_receipt_sha256": "2408229f427dbd8cc7b2bdc03a128c71845d613e43fdaf8130807aca8abd6da7",
+  "prior_kernel_receipt_sha256": "533b425f12123120bce5dde57952eb14a1894bea6eb59a02147b2810f75ae97b",
+  "prior_formalization": "https://github.com/mmislan/palomar-endotactic-permanence/tree/c72c945264565397ecc3eee779e6bd5f3f3a061d",
+  "modules": [
+    {
+      "module": "proofs.EndotacticPermanence.Imported.FixedMinimum",
+      "scientific_sha256": "9ba9d0e8e32d66d98a59d3fa805964496f3d92cd0d8c441e3076a544a7da31db",
+      "target_sha256": "8d92c474bd77b81ed6936f803a7206d3e7296d583285368666a350ef2aa1bdf8",
+      "artifact_sha256": "8b03acc4a2dba11fb72c84eb0a0578104b4576f17d5b47eb196bb7264189e15d",
+      "old_cache_key": "71e2b8bd0752074ff7277a495550efe090e2e2a819cd3c20c55bf807cc73b75f",
+      "derived_cache_key": "735106bf205853ef3b237bb1b18b13e39c0f815ef33e05db8fc19bbeaa446223"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.FixedMinimumEstimates",
+      "scientific_sha256": "cb3f2e11d8856c049b927c67c645841417a129d2ab4112143095a1876f51632d",
+      "target_sha256": "ce75fd5e3587fdb2b340de183c31dbb44c3385cb51c8049bf9f9d7daafac635a",
+      "artifact_sha256": "085261a29eca4d5066e8aebdf1399c0b2635bd91e4b1a12500bfad8a64584a4b",
+      "old_cache_key": "2fcc20a2ea0bd882c4f7f3e4ecec7c4bd5c1f5ed8d2398e7c1b2c1072831af5c",
+      "derived_cache_key": "c5f04abb7aa4db59819431d007ced3de2fb185778a93d9c77428b2958afd8af3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ActivityLimits",
+      "scientific_sha256": "d7a80fdf93b92b8568387e351ea1ad2cb0916d697dd8e9500e3f0ed4630aade3",
+      "target_sha256": "7566767d5a14612670c8cd15db99265ba19dc6f4324d39be899525f576e93a72",
+      "artifact_sha256": "2cc806755b15447708449581629ddc98fefd5daf98c76f97e6b70b9290b016a8",
+      "old_cache_key": "4ad69923887e9fc2a08c236de90efcc8d94aa21c023584c64f9db7aa17e0e2ab",
+      "derived_cache_key": "4e05745ab028a81d925bfc027cd2d027004d46c1e3e1325185ea8d5c15d87472"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.UniformOffsetDecay",
+      "scientific_sha256": "27ef64b9de95164765c076f568fd3e4cb77154e83d53b91f93e1fe30e3d6f40f",
+      "target_sha256": "61ae661cc17643d2659941c825399d9275757ca8984dcf8a05909117a6fae4b9",
+      "artifact_sha256": "46add972a452846713c7ce0abe8770633c2139b40721d0959b78107d1c251743",
+      "old_cache_key": "e27aa96bde2f3be5efba8b4a736491efb15a3ec2dfdab1e52314e9dbc0d543c7",
+      "derived_cache_key": "20ed48718ae6aa2caaf1055b71edb145821016bc9f2ac9509f9740f2ac72ae4f"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineGluing",
+      "scientific_sha256": "882ce5416d9257db4d03e34644290f1ff1994f9e6c9ef962e9b6b45b2e2cef6e",
+      "target_sha256": "9d00a1f1ef7e542981cbce72c7919ba0d6fa69118e7b35a4dbde8f9dfc2271ce",
+      "artifact_sha256": "83b7f0ba9e97a3fe49ec736ce5f1631e6014167f14de9707f90d79c5880ea32f",
+      "old_cache_key": "b5cd06fb48d665e9be6950fd50efe9982fd8027f5e765e3f3f95addf63b59ad5",
+      "derived_cache_key": "1806f1ddeebd633696360cb536d72ee8064b9e49c98c4f25a4ab0db3e37baac5"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PowerAsymptotics",
+      "scientific_sha256": "39792d314a1c5b56f5cd8342b0d8af409a0720c0aa3e727a03610cdc8644ce55",
+      "target_sha256": "94d5f1568a4eb76e98684d92842a641ecf8383f6f8ed4ed2b9fcc7511e782079",
+      "artifact_sha256": "532630d907cd516de9cee903a10b1abdaff427efca4f98ce1a2171f89ef1b062",
+      "old_cache_key": "33769c5d2a1829b46e7a7ce0e2210bc3650b30456917d9192ea5e280a65cd7b4",
+      "derived_cache_key": "fc5af5ca2e50c3f8cbbb960aa4c9f986a7dd77b2b3d85f1d9d46bc1d9314ad28"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.IntervalGluing",
+      "scientific_sha256": "ed5794839a848ac393a786fcd0b52f6db87c1dc59e4cca011280c4b05b6fd1d0",
+      "target_sha256": "df6c63dfdc0eda5af8af4df3aefa7c29c7fb2971eaf2fb613a88e13f060555f9",
+      "artifact_sha256": "7702f1adb8fdaee87e10968065502cffdf1b316afa91208435e1c1cc8a37cbaa",
+      "old_cache_key": "da638d19b2ff4b49c179787949101104c7a7c60adc41137e828ead47e86d92aa",
+      "derived_cache_key": "2d44fd1a33cdb00ad5a04cb6d598acfe73bf469365d86109e8a12f27cda456ff"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalization",
+      "scientific_sha256": "0ab84e5e370547398477d17994c75dfc2c4023afd749dc29fb935f126aa6ce43",
+      "target_sha256": "f27ae8643751c9c6bc4b593f9cfd0e363a128cd6b4dd511bb584e06552ebf228",
+      "artifact_sha256": "4e4a1d1ee90a77a3ffb4d73ba0035d3ca5720e2164d77a28b02ba98daa6c547b",
+      "old_cache_key": "8d5c30f3aa6caccdef194c85e3e65025caf9b581ce8308739950d74474d683e3",
+      "derived_cache_key": "f110ef0b1684151e03a95c65342a6ad8ab24a03913baffd6cc04a23a6acaf8e0"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.SignTolerance",
+      "scientific_sha256": "cb2178bc25b84d2f20137ab4cc97eead949dbe555a01115e97ae6c6aa66241b1",
+      "target_sha256": "086f4163aea0468a0ccecb3453e0aac2d8023bbfc4ea79eb08918978564a55c7",
+      "artifact_sha256": "af434d2d63a19ac43d5bf239c19e155dcab25e2c9199559e1574e953803360cd",
+      "old_cache_key": "29235bf39bceba91b23af59dea7ca2749e416578ff4d5ab67ef40ac5e091048b",
+      "derived_cache_key": "8aa7c05181d0031b0dfe7628d454bc3c0b9223085fa0ebfd011a4a007fedd53b"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.Model",
+      "scientific_sha256": "40220af0c9a77488792a482282cd2467c3d693e87415c0b089e019925c592f06",
+      "target_sha256": "e112cd8cf9d72dca2e174b81ff313e2685ea05c628a9205107b465740846dbed",
+      "artifact_sha256": "cb9007e90f88adff9a4f55f7d106e5abbee328271e953bcb8c79edc0fddfa441",
+      "old_cache_key": "3f0726618c803dad3ab46d2afd07ae4481ef081392292a028fd5ac1d9a74e0f7",
+      "derived_cache_key": "deca150060480d3a379dad0c4eea868d475567467fa7693b85156b95565a6d7e"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PlateauGeometry",
+      "scientific_sha256": "bacb6c972915beab2d0165e43169a498b4f56d50b82167b3248828abb6277624",
+      "target_sha256": "b4157d5eea79378fceb4cfdda4b13fa749aad501ce108402cf69cd64b7156cfd",
+      "artifact_sha256": "1da303952e90461512c7fc76c73833a1d0e4e03afad0b633d5ee74baf9603ff8",
+      "old_cache_key": "1c207e2add1c87ccb56075168ed59e0d87269efb26ab1d6d4059adfb6f8a9d5c",
+      "derived_cache_key": "c27bfaef50daa3b3930febeedd032f5c5fe812da40bd668f3808f6897c9c5b50"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.SmallParameter",
+      "scientific_sha256": "4fb61b453eb5ab05db822088e1f28e2c399b8679eb67ec5e14a95fa1ec811f66",
+      "target_sha256": "870955937b300eae6fca2fcf72c233e5a95de9d9a112bb871501858f68b4a024",
+      "artifact_sha256": "edca88b25bfd1979ef59f51df9967fb00d39fe2a88c6fd53e1a3da9b32341190",
+      "old_cache_key": "88446fc2595b638dacfcd69e61079ca0fa57bfac2a16ad9f0684d395a48bb032",
+      "derived_cache_key": "1016f7203d245085945a2f186d1c59842edd01ab4123ba78e904de19a33d1405"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FiniteMinAC",
+      "scientific_sha256": "84201a46e1983400770f3adf50170906f671e1d3fc83b869712e36f5a30d8a22",
+      "target_sha256": "a07c4a0eed8de6ee3b6305c7b4c4b769792af4724fe183205f1320c7970e7109",
+      "artifact_sha256": "effcae42935a944959927f1c500533c6951eafeda96b8f8d564321ba2981349a",
+      "old_cache_key": "5531ceacbc5986d383ddf21c523a87d75d6a2b65f97b1b2e103ac2ccffc77fcf",
+      "derived_cache_key": "34573901ba567982271a33fc34b8a6bfc531f0591c2f9c86a3521dd39947d353"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticWitness",
+      "scientific_sha256": "fd9d9c074a6db26f742308a94305b863472393cb4ba2177c6738042e0f8c531b",
+      "target_sha256": "59d76daf720bb1dbeda7f3774c927ee5437345501465733d9482e3a3567c04b1",
+      "artifact_sha256": "cb40dcb2ce52f83bc52e5ce2d4b254d748dca114fd7fdd6c044a309a0857d313",
+      "old_cache_key": "7754cf227c18becbd5eb390569471a1322f2dafc7b942e59a7eae275b1c67ab0",
+      "derived_cache_key": "6696772ad168d944d4b49b8c6475c4efe3793f7b15994d480d96e3bf65bd7116"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MeasurablePicard",
+      "scientific_sha256": "d33bdf334df3c4ff3037fdd1a592481e2858868037d2b5a1faccf8662a26a6b5",
+      "target_sha256": "75bbd9ce24fec3cab58729b1b23f132f1acf811671e60d0c4ca167cfef52ed08",
+      "artifact_sha256": "7eda462dc5d1243c05ceacbfc5fd61643d3cd2c52cb60b0005918237b6748605",
+      "old_cache_key": "14eb0909cf2d4740003cde9f846c671542def3a7ad8611f156f67df66ddb37c8",
+      "derived_cache_key": "da535950dbe7f22428c791acd0590c6546d84078f317478bc62febea58483a0b"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ClampExtension",
+      "scientific_sha256": "d61634c058dc0b96bd9eac2baa5615e0f518714349e52bebf94aaeb530cfe636",
+      "target_sha256": "f05c621cf2381463b732b4893cc28f1bea43aa36435a372430c9cb9dce79d1e5",
+      "artifact_sha256": "3a348cca2c2461985de8ae3201f3284b53c2d23e9a6be3ace79acb9e31dfe71f",
+      "old_cache_key": "03f3c3809ce55f58fb604e685a74e2ee2a49629d22f32ff2a01f153c52f3745a",
+      "derived_cache_key": "ead48dc9667dc66dc7e6b6617c392440e97cc1a8e3dbb0f5dee7c022dc952a98"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ScaleIteration",
+      "scientific_sha256": "68fe8d3882f56625455d2bd7c5f850dad963f44a19e558d2b174278a05fa33fb",
+      "target_sha256": "8d473e41dafa94abb528f08d12d472399a90401f1282062ed8f12e79e73fabcb",
+      "artifact_sha256": "16eac83b9eebcc27e42dcc58bb4af30812b6eecf14e4e4d158b8e8f2c1d5ec86",
+      "old_cache_key": "d8ba719b2d86075f7a4557738dc6d33d1b7f5a708639fb7273fb445287d2b612",
+      "derived_cache_key": "dd974a8be4230b908b6c7877ba053507ccede08537bada13cdeb6da25e223217"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.CoordinateEmbedding",
+      "scientific_sha256": "a0453848633b64af54e8962022fe334ec5d953d08809249c0f37917f05f82264",
+      "target_sha256": "8be1d084cda365a2c47421464bb54ed88d0873a1780b32666dba66428ab1d4cf",
+      "artifact_sha256": "ea5d27769d7bd0bf004afc1c2f0290ba3dd7ee75072d5395ec29f6d999e047f6",
+      "old_cache_key": "011e6208463337efddf8b6532ccf4b3a2f0254c266bf707af4bbe250f896fcd3",
+      "derived_cache_key": "650e5e6ec55553449b79020f12b30c226f7ea495a2d95fafdeabecef2a00e0ba"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineCertificates",
+      "scientific_sha256": "f52096ac4e87623f8cb687462b8b912e9c397e6d8fe270a89a430d47346e9932",
+      "target_sha256": "02cd7d9662206a7d79aefcf62a9cd483c2f28ef609e4dcabebaf092377756414",
+      "artifact_sha256": "417b2eb171569bd64650e311886a4082d7605c9e59e4e7a2e997de132c1daa05",
+      "old_cache_key": "f7d593f5b430e48e3478f67a9f5aee82029df3efa0237b41b8a03c8ec2a903f9",
+      "derived_cache_key": "7f31fdefc3805e80742ddc0d784ff41a8da6988fcf3301b18a2e64a3f51dfd0e"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.LayerSequence",
+      "scientific_sha256": "64988634d1536ac651e4cadfa98deb7e4fdba3bd13c7a1e0bce3f2b829f51d4e",
+      "target_sha256": "bc46456e1af65dcb6bbae52e4685f709c59802cf783a93d0687cdff04b86e605",
+      "artifact_sha256": "6d283a86d51cbe2d2b201f7f5ec2eb8755019443409ac514a17a4ced98f54261",
+      "old_cache_key": "1d5b911da8dd50f2acc2e2cdb168bd4affad23a23f794b43f5a2fdb16b906477",
+      "derived_cache_key": "4d0ef3e1f63560989a073876bc55038315401d742043e7ef29367f30f1f767c3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalBand",
+      "scientific_sha256": "4c054813a9f56ab99b68233e845848ab3a02a78f69295f2e078cc8e793e017a7",
+      "target_sha256": "c695f64b34c20e8e2d6f53abbf2d670d425c49beb618bcf33838052346ed40e3",
+      "artifact_sha256": "3ac5fec6a7f50b0a999348b30a87d4c41607233ae2d121fc06cc812a4c51b4f8",
+      "old_cache_key": "f4d5168382ffe03b193408fe8216637f8c1fd34e601b45a51566438d04d9c7ed",
+      "derived_cache_key": "61cb596e70f118d329dce6352ab61d74e50e80c2ece15ea8bf766b0b91db7193"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineGlobalGluing",
+      "scientific_sha256": "13683a75ff26ab5d3163afbb8ad462f337cd72f734bba86963bcbb24e53a52ff",
+      "target_sha256": "7cf47bc4298cb3d124e6126ffd2597ac05fc5241b8dc641aa50d9fc7a31ef719",
+      "artifact_sha256": "d4dbc6c7c2d9d7b78b96df862766409570ff6a11ed7b54f28918832f45561dbc",
+      "old_cache_key": "594519768512d64194b1dc5f9092ed615aae818e73793d91982d039306dc6fcc",
+      "derived_cache_key": "35004dbcef73c4a88128d446f3644a40bf4dabca327ff6f8cf35c19392edce68"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.MonomialOrder",
+      "scientific_sha256": "03963f68dd8289a69ea6fdb4845d9c7fe9fe8c9924950b28495791281a4bd8ec",
+      "target_sha256": "8d7179c73491db9a294e25337b800e48795eb80637cac2385a1e45bfbcd629eb",
+      "artifact_sha256": "83e1b05e34add38d9a4ba67e2b196b6b59fbe6ae29303650b32cf33c2a8be974",
+      "old_cache_key": "9fb4ede56fd40b221b9184f90d639a21b7f87157f25aa099917ca1ebb9b89b10",
+      "derived_cache_key": "1a830ac9142cfd767bfe96b457f1c5f35a69d120ac500b03add2441716535efc"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PlateauCertificate",
+      "scientific_sha256": "6d0a31b02ed6dcc33854792250f59822f6ff7a7e31395b45bac3b00be1358955",
+      "target_sha256": "37788f21b1b7814c6ce3403b842422830b568cd6dc36a5b319106e7318fcbedb",
+      "artifact_sha256": "a674acf4bd4e4fd1dcd80f3f3b9f0695489700ca524d140af8b2bb4c9b7c492e",
+      "old_cache_key": "2b726f7a6724366e90122bcaf898d91a3423f957091a06142033c4097ca08fd8",
+      "derived_cache_key": "5229f7e1ff640fde602246e76f88e86798afaaac10da201d61b023974c0894ad"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.PolyhedronGeometry",
+      "scientific_sha256": "be2234fcea6774f88bfd21033685649bec4d7a5a82b638b65910ace091d5e127",
+      "target_sha256": "f8f0ff760cbd4a6ddd652e908b4e497e683f9e77d4a8e543711b606e1180386e",
+      "artifact_sha256": "93687396f7d4a0237f6f63921ab9cc592dc8f77c7b3b89978cf404778a089dab",
+      "old_cache_key": "88b7f5d6183e464e7d483b12f08dbf776b520bf32102650c48abd75dfb45694b",
+      "derived_cache_key": "38fbe0a10e7c4117eba688b1a18995eaaa73990cb1cb8129befc85d31a753c70"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.ReciprocalBox",
+      "scientific_sha256": "ffe30e0689558b6f60336544a818096900d6a53cad3abc58405eb2bff6b7da89",
+      "target_sha256": "dacd6a1c60b0ce6989e79d7071f73f420d5d895b58d978cdc284a3da4ed1ca9c",
+      "artifact_sha256": "2e356d6dff7cadd87df5c281151510e2a8597d1faa8f7a33aa698fafdb819fe4",
+      "old_cache_key": "895c2f7fd62a430a988fcd04aeed3a4b4bd5702513e8a7297c87be3662f7ac6d",
+      "derived_cache_key": "656cf67412f3497f6763ee626a92f9a4a7b2f6634aba5767e643f30517f3e371"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ActiveMinimumDrift",
+      "scientific_sha256": "dffe72a53635ba4c75904b0b0333f153940c9e2bdd82d919fc1fcf4bb1cd77c2",
+      "target_sha256": "66013adbb8dd0ff19951b0cdc4c4efd81001557858c7927c68fd5e87aa5efa02",
+      "artifact_sha256": "f9eda045ef05461fe089a3edf68d538e33107da675c83cc7d055cafc97d3dbdc",
+      "old_cache_key": "b0a47fff4376d353197cbe6c2bbd09834acbdc1c048fb6abb88fb59ee98b5391",
+      "derived_cache_key": "e32e1953d2f6a75f4c822d464f9da899294b7f70a332b7835de5fefe9aea69b8"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.RateBoxDrift",
+      "scientific_sha256": "6df726fcdb52168834ac56dac2f16d6cb24f97ef5ea36caf1e7ba0be3cfb6fe4",
+      "target_sha256": "974ca4f8560501c7d2b1c0bbbf3e2e843bdb58f13dd2dc2afec38e7bc9a9b39e",
+      "artifact_sha256": "4f1310fb0f7bec795e9d892580b97acb25058d8fe690fc701670bf3121195ea1",
+      "old_cache_key": "078d01d1b60b70ac008b0d3c0a5e5f533e3111b4a769b4ddeae6918564b3e03a",
+      "derived_cache_key": "fbff249d0023cd344bd37e67c9fcd3f538919ff0faf168dbdcd751bed50e87a6"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MeasurablePicardIteration",
+      "scientific_sha256": "d513b8d16176b401445d71b7d1f7f469746841b2a1d5349bdc2aaca889696a17",
+      "target_sha256": "35dee2cc02729691806c8d5e93d07f0c492c6e5c12af62e54425bcba34228693",
+      "artifact_sha256": "45568b690d4517ad116113cd5e6f3842c0e42998f9563116c4e3d07bbd3bb230",
+      "old_cache_key": "e79987307dfd62b568f3d81a5c70be5d127cbe6c3e347d4602a8b0def7a2063d",
+      "derived_cache_key": "003c16e2693f6104397b5063b7d17c5402f70e5185f631ad1b4d40cfaf082f2d"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.TypeFamily",
+      "scientific_sha256": "c0ff6b401bc242af28d407c28f924736dac380accfbb6a4021431e99881f4abd",
+      "target_sha256": "60055a98637048403a17d99a36bf42e293fe66dfe0db8fc03ec93047f508abce",
+      "artifact_sha256": "16e8a99b181dded4df9884e5805da07f87127181f119ebe02947981886b0b816",
+      "old_cache_key": "dddbbd7c0e58477c2faa3f3ade3b623500f198ff9e913704a0e1458ff0eeed56",
+      "derived_cache_key": "724d65d50fbc006cac3edc45624a1bb7f0f6a729a446d5979dafc33289c9b032"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLayers",
+      "scientific_sha256": "0f89dad80e1b1f8c8772acab688f649ab623a752231de65dd17793b3daab90b3",
+      "target_sha256": "034864c1570dcfd120246a3068da5f53cdedb6aa68825a1a776bf41ef74f2f73",
+      "artifact_sha256": "39b913aeb0ba54a796409f47c2efbfed24f234fa618d60bfedd2c339d9f2accb",
+      "old_cache_key": "cface2fe9b114386b6730d0609a0107d64f4edbad816f8a81aa87cdfcdca4d72",
+      "derived_cache_key": "ab4df55be3c92c807d7867e1e4a3a8d79606203cf08acf7fd6f699e7c8294011"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.LocalCertificateRadius",
+      "scientific_sha256": "b629a3a669428a4432ef8d105e2afc2c9486acc6f3cccf2d6f10551f04ae25da",
+      "target_sha256": "217dd7dd06050b5ac44424934faf2236480adc61593314b1812b1a2bf75f2e77",
+      "artifact_sha256": "05e6d6b8b4a1c97257af4bf112d87a3cc7030cc0d58f3d91f7b46ff21f551d56",
+      "old_cache_key": "c7e2788424e676b5ba20c038a6d0f652441e24b6d8c52b9c71a3dfda1c91755d",
+      "derived_cache_key": "a59c808a33e3be52cd96fc954566eff034bfe9171b2a9fc148070676c00ec959"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineUniformCertificate",
+      "scientific_sha256": "ac907473c083c32597f8091e0344cb097199fd534a5cc3dcdbcacdb4790d582a",
+      "target_sha256": "f6f930ee3f8a015b572e1a30bc2473ff33d81c6e08a213537b2f78639b8aed70",
+      "artifact_sha256": "bece64098011d0527432b328d79c3526cd08084960098bde23e50346f6329722",
+      "old_cache_key": "c0de6ca3f3f16128612219beb3d6548e07b5032082cf957a522162147aec1f7e",
+      "derived_cache_key": "a665d558c029165ec8cd8f89ed5eae206772c50c8456338cd88e7a935907f00a"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CappedMinimumAC",
+      "scientific_sha256": "57bc841fdfd9a7c4361a921132302431fd25ee2f013eca681a62392c214d59a2",
+      "target_sha256": "9d732fac73215b95d2cc118cf4f51a65f110e6271ef748d1ab9641fec4ca113f",
+      "artifact_sha256": "0c58adc773d2418e68cc3245f06f15c55ca06bdc5d8dc2e7050b756903f7768f",
+      "old_cache_key": "1437df95cd2ea82e12db16fcc71500d42940123b2e16eb822814845628a35cda",
+      "derived_cache_key": "1f8a2b84c581c316d9c406be19fe13296481da4b45aae02ac0a6d4a4eac3aa0c"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionModel",
+      "scientific_sha256": "e5f8e15cfc8ab6d3d97c3f3f25c1dffb428122c9783a6925938b853b409122c3",
+      "target_sha256": "763cf10190ac094758e89aa2b83060a1457bfd9437d1cb2ddfbb4756cf040ae4",
+      "artifact_sha256": "0b28bcbb4cb70ea7cfa07e9ed8f262a72f8f6eea0e2d0062eb5e6fe66d5f0cdc",
+      "old_cache_key": "62ecf01132db5021bd344e86c917a24d7cc3b1b93b34f9594cbdac58d54ab5b2",
+      "derived_cache_key": "90b1a6b43f83cd12435cc787afe97b8ad0d74ffe1f18145c0e03e01bf5316210"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CaratheodoryCurve",
+      "scientific_sha256": "09b045d9deb443f2f5a9eea46bd38a7c731a15e54b60938fad5507dae3bfb8a7",
+      "target_sha256": "bd467fca6751fe7dafe5c4770c9ba31bf2cca2a5328551c483a334c988f63fbb",
+      "artifact_sha256": "611340754e4d897a1fcb17a63fa55221f367ca61bd467d1f1b43f40497eb36ce",
+      "old_cache_key": "df288a800392b5c68fc68110213cc4db49b94537294b7d2b711c50fc48802a10",
+      "derived_cache_key": "d871c0833bee91850d5ca96dc8b7a697680b854c1e68b36c18814b0a33d7cd86"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.TypeFamilyCertificate",
+      "scientific_sha256": "e2d56606a48db49f332270a4db5d2b43e16355ec1d89d675ae3f1d1b1695461c",
+      "target_sha256": "42be40066e5323e69d3c21669bb58c580c4330f302ffc63de8777d0f7b00cbd5",
+      "artifact_sha256": "9aa069e67226f4ab09fe28183115aa253e9fba69a52c235a56a99531777a77c5",
+      "old_cache_key": "59f80bc9438165738a986f04a0ae811b1a588e5328831bb80cc1136043250ebc",
+      "derived_cache_key": "52759fce045a456be3c85d60774dcadb6be5f7b4389938484fc1133046e4540c"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineLocalConstructor",
+      "scientific_sha256": "d3a3e34f7feab278742f9cc4bf0d080e585a23b5f061483e797ca294b4a3cb65",
+      "target_sha256": "7d6beba0bbeb9d143b0ab77d11bd21046ef0281ad5f3672710d6af7b2a042a5a",
+      "artifact_sha256": "392e8e8d1eef4d549e9658bdf5a8e78baf63fa0c694517e403df93dc8fef450f",
+      "old_cache_key": "7474c08bb11956029cb32807d246e2eaf9122472bc2899150dac90463ccd9cf3",
+      "derived_cache_key": "55add5c74bfe7e16e3e6283ed4fb1209528465c91dece3611e3d812b1574ff91"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.GlueLocalCertificates",
+      "scientific_sha256": "2ea6cf122da464f0d4e1c6e608a20e2eec773b5005c30cb86520d81ea52307cd",
+      "target_sha256": "ebb3df9eba1e5a0140b2728831f2d5637c970ff10a6e3826aaf33d70407be7ba",
+      "artifact_sha256": "8c10506d183dfcac15ab942889f56ea3f9fd9264a0d143950c30eb3c881bd860",
+      "old_cache_key": "f66b4b3bd7dcb40ea6270626574da39c25613efcfc5575b5dede377fb49604a9",
+      "derived_cache_key": "d7e7ef6224e514614d85084254316a06000c56bbe70762b7e6ea540fd72bc720"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionRegularity",
+      "scientific_sha256": "78cd632af8421fbc68115d9f788db889025ffc4043cd289eb21c05e84c082a74",
+      "target_sha256": "7c110eb183d4ab679e31406e97525631ab9e9c6424e0bae341b6ffdc2c9f518e",
+      "artifact_sha256": "3c52cc907220298267dc5a63feeb85ab169435e8752345f8a14d81934312373f",
+      "old_cache_key": "ac9bd3236a5333000ad7a9693dfa347aa32a1aa2d8a18690a0cb77aaca2faed0",
+      "derived_cache_key": "9b6fb804361dcc66f335079052f930fcba60b3403d9d2ba42c7e5d835c59d33f"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BoundedField",
+      "scientific_sha256": "3f978ce56a11ed67f02e5f2813b4f6d6ebf24b77134041ad1f4c3c83ea369494",
+      "target_sha256": "b229e6d8f5b56b99ae97b39648f1cd53baa1073f7a9998b900c0707b9f97127b",
+      "artifact_sha256": "daef775fd17bb896831162931d0097bd012a20e3a8951bfec32e144862db9444",
+      "old_cache_key": "b041aec10c565585bea6b4e23eca2d16ca47dfacca23e9c43f4a7effc2f7c002",
+      "derived_cache_key": "fde2d974939ccd8f5c2d0f5c2cca610313866a065e04e268cc99349d68a9cc41"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FiniteEntryAC",
+      "scientific_sha256": "95162749e6c4dc15eddd918c4a253f2aee514e49172e3e2b707f0d722dce5d60",
+      "target_sha256": "8bec2f6e69798d519f49822e2392d5b43f714f362559673d03c40fa2ed7d3129",
+      "artifact_sha256": "0bf8c4ce4d8e66e184ff53194ad2a997b3b4b9a431add2a30f1c8e312880628d",
+      "old_cache_key": "584f075828beefb8627059a3dfa990e7f34410245ce496f7cb9ac55a6917be90",
+      "derived_cache_key": "be8a9db178e9ef0e884222dd9c8ef1761531ae610a2c745432f58747ef076864"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.Imported.AffineExistence",
+      "scientific_sha256": "ea286fd0513dcea987ff67622cb0a48483a9540ccb569d00a9899d5164a8f167",
+      "target_sha256": "34543a47375009d51df081ceb140a0c7ff7fa8a7cdddf7c5d1f5566be68a758e",
+      "artifact_sha256": "3a63b9b0e360ad9073df324187a1825d7a3abec402f8465b73a361120e1ff580",
+      "old_cache_key": "3a238ca02b0f5b2ade9870169f7247fb661b71caa15d7c9b42dfce0b4bcee678",
+      "derived_cache_key": "7c9ba307d6c4aea08ea0406c407fed8d4d7c89a30626ddedec805f7682ad9ee0"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ClampedMassAction",
+      "scientific_sha256": "398947f02eebc10df48315150c3e3183e0a6701eb648574c062e252b4c2f743c",
+      "target_sha256": "874d6719c976104b92acada846d891862cf5c0821468c1ce769a59102851f785",
+      "artifact_sha256": "472bac40e1a1b0e17ae905aad641c103270888498da77b7146bb4b8496f2e0da",
+      "old_cache_key": "ba652ff6e12444f971a959dbe274c6207e863761f920f73a51d61a08c6efcc07",
+      "derived_cache_key": "1cea2561edf696cf4ba323679791f550c7aaa942d5a6bd00e6505657e5cacdb4"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GlobalBoundedCurve",
+      "scientific_sha256": "1acd98e60e2eb3b5e076ab1d7d342cdb25137400f6496f9a375320833316ae28",
+      "target_sha256": "6a15e8b81ba8fac15bddd20751d14c70e5e0580e23d9a6a91585c4a3a51eed2c",
+      "artifact_sha256": "515654767a0eab9e62d229413a84f0f127fd036bfa6a2a3fbeae827d5d49527d",
+      "old_cache_key": "ea2c3b9e90a71311a0a99cdc57851f54468396b4b41cbf3caf9ba38143ab0e55",
+      "derived_cache_key": "31622da887627283977414b11952a8f0a77fcf1adfd38ed6e71037c618cb4375"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.TailFiniteEntryAC",
+      "scientific_sha256": "c8885d927815b31681581a2a73a3df1195057e7dc581a4f7be793483f96859ab",
+      "target_sha256": "b7bf4d3dea381dc2f0125d925bec1e1f878362e77003ae22335238513840621f",
+      "artifact_sha256": "a201a43d6d5ac75bab5ba5da70ce5e47992f08adb797b477f87ee1d08da297fe",
+      "old_cache_key": "d8e584b995cad299654cd6ea0b5875d955e3fbd2d7717978852bdb309c2d5a46",
+      "derived_cache_key": "d9de7c989dae38c1aee7a8f13f76b7856270c2a1613ae88ffb7cc7ae60413b03"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.AffineGeometry",
+      "scientific_sha256": "dd2a0ecf4822e5b79c32122a93e0328a9395bc60742ba0e481094880e483f3b1",
+      "target_sha256": "d82281c68c74674de49e3ad451f82968f07a34ecc10f12f0da5f617fd369d1a6",
+      "artifact_sha256": "4d00668107d678a146c1c7ecf44c3c266ee379988a57a5845138abeb89156406",
+      "old_cache_key": "593e916940c4467246e7a7e229915eada22757d2aa8ac762d98e44004d5f7511",
+      "derived_cache_key": "eae20f6222f071170500a3882b5c6516158379bfda3e39b58d53b425a27c26b7"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ClassPreservation",
+      "scientific_sha256": "92665a87774918763591f38feb4cd924efe39b5dde7cae331001bf540f53b6bc",
+      "target_sha256": "252f2dd6e3aa6c48173c1fbb336fba0c3cde3c00ce9886599a2a5265e51d9769",
+      "artifact_sha256": "5ef7d0b8e5b07f1c715e35649dbb98aa9078de1342d3c049526c1e71bfd80909",
+      "old_cache_key": "d499c78a886b39700a7d96e406615f53a5e16ae76e3f25ce04527bdac3a23a73",
+      "derived_cache_key": "497b70cd571df7ed55f3c18112de28895f947cf2e73033c911471f6a2b2a6071"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GeometricFamily",
+      "scientific_sha256": "03f4236dc18c9f5805437e55d8bc8bbea4ecbd3c87f36b21aa91d25314306c94",
+      "target_sha256": "087b087691dec109e842c0e7dba767f27a2b807e27a255746155b1fe51781f06",
+      "artifact_sha256": "93513f4b9443439bbd1ea2266a78f521b7c7aeff3d952f6c3efbe94b4f4f9316",
+      "old_cache_key": "aa32d2fba74235946215e2ced7b6bb25d0850e3e994ea3c020349d41f6f000b3",
+      "derived_cache_key": "a40989b70cb23fcd9a7da2ddec21df9c299bd242934b9deb78d5b3ada07aa085"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.AffineObservable",
+      "scientific_sha256": "6686ad076485d2c75abbc93e693c941d95d22c155c10eaeb3a52095fb7691966",
+      "target_sha256": "0f76687ef4aaabd65bbc69cbbcea30a998de993e5089d588557352b0a8e397a0",
+      "artifact_sha256": "832dbbc1f3179dc50659bcf285ce0addac15ac40db37b9beebcf9e664d171830",
+      "old_cache_key": "a84558576dd07be4430dc9a63beac2e4558cb34c0bd29777334fdf4989e8059b",
+      "derived_cache_key": "b65644ba643290b9c2e6776facf0e733f2dbde6f765446894cae3d2a88b28085"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.NetworkDrift",
+      "scientific_sha256": "a5198a61d3e1a3dd5829538f47aad24dbed67f9abeadc0bb2fcc7ce19d9d0ae4",
+      "target_sha256": "50c8d20505cf8f7f76646009f81a3a41229a908916da7d834121e8912c107dcd",
+      "artifact_sha256": "bd81016a0d4288dde41b0c1bf0262fcf405b8e6137a47a3fd2fa2be1beb8ec4e",
+      "old_cache_key": "7c0d41a98986c5915398f1278c903d1b7c06739489fadb6712cae7db8e50d32d",
+      "derived_cache_key": "c0a55eb05189f63f7599607bdb1388996ca2ef0934b1dc420c16f113d3e45eb3"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ObservableDynamics",
+      "scientific_sha256": "0ab2baa94cdc85e235285f99cead4f3c4648924a06ec951458b4d4f36ec8a4f5",
+      "target_sha256": "8ef9e437dfdfe14dc295d8b74047eb3317c6bcf17c29a0c1e44c9c716b614719",
+      "artifact_sha256": "a5a369ff4eda92eb6c8d1b4aa953d2c869637232ee4a372af2916a5d273dde4a",
+      "old_cache_key": "eb1e0dfb28a56b72ddc152abefa0a1ae5ee2321fcbede402c3f434d23a6a2e74",
+      "derived_cache_key": "79adbec442f569719115b3a7e4796d68323ab99e3294329f5f8d0c949aea9d61"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.FamilyPlateau",
+      "scientific_sha256": "67bebef242cb899dbe52681d4d7d38baf4d4f3fb6a195f8bd2f7d06a12f80f78",
+      "target_sha256": "785e3b8606a5bd6261168db2b9baaa47495ccbe3aa6968318857bd385159c7bf",
+      "artifact_sha256": "3e3cab91e4c16ad820d3f1af7235f161f52240d6a2cd8214819eb8abb4deba43",
+      "old_cache_key": "37e4a4ddc10cc128708b573cae64cffc7badb585cac00b5d0c927594752da57f",
+      "derived_cache_key": "17ff4aaeee438413ce08c7376fcdb0510ce89819a893948ac5a0a1bb52715489"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticBarrier",
+      "scientific_sha256": "1eac48259f169a34eeadf4af4257c44704f4a7e4c28cad8001e859cf5d2214c5",
+      "target_sha256": "99de806cc7a2a7e037c0a8e607043ac58f4d5a34019a00d63a95adc3b470db05",
+      "artifact_sha256": "cc65b2b6f9b0aecc5f444edebd6ba38edf4fa71d48b963b22f1c884d4bbb3860",
+      "old_cache_key": "795c2936309b1215f0530288a6be7b8a419fe5639258b827881b0a6bd74da811",
+      "derived_cache_key": "ba5a04caf8c34211efc9d1fe8dc3bc29fb6802ffc9ee6a4eae16e332aeba908d"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.EndotacticTrapping",
+      "scientific_sha256": "0ef8837c8a9d15597c13c410b0c4d4fdd4ab4cd9c77a85518d85de2aa3d78767",
+      "target_sha256": "2412d62f7816b66170cf864c95917e9fa19e0b39ce5a69b27896e67deba38c4e",
+      "artifact_sha256": "4797b1e984ad82b7b1873c2140256022b49b1f71cdb36dafe73d5d87a5c04aa1",
+      "old_cache_key": "a4905c9f6b3a90160cdf0e51d0b7cddf424201d7232055cf8b1243b4574be340",
+      "derived_cache_key": "80c085891727bbf27a840376bd88a95aedbfb0f373a6a30e90bd2d011a5ba9d8"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.PlateauBox",
+      "scientific_sha256": "b9884f1a0bf8dde60312ef9e8093a2076a09d1cc8a33cc32959d32859829c847",
+      "target_sha256": "195a7e49741c544b3c9ebe1475d2936f911ea9a4d9074c8f94f04945b8a0b2f1",
+      "artifact_sha256": "3f749c96b9535999a91598769cfbdf3d6748f2d9c4d265dc44f794b0f43ef14c",
+      "old_cache_key": "645c0fff866a3f4a893dfff3a621eee50122c0d642c056e808a3d2e03944c1a0",
+      "derived_cache_key": "48e1fdde176f74e230dc117644fe8dbbdc3f25d6ec7cd03ec455649b77b4d2c1"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.ForwardUniqueness",
+      "scientific_sha256": "3cb3fe9928a6f885741d509ae4a38393248e58aa789a90c13937dac1462aa3ed",
+      "target_sha256": "4de134435a41b5aeb308000cb81fb51c0a8f403d30ef35e325acfc4b7b15227a",
+      "artifact_sha256": "34c3ae253807cab1028380005157cda842e920ba39e6b88063407df88a7ea42e",
+      "old_cache_key": "36db8559e204d58d7b72578d2ff373ca2bc3bd23891ab7eadfdb55defbd8baea",
+      "derived_cache_key": "99449579797e52ef5eacfa5a95c591218914126c01ee16ec8f2c1c4a11c6b001"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BarrierFamily",
+      "scientific_sha256": "35920bb9b88ad42a90877c43307886bfaade9035d25fd8b90fd8f8866476fbfd",
+      "target_sha256": "4db6da7b7855f4effcbcf2067e19cd2f9a247f6f8c014500a503f7edf45d411c",
+      "artifact_sha256": "178761ff9cd8a29b23f47acc71c7fde8656de40253a9f7d6f53b3575f5e394b3",
+      "old_cache_key": "e32899671104ac3cffeed74fffa7c2e08b10740106edb565913f389f72398306",
+      "derived_cache_key": "76e3c37c10cba3db60986514595fbf80aec9f45aedb7bd4fad244f905491f29e"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.MassActionDynamics",
+      "scientific_sha256": "e0c2a415e6d703093111c3e623198b9ad1eaab44509816b270e113fb5aa6844b",
+      "target_sha256": "4846e56187553eb85fd943afba7bd71555cfd16ad38ecc98747eb5b830fa617b",
+      "artifact_sha256": "006ba5a1a230c896f47fdbe2a925c054fc01bf65dcaa317f83b52adfb36af047",
+      "old_cache_key": "1928ffb32ecd41ce2ea5e706deebff60d004739924bfc6dd03fc4d201b65905a",
+      "derived_cache_key": "771f1a69411fc278a135b826180872ce9f9cfbf3e8a0db06961ee59eb3b44e4d"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CaratheodoryInterface",
+      "scientific_sha256": "51dbc68758c35f9b1539bcc68df7158abb76b9dbbfd12ef3995e290eead3f230",
+      "target_sha256": "c6ea0f436269e52f6cdaffad312fdb93f5cc1c88d8f5a326949311e6211e9faf",
+      "artifact_sha256": "74177c8e4d4a31e808b636a19365cd64e2f03f9ec3abcec96d9f51e6f4e26127",
+      "old_cache_key": "a15bbb1b5d1e93abfb463287cef73cc9cc671e92cd83c17a024a621ea68dd220",
+      "derived_cache_key": "6c2c636397dbbfa0773f51cb5cbb8392bd9c9abe5c66d4fe2a332cc312fda047"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.GlobalMassAction",
+      "scientific_sha256": "edcdb17811aab4af887a4fb4d20f8cc7a30e3baac9fe2347cb0ae51d736ee846",
+      "target_sha256": "ea09ff52ff38de4ccc23139cd14104908dae829300c65f18c9413b35a4a9ca87",
+      "artifact_sha256": "6845abd65fc582d454df57e6c3e56852063f97ff420296321ed9285c3218e734",
+      "old_cache_key": "42debd22dba8e3b463e6b84f0684aae8509b687d6340ac90c5e554fbaf1e68ff",
+      "derived_cache_key": "e0fd9dc2865ce2135a736a867f7597a93c911c8f9f12d691b0917b3f5bc3fcf4"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.DyadicCoverage",
+      "scientific_sha256": "ff104e5020a73175eceb46c8ad5fb96d78c6e6d450e6a5908975593c15b8c771",
+      "target_sha256": "17c4341f13c37ceed19680966eeb807d3eb94d4123b5b64334d9a6d2bc8b5930",
+      "artifact_sha256": "4b4665ae4d88416c273ba9a2fe9244b1ce4c730df32683b391f2e3206fdf930a",
+      "old_cache_key": "27b9e1c90d00bfd67c741259192012375c4554588af0ee42f881b48a5c212c1a",
+      "derived_cache_key": "4fb19fdd3ed75050a180498fc119f2130bef6c7a1e44f574199dc5ca554c26f6"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.BarrierInvariance",
+      "scientific_sha256": "d184efc14d2525de381eab92c19d7d2a387ef0c328bc53ceabaf680f0c86a814",
+      "target_sha256": "a25b3a9f883ca82473b1fc4cd98422dd3fc214120df4a174d57776875641d9ab",
+      "artifact_sha256": "90b90f9fd944663dedb537cb41acd06ee5a02f79b08431a934e29bfdc7a303e1",
+      "old_cache_key": "33556ba3eb6edf395974256e8297bccbb92f27e37d9df5ec68e7f90416060b5b",
+      "derived_cache_key": "77fa20aaaa600622d96c26b39b144bc927f3176bf490d8165cb2fbb7862cadd5"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CompactCoverage",
+      "scientific_sha256": "65572d599101dabbf07aceeef479b48536b5b191145ae32a18991d24690da6ea",
+      "target_sha256": "2e7f5dd967bc42169724faffd7053f095d06a36253d1b693d09fc3164a5236c5",
+      "artifact_sha256": "ba613d843223f58108556c72c08632b0cd4c9e28d65fbf969713a655acb510a5",
+      "old_cache_key": "827d22e787642c0bf0803c6ec0323c61d90a08453c98c31b41c0bce550e469f2",
+      "derived_cache_key": "ec5e88455b4fddd84d6683fe70f66ea72b656e527209178ba7f34b2b403fde02"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.UniformScaleAbsorption",
+      "scientific_sha256": "fbbcab62e7dad009c479513f4fc81d77094d64e29e5f6943799a5572f8f07a4a",
+      "target_sha256": "b4d2a5b6f6551277707a8d2ed32a9c8b7e6c419dd678f1aa3c578a8fae6e554e",
+      "artifact_sha256": "40a3bc8530f407961b128666756d4841c99db53f70aad3c3b1e5485854c2cc47",
+      "old_cache_key": "378716ef9d086187f0fc1e485d5d6cf62b7522c6bb88025a8f9e04e881dafcb0",
+      "derived_cache_key": "965cd57a934e9393f7848fb465f6a81deef46553ef205c6aab80141a0d97d3ea"
+    },
+    {
+      "module": "proofs.EndotacticPermanence.CompactPermanence",
+      "scientific_sha256": "dafa5876f19a329d66f84d24447556f67f6fd4a1f9f7508357f2ae795e521c93",
+      "target_sha256": "10a229d501902ba01700fe985ea54328503c298037d2cf1bea72986d8110aa9f",
+      "artifact_sha256": "86a52d1cd832c2fc419301cc20e55c6dacb0fcccb449e76ff883171947853bcf",
+      "old_cache_key": "6a1ed838a773c5dfecc64795d0dff69a01b575b3274e2b5b866743331c0503b9",
+      "derived_cache_key": "f13f93fec06b986d50a0bf63e328512133172bc6317e33d8d7bdde9900004074"
+    }
+  ]
+}
